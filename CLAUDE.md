@@ -9,8 +9,8 @@ The original step-2 brief is `handoff/PROMPT_CLAUDE_CODE.md`. If this file and t
 ## Sources of truth
 
 - **Design:** Claude Design's export under `design/` (HTML per page, screenshots, assets, `HANDOFF.md`). Match it exactly: same layout, type, colors, spacing, components, and responsive behavior on desktop and phone. **No added sections and no restyling.** Do not add banners, spotlight strips, or new sections. Do not change the design to fit content; use the design's own patterns. If content has no place in the design, list it in the final report instead of inventing a section.
-- **Content:** `handoff/content/` only. It is verified. Never invent facts, names, numbers, quotes, testimonials, dates, or past talks. See `handoff/content/00_CONTENT_INDEX.md`. Timeline date labels stay exactly as given.
-- **Images and video:** `handoff/images/` and `handoff/video/`. Keep filenames and paths so full-resolution images can be swapped in at deploy.
+- **Content:** `handoff/content/` is the original verified package. Later content updates live in `handoff/updates/<n>/`; read `CHANGES.md` first. Content is verified. Never invent facts, names, numbers, quotes, testimonials, dates, or past talks. See `handoff/content/00_CONTENT_INDEX.md`. Timeline date labels stay exactly as given.
+- **Images and video:** `handoff/images/` and `handoff/video/` hold small previews. Full-resolution media lives in `/media-staging/`, mirroring the site paths (for example `/media-staging/videos/press/ari-solomon-mlb-altcast-2022.mp4` is the file for site path `/videos/press/ari-solomon-mlb-altcast-2022.mp4`). When building, copy or move those files to the matching public paths, replacing the small previews under the same filenames.
 
 ## Galleries
 
@@ -40,8 +40,7 @@ Keep the design's scalable patterns for the large collections (filters, progress
 
 ## Images and video
 
-- `handoff/images/` holds web previews. Full-resolution images use the same filenames and get swapped in at deploy.
-- `handoff/video/` holds the 10.6-second Alt-Cast quote clip and posters. The full Alt-Cast segment is added at deploy.
+- `handoff/images/` and `handoff/video/` hold web previews and the quote clip. Full-resolution media is in `/media-staging/`. When building, copy or move those files to the matching public paths, replacing the small previews under the same filenames.
 - Seven gallery entries are marked `image_available: false` in `handoff/content/13_gallery_manifest.json`; leave them out rather than showing broken images.
 - MCMC: 23 Colts 2025 records with a pending photo credit are excluded on purpose. Do not add them.
 - Do not invent a photo credit. Some case-study images are marked `(photo credit not shown on page)`.

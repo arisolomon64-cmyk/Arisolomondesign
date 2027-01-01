@@ -1,0 +1,1342 @@
+[
+  {
+    "from": "/5-minute-drop",
+    "to": "/my-story/five-minute-drop",
+    "status": 301
+  },
+  {
+    "from": "/apparel-design",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/articles",
+    "to": "/media",
+    "status": 301
+  },
+  {
+    "from": "/cart-page",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/collabs",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-2-of-pro-cleats",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-collabs",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-derek-hill",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-dexter-fowler",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-khalen-saunders",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-kike-hernandez",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-nicky-lopez",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-pro-cleats",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-pro-cleats-1",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-robinson-cano",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/copy-of-shane-greene",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-a",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-b",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-c",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-d",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-e",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-f",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-g",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-h",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-i",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/home-j",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/mix",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/drafts/mix/build",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/featured-on",
+    "to": "/media",
+    "status": 301
+  },
+  {
+    "from": "/fire-judaica",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/giveaways",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/graphics-and-ads",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/home",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/logos",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/order",
+    "to": "/contact",
+    "status": 301
+  },
+  {
+    "from": "/order-form",
+    "to": "/contact",
+    "status": 301
+  },
+  {
+    "from": "/personalized-graphics",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/personalized-items",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/portfolio",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/pro-clients",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/product-page/ahava-love-canvas",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/product-page/emunah-faith-trust-canvas",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/product-page/hodaa-thanks-canvas",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/product-page/malchus-kingship-canvas",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/product-page/rachamim-mercy-canvas",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/projects",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/shop",
+    "to": "/ventures#lev-zahav-art",
+    "status": 301
+  },
+  {
+    "from": "/sports-designs",
+    "to": "/work",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/arizona-cardinals",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/atlanta-falcons",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/baltimore-ravens",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/alec-s-foundation-empowers-underserved-youth-through-accessible-and-impactful-learning-experiences-we-focus-on-financial-mental-and-physical-health-inspired-by-the-lessons-learned-in-sports",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/alopecia",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/als",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/als-military",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/alzheimer-s-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/alzheimer-s-disease",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/alzheimers-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/american-brain-tumor-association-abta",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/american-diabetes-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/animal-justice",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/animal-justice-military",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/animal-safety",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/benefiting-the-less-fortunature-youth",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/boys-and-girls-club",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/boys-and-girls-club-of-greater-dallas",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/brain-cancer-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/breast-cancer",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/breast-cancer-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/caf-momentum",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/cafe-momentum",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/cancer",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/cancer-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/cancer-awareness-prevention",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/cancer-uhealth-sylvester",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/center-of-change",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/childhood-brain-cancer-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/childhood-leukemia-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/community-outreach",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/derrick-james-family-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/diabetes-canada",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/disability-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/disaster-relief",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/disease-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/dolphins-cancer-challenge",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/domestic-violence",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/down-syndrome",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/drug-addicition-and-alcoholism",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/dyslexia",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/education",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/epilepsy-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/everytown-wear-orange",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/fbi-agents-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/first-responders-fire-safety",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/food-allergy-awareness-skin-cancer-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/food-insecurity",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/getting-my-help",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/gigi-s-playhouse",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/global-food-insecurity",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/gun-violence",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/health-and-wellness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/health-care-workers-nicu-nurses",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/health-disease-awareness-prevention",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/health-wellness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/healthcare",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/homelessness-foster-care-support-food-insecurity",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/hope-lodge",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/hunter-lopez-memorial-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/imagine-for-youth-and-cares-foundations",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/infertility-pregnancy-infant-loss",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/inspire-change-youth",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/k-life-st-louis",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/kendra-scott-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/komen",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/korbin-s-krew",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/lupus",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/lupus-artese-cause-related",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/medulloblastoma",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/mental-health",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/mental-health-men-s",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/mentorship-program",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/merging-veterans-players-mvp",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/michael-j-fox-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/military",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/military-appreciation-support",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/military-mental-health",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/military-support-mental-health-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/miracle-flights",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/miscarriage-or-stillbirth-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/monroe-carell-jr-children-s-hospital",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/national-alliance-on-mental-illness-nami",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/national-medal-honor-of-honor",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/national-medal-of-honor",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/noah-brave-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/odighizuwa-foundation-1-cleat-big-brothers-big-sisters-1-cleat",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/other-youth",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/pediatric-cancer",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/pediatric-cancer-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/pet-rescue",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/project-restoration-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/salvation-army",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/sickle-cell-disease-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/social-justice",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/special-needs",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/special-needs-youth",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/special-olympics",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/special-olympics-co-ks",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/st-jude-children-s-research-hospital",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/stand-strength-ministries",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/substance-abuse-mental-health",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/supports-student-athletes",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/team-one-four-fund",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/the-american-heart-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/the-american-neurological-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/the-byard-family-legacy-fund",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/the-fletcher-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/the-salvation-army-angel-tree",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/tryce-tough",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/underprivileged-kids-in-ghana",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/uso",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/veterans-in-military-sickle-cell-disease-awareness-distracted-driving",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/welfare-of-israeli-citizens",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/wisconsin-guardian-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/women-s-empowerment-health-wellness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/world-hunger",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-development",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-empowerment-education-domestic-violence",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-football",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-health-wellness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-initiatives",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-mental-health",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-mentorship",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/causes/youth-with-disabilities",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/denver-broncos",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/houston-texans",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/los-angeles-chargers",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/all-pro-dad",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/alzheimer-s-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/alzheimers-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/american-cancer-society",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/american-heart-association-and-chuck-reed-memoriable-fund",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/american-kidney-fund",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/astrordinary",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/autism-society-of-indiana",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/autism-speaks",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/back-on-my-feet",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/be-authentic-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/big-brothers-big-sisters",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/bloom-project",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/bo-s-effort",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/boys-and-girls-club",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/boys-and-girls-club-of-indianapolis",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/brandon-powell-legacy-non-profit",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/breast-cancer-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/bynum-faith-foundation-inc",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/cancer-support-community",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/ciara-s-circle-of-hope",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/colin-farrell-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/cornerstone",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/count-the-kicks",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/dayspring-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/giving-care-to-the-caregivers",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/global-christian-relief",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/got-her-back",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/graham-vollmer-spinal-muscular-atrophy",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/guns-down-america",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/hamilton-human-society",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/harrison-s-playmakers",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/harrison-s-playmakers-and-best-buddies",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/head-for-the-cure",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/indy-pal",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/inspired-life",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/just-a-pair-of-shoes",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/k-9-s-for-warriors",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/kg-s-kids",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/kicking-the-stigma",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/knot-today",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/knot-today-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/lammons-loyalty-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/lead-the-way-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/legacies-alive",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/leket-israel",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/leukemia-lymphoma-society-inc",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/mental-health-wealth",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/nami",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/national-breast-cancer-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/national-down-syndrome-society",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/national-fallen-firefighters-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/national-multiple-sclerosis-society",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/national-stuttering-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/pancreatic-cancer-suicide-prevention",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/pat-tillman-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/riley-children-s-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/risnerup-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/ronald-mcdonald-house",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/safe-haven-foster-shoppe",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/salvation-army",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/sickle-cell-foundation-of-minnesota",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/skip-save-kids-of-incarcerated-parents",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/soifua-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/stuardship-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/substance-abuse-and-mental-heatlh-services",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/t-s-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/the-azalea-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/the-cj-morgan-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/the-follicular-lymphoma-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/the-leela-project",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/tim-tebow-foundation",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/true-strength-ability-awareness",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/turner-s-heroes",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/turners-heroes",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/txaf",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/txaf-texas-against-fentanyl",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/unravel-pediatric-cancer",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/uriel-e-owens-sickle-cell-disease-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/uriel-e-owens-sickle-cell-disease-association-of-the-midwest",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/vfw-veterans-of-foreign-wars",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/warrior-rising",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/watch-us-farm",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/way-to-grow",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/weish4ever",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/williams-syndrome-association",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/world-central-kitchen",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/organizations/wounded-warrior-project",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/san-francisco-49ers",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  },
+  {
+    "from": "/work/my-cause-my-cleats/teams",
+    "to": "/work/my-cause-my-cleats",
+    "status": 301
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "route": "/privacy",
+  "confirmed": true,
+  "source": "Phase-2 site privacy page, same text on the redesign preview.",
+  "last_updated": "December 16, 2026",
+  "heading": "Privacy",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Last updated: December 16, 2026"
+    },
+    {
+      "type": "p",
+      "text": "This is a personal website for Ari Solomon's speaking. It does not sell anything, and it does not sell or share your information for marketing."
+    },
+    {
+      "type": "h2",
+      "text": "Information the forms collect"
+    },
+    {
+      "type": "p",
+      "text": "Booking form (/book): name, email, organization, event type, dates, location or virtual, audience size, audience type, talk of interest, budget range (optional) and your message."
+    },
+    {
+      "type": "p",
+      "text": "Contact form (/contact): name, email, topic and your message."
+    },
+    {
+      "type": "h2",
+      "text": "How it's used"
+    },
+    {
+      "type": "p",
+      "text": "What you send is used only to read and reply to your request. It is not sold, rented or used for advertising."
+    },
+    {
+      "type": "p",
+      "text": "Form submissions are delivered through the website's hosting or form service and may be stored there so they can be answered. Like most websites, the hosting provider may keep standard technical logs, such as IP address and browser type, to keep the site secure and working."
+    },
+    {
+      "type": "h2",
+      "text": "Embedded video"
+    },
+    {
+      "type": "p",
+      "text": "Videos are embedded from YouTube and load only when you press play. After you press play, YouTube may collect information under its own privacy policy."
+    },
+    {
+      "type": "h2",
+      "text": "Analytics"
+    },
+    {
+      "type": "p",
+      "text": "This site does not use analytics or advertising trackers, and it does not set tracking cookies."
+    },
+    {
+      "type": "h2",
+      "text": "Keeping and deleting your information"
+    },
+    {
+      "type": "p",
+      "text": "Form messages are kept only as long as needed to respond and follow up. To ask what information is held about you, or to have it corrected or deleted, use the contact page.",
+      "links": [
+        {
+          "url": "/contact",
+          "label": "contact page"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Changes"
+    },
+    {
+      "type": "p",
+      "text": "If this policy changes, the updated version will be posted on this page with a new date."
+    }
+  ],
+  "note": "The text and the date December 16, 2026 are still right. /book remains a valid invite route, so the booking-form reference stays."
+}

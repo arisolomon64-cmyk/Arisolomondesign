@@ -1,0 +1,51 @@
+{
+  "note": "Other talks. DATA/talks.json records the title and audiences only. No approved length, takeaways or one-line description is recorded there. Speaking_Strategy.md is marked DRAFT, so its descriptions are not used.",
+  "talks": [
+    {
+      "id": "TALK-RESTART",
+      "slug": "start-over-louder",
+      "title": "Start Over Louder",
+      "audiences": [
+        "students",
+        "youth"
+      ],
+      "description": null,
+      "length": null,
+      "takeaways": null
+    },
+    {
+      "id": "TALK-KIPPAH",
+      "slug": "kippah-in-the-clubhouse",
+      "title": "Kippah in the Clubhouse",
+      "audiences": [
+        "Jewish communities"
+      ],
+      "description": null,
+      "length": null,
+      "takeaways": null
+    },
+    {
+      "id": "TALK-DESIGN",
+      "slug": "designing-for-the-person-who-wears-it",
+      "title": "Designing for the Person Who Wears It",
+      "audiences": [
+        "corporate",
+        "creative teams"
+      ],
+      "description": null,
+      "length": null,
+      "takeaways": null
+    },
+    {
+      "id": "TALK-OUTREACH",
+      "slug": "cold-dms-to-the-big-leagues",
+      "title": "Cold DMs to the Big Leagues",
+      "audiences": [
+        "universities"
+      ],
+      "description": null,
+      "length": null,
+      "takeaways": null
+    }
+  ]
+}

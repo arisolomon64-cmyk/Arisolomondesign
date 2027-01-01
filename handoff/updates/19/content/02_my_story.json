@@ -1,0 +1,1067 @@
+{
+  "note": "Structured My Story and The 5-Minute Drop. Moment fields are when, badge, title, text, photos, links. Episode fields are number, guest, date, url. Image paths use the package 18 content convention (images/ + site path).",
+  "my_story": {
+    "route": "/my-story",
+    "hero": {
+      "eyebrow": "My Story",
+      "heading": "Started from literally nothing.",
+      "lede": "Bar mitzvah logos, a wiped computer, thousands of Instagram messages, a five-minute live show, and a laptop I carried onto big-league fields. Scroll through the chapters in order, or tap any photo to see it larger.",
+      "photos": [
+        {
+          "image": "images/images/stories/wp-p289-800.webp",
+          "alt": "Eduardo Escobar of the Mets looking at custom Jordans with Ari Solomon at Citi Field, July 2022",
+          "caption": "Eduardo Escobar of the Mets checking out custom Jordans, Citi Field, July 2022.",
+          "photo_credit": "Photo: Stadium Custom Kicks"
+        }
+      ]
+    },
+    "chapters": [
+      {
+        "id": "beginning",
+        "number": "01",
+        "when": "High school to 2020",
+        "title": "The beginning",
+        "paragraphs": [
+          "I went to TABC in Teaneck, New Jersey, and I played five sports in high school. Sports were my life, and I knew I wanted to work in sports someday. I had no connections in the industry, so I decided to separate myself visually. My parents suggested graphic design, and as a sophomore I taught myself Photoshop and Illustrator. I started a small local design business: bar mitzvah logos, invitations and flyers.",
+          "Then, during my gap year in Israel, I came back one night after night seder and my computer was wiped. Every design I had ever made was gone. I was on the phone with Apple for hours. It turned out to be the restart I needed: I began learning sports design and making pictures of professional athletes.",
+          "My idea was simple. I'd message athletes and offer them a free graphic, and if they posted it and tagged me, it would help me get my name out there. In January 2020 I began messaging athletes on Instagram."
+        ],
+        "facts": [
+          {
+            "label": "In my own words",
+            "quote": "\"I maybe send out like two or three thousand messages throughout social media channels and whatnot... maybe I got like 10 15 responses from you know lower level minor league players but that was all I really needed.\"",
+            "source": "Shtark Tank podcast, February 2025"
+          }
+        ],
+        "photos": [
+          {
+            "image": "images/images/stories/wp-p035-800.webp",
+            "alt": "Ari Solomon holding the first pair of cleats he ever designed, the \"donut cleats\", on the field at MCU Park, home of the Brooklyn Cyclones",
+            "caption": "The first pair of cleats I ever designed, the \"donut cleats\", at MCU Park, home of the Brooklyn Cyclones.",
+            "photo_credit": "Photo supplied by Ari Solomon"
+          }
+        ],
+        "links": [],
+        "moments": []
+      },
+      {
+        "id": "five-minute-drop",
+        "number": "02",
+        "when": "2020",
+        "title": "The 5-Minute Drop",
+        "paragraphs": [
+          "The fourth guy who came on was Alex Katz, the founder of Stadium Custom Kicks. We hit it off, and he invited me to join his design team."
+        ],
+        "facts": [
+          {
+            "label": "Fun fact",
+            "text": "The first four minutes were for conversation. The fifth minute was the drop: the reveal of the custom artwork."
+          }
+        ],
+        "photos": [
+          {
+            "image": "images/images/stories/wp-p231-800.webp",
+            "alt": "Ari Solomon with Tyler Matzek of the Atlanta Braves on the field at Citi Field, May 2022",
+            "caption": "With Tyler Matzek of the Braves at Citi Field, May 2022.",
+            "photo_credit": "Photo: Stadium Custom Kicks"
+          }
+        ],
+        "links": [
+          {
+            "url": "/my-story/five-minute-drop",
+            "label": "See the episodes →"
+          }
+        ],
+        "moments": [],
+        "fun_fact": {
+          "label": "Fun fact",
+          "text": "The first four minutes were for conversation. The fifth minute was the drop: the reveal of the custom artwork."
+        },
+        "related": {
+          "title": "Tyler Matzek",
+          "text": "Tyler Matzek of the Braves was a guest on The 5-Minute Drop, and I think he was the first guest I met in person. I did a bunch of shoes for him after that, and we became friends."
+        },
+        "drop_badge": {
+          "time": "5:00",
+          "label": "Live on Instagram"
+        }
+      },
+      {
+        "id": "first-assignment",
+        "number": "03",
+        "when": "2020",
+        "title": "My first Stadium Custom Kicks assignment",
+        "paragraphs": [
+          "My first assignment was a pair of cleats for Mets ace Jacob deGrom honoring the late Tom Seaver. As a Mets fan, it was a dream come true."
+        ],
+        "facts": [],
+        "photos": [
+          {
+            "image": "images/images/players/degrom-640.webp",
+            "alt": "Jacob deGrom's Tom Seaver tribute custom cleats",
+            "caption": "Jacob deGrom's Tom Seaver tribute cleats, my first Stadium Custom Kicks assignment.",
+            "photo_credit": "Photo: Stadium Custom Kicks"
+          }
+        ],
+        "links": [
+          {
+            "url": "/work/degrom-seaver-2020",
+            "label": "See the deGrom story →"
+          }
+        ],
+        "moments": []
+      },
+      {
+        "id": "first-team-order",
+        "number": "04",
+        "when": "Early days at SCK",
+        "title": "My first team order: the Baylor Bears",
+        "paragraphs": [
+          "My first-ever team order was the Baylor Bears college baseball team. It came from reaching out by hand to college baseball teams very early on."
+        ],
+        "facts": [],
+        "photos": [
+          {
+            "image": "images/images/logos-dark/teams/baylor.png",
+            "alt": "Baylor Bears logo",
+            "caption": null,
+            "photo_credit": null,
+            "kind": "logo"
+          }
+        ],
+        "links": [],
+        "moments": []
+      },
+      {
+        "id": "year-2021",
+        "number": "05",
+        "when": "2021",
+        "title": "2021: the firsts",
+        "paragraphs": [
+          "Scroll down through the year, or tap any photo to see it larger."
+        ],
+        "facts": [],
+        "photos": [],
+        "links": [],
+        "moments": [
+          {
+            "when": "July 2021",
+            "badge": null,
+            "title": "Futures Game MVP",
+            "text": "Brennen Davis won the 2021 MLB All-Star Futures Game MVP wearing the \"Suns in 4\" cleats I designed.",
+            "photos": [
+              {
+                "image": "images/images/portfolio/a2-p044-640.webp",
+                "alt": "Brennen Davis \"Suns in 4\" cleats, 2021 MLB All-Star Futures Game",
+                "caption": "Brennen Davis \"Suns in 4\" cleats, 2021 MLB All-Star Futures Game. Stadium Custom Kicks",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/all-star-week-futures-game-2021",
+                "label": "All-Star Week and the Futures Game →"
+              }
+            ]
+          },
+          {
+            "when": "August 24, 2021 · Citi Field Milestone",
+            "badge": "Milestone",
+            "title": "My first media credential",
+            "text": "A very momentous day. It was the Citi #StareAtGreatness collaboration with Pete Alonso at Citi Field, and it was the first time I ever got a media credential and went on the field to talk with players. I was at the very beginning of my journey, and shyer then, in a white hat, blue shirt and khaki pants. That day I met Pete Alonso, Dominic Smith and Luis Guillorme of the Mets, and Kris Bryant of the Giants.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p130-800.webp",
+                "alt": "Pete Alonso looking at his custom cleats during the delivery, August 2021",
+                "caption": "Pete Alonso seeing his cleats, August 24, 2021.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              },
+              {
+                "image": "images/images/stories/wp-p039-800.webp",
+                "alt": "Ari Solomon with Dominic Smith of the Mets, August 2021",
+                "caption": "With Dominic Smith of the Mets, August 24, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p134-800.webp",
+                "alt": "Ari Solomon showing Luis Guillorme of the Mets the custom cleats made for Pete Alonso, August 2021",
+                "caption": "Showing Luis Guillorme of the Mets the cleats made for Pete Alonso, August 24, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p135-800.webp",
+                "alt": "Ari Solomon talking with Kris Bryant of the San Francisco Giants, August 2021",
+                "caption": "Talking with Kris Bryant, then with the Giants, August 24, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p131-800.webp",
+                "alt": "Pete Alonso holding his custom cleats with Ari Solomon and a colleague, August 2021",
+                "caption": "Pete Alonso with his cleats, August 24, 2021.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              },
+              {
+                "image": "images/images/stories/wp-p044-800.webp",
+                "alt": "Ari Solomon with Pete Alonso, August 2021",
+                "caption": "With Pete Alonso, August 25, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/portfolio/a3-p110-640.webp",
+                "alt": "Pete Alonso's Paralympics cleats for Citi, 2021",
+                "caption": "Pete Alonso's Paralympics cleats for Citi, 2021. Photo: KeezCam",
+                "photo_credit": "Photo: KeezCam"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/pete-alonso-paralympics-2021",
+                "label": "Pete Alonso cleats for Citi →"
+              }
+            ]
+          },
+          {
+            "when": "September 11, 2021",
+            "badge": null,
+            "title": "In the Hall of Fame",
+            "text": "The 9/11 memorial shoes I designed for Oakland Athletics pitching coach Scott Emerson, worn on September 11, 2021, are now on display at the National Baseball Hall of Fame.",
+            "photos": [
+              {
+                "image": "images/images/stories/hall-of-fame-photo-800.webp",
+                "alt": "Ari Solomon at the National Baseball Hall of Fame exhibit case holding the Scott Emerson memorial shoes",
+                "caption": "At the National Baseball Hall of Fame with Scott Emerson's 9/11 memorial shoes.",
+                "photo_credit": null
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/scott-emerson-911-hall-of-fame",
+                "label": "The Hall of Fame shoes →"
+              }
+            ]
+          },
+          {
+            "when": "September 26, 2021",
+            "badge": null,
+            "title": "Fenway Park: Luke Voit and Kiké Hernández",
+            "text": "At Fenway Park for the Yankees at Red Sox game, with cleats for Luke Voit of the Yankees and Kiké Hernández of the Red Sox.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p338-800.webp",
+                "alt": "Ari Solomon at Fenway Park with custom cleats, September 2021",
+                "caption": "At Fenway Park, September 26, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p337-800.webp",
+                "alt": "Ari Solomon on the field at Fenway Park with a Red Sox player, September 2021",
+                "caption": "On the field at Fenway Park, September 26, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p353-800.webp",
+                "alt": "Ari Solomon at Fenway Park holding custom cleats, September 2021",
+                "caption": "With custom cleats at Fenway Park, September 26, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/fenway-park-2021",
+                "label": "The Fenway Park story →"
+              }
+            ]
+          },
+          {
+            "when": "December 5, 2021 · Atlanta Milestone",
+            "badge": "Milestone",
+            "title": "The first My Cause My Cleats team",
+            "text": "Buccaneers at Falcons in Atlanta, for My Cause My Cleats. The Buccaneers were the first-ever My Cause My Cleats team, with 65 personalized pairs. It was our first trip to see a team we'd worked with in person, and it was the first NFL order I locked down on my own.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p401-800.webp",
+                "alt": "Ari Solomon and Alex Katz pregame at the Buccaneers at Falcons game in Atlanta, December 2021",
+                "caption": "With Alex Katz pregame, Buccaneers at Falcons in Atlanta, December 5, 2021.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p125-800.webp",
+                "alt": "Ari Solomon and Alex Katz with Joe Tryon-Shoyinka of the Tampa Bay Buccaneers at My Cause My Cleats week, December 2021",
+                "caption": "With Alex Katz and Joe Tryon-Shoyinka of the Buccaneers, December 2021.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/my-cause-my-cleats",
+                "label": "My Cause My Cleats →"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shoe-guy",
+        "number": "06",
+        "when": "Fall 2021 to 2022",
+        "title": "The shoe guy",
+        "paragraphs": [
+          "I brought my laptop everywhere. I set up tables at spring training and designed cleats live with players, on the field, at the netting and on top of the dugout. I was media-credentialed at the ballpark because I belonged there, and the players knew me as the shoe guy.",
+          "At Marlins spring training I set up a table and designed cleats at the same time. One Marlins player designed a pair with me right away, on the spot, so I gave him a shirt. Wherever I went, the laptop came with me."
+        ],
+        "facts": [],
+        "photos": [
+          {
+            "image": "images/images/stories/wp-p254-800.webp",
+            "alt": "Ari Solomon designing cleats on a laptop with a St. Louis Cardinals player at the netting, Citi Field",
+            "caption": "Designing on a laptop with a Cardinals player at the netting, Citi Field, September 2021.",
+            "photo_credit": "Photo: Stadium Custom Kicks"
+          },
+          {
+            "image": "images/images/stories/wp-p181-800.webp",
+            "alt": "Ari Solomon designing cleats on a laptop on top of the dugout at Citi Field",
+            "caption": "Designing cleats on a laptop on top of the dugout at Citi Field, September 2021.",
+            "photo_credit": "Photo: Stadium Custom Kicks"
+          },
+          {
+            "image": "images/images/stories/wp-p191-800.webp",
+            "alt": "Ari Solomon at his design table at Houston Astros spring training, with a laptop and cleats",
+            "caption": "My design table at Astros spring training, March 2022.",
+            "photo_credit": "Photo supplied by Ari Solomon"
+          },
+          {
+            "image": "images/images/stories/wp-p192-800.webp",
+            "alt": "Ari Solomon holding custom cleats outside Houston Astros spring training",
+            "caption": "Outside Astros spring training, cleats in hand, March 2022.",
+            "photo_credit": "Photo supplied by Ari Solomon"
+          },
+          {
+            "image": "images/images/stories/wp-p193-800.webp",
+            "alt": "Ari Solomon with a Marlins player holding a Stadium Custom Kicks shirt, beside the design table at Miami Marlins spring training",
+            "caption": "At my table at Marlins spring training, March 2022, with a Marlins player who designed a pair with me on the spot.",
+            "photo_credit": "Photo supplied by Ari Solomon"
+          },
+          {
+            "image": "images/images/stories/wp-p200-800.webp",
+            "alt": "Miguel Rojas of the Miami Marlins with his custom BAPE Miami-themed cleats, with Ari Solomon, at Marlins spring training",
+            "caption": "With Miguel Rojas and his BAPE Miami-themed cleats at Marlins spring training.",
+            "photo_credit": "Photo: Stadium Custom Kicks"
+          },
+          {
+            "image": "images/images/stories/wp-p314-800.webp",
+            "alt": "Ari Solomon with Logan Webb of the San Francisco Giants",
+            "caption": "With Logan Webb of the Giants.",
+            "photo_credit": "Photo: Stadium Custom Kicks"
+          }
+        ],
+        "links": [
+          {
+            "url": "/work/miguel-rojas",
+            "label": "Miguel Rojas cleats →"
+          }
+        ],
+        "moments": [],
+        "more_label": "More on designing live with players"
+      },
+      {
+        "id": "year-2022",
+        "number": "07",
+        "when": "2022",
+        "title": "2022: big stages",
+        "paragraphs": [],
+        "facts": [],
+        "photos": [],
+        "links": [],
+        "moments": [
+          {
+            "when": "April 2022 · Philadelphia",
+            "badge": null,
+            "title": "Jackie Robinson Day with the MLBPA",
+            "text": "An MLBPA collaboration: Jackie Robinson Day cleats delivered to Robinson Canó in Philadelphia, ahead of Jackie Robinson Day on April 15.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p348-800.webp",
+                "alt": "Robinson Canó with his Jackie Robinson Day cleats, with Ari Solomon, April 2022",
+                "caption": "Robinson Canó with his Jackie Robinson Day cleats, April 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              },
+              {
+                "image": "images/images/stories/wp-p203-800.webp",
+                "alt": "Ari Solomon with the Jackie Robinson Day cleats for Robinson Canó at Citizens Bank Park, Philadelphia",
+                "caption": "With the Jackie Robinson Day cleats for Robinson Canó at Citizens Bank Park, Philadelphia.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/robinson-cano-jackie-robinson-day-2022",
+                "label": "The Jackie Robinson Day story →"
+              }
+            ]
+          },
+          {
+            "when": "April 2022",
+            "badge": null,
+            "title": "In the dugout with Pete Alonso",
+            "text": "One of my favorite photos: Pete and I chatting in the Mets dugout.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p205-800.webp",
+                "alt": "Ari Solomon chatting with Pete Alonso in the Mets dugout, April 2022",
+                "caption": "Chatting with Pete Alonso in the Mets dugout, April 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/pete-alonso-paralympics-2021",
+                "label": "Pete Alonso cleats for Citi →"
+              }
+            ]
+          },
+          {
+            "when": "May 2022",
+            "badge": null,
+            "title": "Tyler Matzek",
+            "text": "With Tyler, a guest on The 5-Minute Drop and a friend, at Citi Field.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p231-800.webp",
+                "alt": "Ari Solomon with Tyler Matzek of the Atlanta Braves on the field at Citi Field, May 2022",
+                "caption": "With Tyler Matzek of the Braves at Citi Field, May 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": []
+          },
+          {
+            "when": "June 2022 · Coors Field Milestone",
+            "badge": "Milestone",
+            "title": "Lou Gehrig Day for Sam Hilliard",
+            "text": "An MLBPA collaboration. I flew to Colorado to deliver custom Lou Gehrig Day cleats to Sam Hilliard of the Rockies, honoring his father Jim, who died of ALS. Sam wore them on Lou Gehrig Day, June 2, 2022.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p296-800.webp",
+                "alt": "Ari Solomon with Sam Hilliard of the Colorado Rockies and his custom Lou Gehrig Day cleats at Coors Field, June 2022",
+                "caption": "With Sam Hilliard and his Lou Gehrig Day cleats at Coors Field, June 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/sam-hilliard-lou-gehrig-day-2022",
+                "label": "The Sam Hilliard story →"
+              }
+            ]
+          },
+          {
+            "when": "July 7, 2022",
+            "badge": null,
+            "title": "Joely Rodriguez",
+            "text": "Joely was so excited about his cleats. A top photo for me.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p259-800.webp",
+                "alt": "Ari Solomon with Joely Rodriguez of the Mets and custom cleats, July 2022",
+                "caption": "With Joely Rodriguez of the Mets, July 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": []
+          },
+          {
+            "when": "July 8, 2022 · Citi Field",
+            "badge": null,
+            "title": "On the field for the anthem",
+            "text": "Pregame at Citi Field, on the field for the national anthem. I belong here.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p302-800.webp",
+                "alt": "Ari Solomon standing on the field for the national anthem before a game at Citi Field, July 2022",
+                "caption": "On the field for the national anthem at Citi Field, July 8, 2022.",
+                "photo_credit": "Photo: KeezCam"
+              }
+            ],
+            "links": []
+          },
+          {
+            "when": "July 26, 2022 · Citi Field",
+            "badge": null,
+            "title": "A 9/11 catcher's mask with Jose Trevino",
+            "text": "In the dugout at Citi Field before the Subway Series, designing a custom 9/11 catcher's mask with Jose Trevino of the Yankees.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p291-800.webp",
+                "alt": "Ari Solomon in the dugout with Jose Trevino of the Yankees, designing a custom 9/11 catcher's mask, Citi Field, July 2022",
+                "caption": "Designing a custom 9/11 catcher's mask with Jose Trevino of the Yankees, Citi Field, July 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": []
+          },
+          {
+            "when": "July 26, 2022 · Citi Field",
+            "badge": null,
+            "title": "Eduardo Escobar",
+            "text": "Eduardo, one of my great clients, checking out custom Jordans I brought to show him at Citi Field.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p289-800.webp",
+                "alt": "Eduardo Escobar of the Mets looking at custom Jordans with Ari Solomon at Citi Field, July 2022",
+                "caption": "Eduardo Escobar of the Mets checking out custom Jordans, Citi Field, July 2022.",
+                "photo_credit": "Photo: Stadium Custom Kicks"
+              }
+            ],
+            "links": []
+          }
+        ]
+      },
+      {
+        "id": "year-2023",
+        "number": "08",
+        "when": "2023",
+        "title": "2023: reveals",
+        "paragraphs": [],
+        "facts": [],
+        "photos": [],
+        "links": [],
+        "moments": [
+          {
+            "when": "2023",
+            "badge": null,
+            "title": "Team Israel",
+            "text": "Shoes for Team Israel at the World Baseball Classic.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p405-800.webp",
+                "alt": "Ari Solomon holding custom cleats during batting practice on the field before the Team Israel World Baseball Classic preliminary game against the Miami Marlins",
+                "caption": "Batting practice on the field before the Team Israel World Baseball Classic preliminary game against the Marlins.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/team-israel-wbc-2023",
+                "label": "Team Israel WBC shoes →"
+              }
+            ]
+          },
+          {
+            "when": "April 2023",
+            "badge": null,
+            "title": "Jazz Chisholm's reveal",
+            "text": "Revealing to Jazz the cleats we designed together at spring training, delivered at opening week. He was visibly excited.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p002-800.webp",
+                "alt": "Ari Solomon revealing the custom cleats he and Jazz Chisholm designed together, as Jazz reacts, Citi Field, April 2023",
+                "caption": "Revealing the cleats Jazz Chisholm and I designed together, Citi Field, April 2023.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/jazz-chisholm-spring-training-2023",
+                "label": "The Jazz Chisholm story →"
+              }
+            ]
+          },
+          {
+            "when": "July 2023",
+            "badge": null,
+            "title": "Magic with Pete Alonso",
+            "text": "With magician Shlomo Levinger, revealing a one-of-one cleat for Pete Alonso through a magic act at Citi Field.",
+            "photos": [
+              {
+                "image": "images/images/portfolio/a1-p114-640.webp",
+                "alt": "Ari and magician Shlomo Levinger with Pete Alonso during the magic cleat reveal at Citi Field, July 2023",
+                "caption": "The magic reveal with Pete Alonso and Shlomo Levinger, Citi Field, July 2023. Photo: Dave Levinger",
+                "photo_credit": "Photo: Dave Levinger"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/pete-alonso-magic-levinger",
+                "label": "The magic reveal →"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "later",
+        "number": "09",
+        "when": "2023 to 2025",
+        "title": "2023 to 2025: bigger stages",
+        "paragraphs": [],
+        "facts": [],
+        "photos": [],
+        "links": [],
+        "moments": [
+          {
+            "when": "December 2023",
+            "badge": null,
+            "title": "AJ Brown",
+            "text": "With AJ Brown of the Eagles. One of my favorite photos ever.",
+            "photos": [
+              {
+                "image": "images/images/stories/wp-p128-800.webp",
+                "alt": "Ari Solomon with AJ Brown of the Philadelphia Eagles, December 2023",
+                "caption": "With AJ Brown of the Philadelphia Eagles, December 2023.",
+                "photo_credit": "Photo supplied by Ari Solomon"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/aj-brown-eagles",
+                "label": "AJ Brown cleats →"
+              }
+            ]
+          },
+          {
+            "when": "August 2025",
+            "badge": null,
+            "title": "Little League Classic",
+            "text": "Custom cleat deliveries to Juan Soto, Brandon Nimmo and Mark Vientos of the Mets ahead of the Little League Classic.",
+            "photos": [
+              {
+                "image": "images/images/portfolio/a1-p161-640.webp",
+                "alt": "Juan Soto receiving his comic-book-themed Little League Classic cleats, August 2025",
+                "caption": "Juan Soto receiving his Little League Classic cleats, August 2025. Photo: Alex Katz",
+                "photo_credit": "Photo: Alex Katz"
+              }
+            ],
+            "links": [
+              {
+                "url": "/work/mets-little-league-classic-2025",
+                "label": "Little League Classic deliveries →"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beyond-cleats",
+        "number": "10",
+        "when": "Building brands",
+        "title": "Beyond cleats",
+        "paragraphs": [
+          "Cleats were the start. I co-founded BLURRD, the sneaker-inspired golf glove brand featured in Forbes in November 2026. I run Lev Zahav Art, I'm co-owner of Aish Tamid Collective, and I founded One Minute Halacha, a free platform of short audio Torah lessons. I'm also a Yeshiva Rabbi at Shaarei Mevaseret Zion."
+        ],
+        "facts": [],
+        "photos": [],
+        "links": [
+          {
+            "url": "/ventures",
+            "label": "Lead Designer & Head of Special Projects"
+          },
+          {
+            "url": "/ventures",
+            "label": "Co-founder and owner; creative direction and design"
+          },
+          {
+            "url": "/ventures",
+            "label": "Founder and teacher"
+          },
+          {
+            "url": "/ventures",
+            "label": "Co-owner"
+          },
+          {
+            "url": "/ventures",
+            "label": "Runs the brand"
+          },
+          {
+            "url": "/ventures",
+            "label": "My companies & projects →"
+          }
+        ],
+        "moments": [],
+        "ventures": [
+          {
+            "name": "Stadium Custom Kicks",
+            "role": "Lead Designer & Head of Special Projects",
+            "logo": "images/images/ventures/stadium-custom-kicks.webp",
+            "url": "/ventures"
+          },
+          {
+            "name": "BLURRD",
+            "role": "Co-founder and owner; creative direction and design",
+            "logo": "images/images/ventures/blurrd.webp",
+            "url": "/ventures"
+          },
+          {
+            "name": "One Minute Halacha",
+            "role": "Founder and teacher",
+            "logo": "images/images/ventures/one-minute-halacha.webp",
+            "url": "/ventures"
+          },
+          {
+            "name": "Aish Tamid Collective",
+            "role": "Co-owner",
+            "logo": "images/images/ventures/aish-tamid.webp",
+            "url": "/ventures"
+          },
+          {
+            "name": "Lev Zahav Art",
+            "role": "Runs the brand",
+            "logo": "images/images/ventures/lev-zahav-art.webp",
+            "url": "/ventures"
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "number": "11",
+        "when": "Speaking",
+        "title": "Today: telling the story on stage",
+        "paragraphs": [
+          "Today I speak about creativity, purpose, starting over, and building a career between sports and Torah.",
+          "See my talks Invite Ari to Speak"
+        ],
+        "facts": [],
+        "photos": [],
+        "links": [
+          {
+            "url": "/speaking",
+            "label": "See my talks"
+          },
+          {
+            "url": "/book",
+            "label": "Invite Ari to Speak"
+          }
+        ],
+        "moments": []
+      }
+    ]
+  },
+  "five_minute_drop": {
+    "route": "/my-story/five-minute-drop",
+    "eyebrow": "2020 · Instagram Live",
+    "heading": "The 5-Minute Drop.",
+    "intro": "When COVID hit, I started The 5-Minute Drop, an Instagram Live series. I'd have a pro athlete on for a relaxed conversation, and at the end I'd reveal a free one-of-one piece of custom artwork, which I sent to the athlete on a canvas. The show premiered on June 18, 2020.",
+    "premiere_date": "2020-06-18",
+    "premiere_date_display": "June 18, 2020",
+    "premiere_note": "June 18, 2020 is the verified premiere date (US Eastern, 6PM EST as written on the announcement posts). Episode 1 is dated 2020-06-19 because that is the Jerusalem date of the Instagram post published after the live.",
+    "episodes": [
+      {
+        "number": 1,
+        "guest": "Kasimir Kaskisuo",
+        "date": "2020-06-19",
+        "url": "https://www.instagram.com/p/CBl8KW7lcsd/"
+      },
+      {
+        "number": 2,
+        "guest": "Eric Young Jr.",
+        "date": "2020-06-23",
+        "url": "https://www.instagram.com/p/CBwcqkjlF3J/"
+      },
+      {
+        "number": 3,
+        "guest": "michaelwalker13",
+        "date": "2020-06-26",
+        "url": "https://www.instagram.com/p/CB4ECH5lC1p/"
+      },
+      {
+        "number": 4,
+        "guest": "noahgragson",
+        "date": "2020-06-30",
+        "url": "https://www.instagram.com/p/CCCVqgeFAQ_/"
+      },
+      {
+        "number": 5,
+        "guest": "kittyelgato12",
+        "date": "2020-07-03",
+        "url": "https://www.instagram.com/p/CCKW2JJpSYD/"
+      },
+      {
+        "number": 6,
+        "guest": "canadiensmtl winger weisedale",
+        "date": "2020-07-07",
+        "url": "https://www.instagram.com/p/CCUXdFjpA9p/"
+      },
+      {
+        "number": 7,
+        "guest": "floridagators pitcher and All American hunte_barco7",
+        "date": "2020-07-09",
+        "url": "https://www.instagram.com/p/CCbWPv_lwtO/"
+      },
+      {
+        "number": 8,
+        "guest": "panthers rookie alcatraz__21",
+        "date": "2020-07-13",
+        "url": "https://www.instagram.com/p/CCj1M1rJ2Me/"
+      },
+      {
+        "number": 9,
+        "guest": "Cole Christiansen; _coletra1n",
+        "date": "2020-07-17",
+        "url": "https://www.instagram.com/p/CCuGhoxF5En/"
+      },
+      {
+        "number": 10,
+        "guest": "packers cornerback dashaun",
+        "date": "2020-07-21",
+        "url": "https://www.instagram.com/p/CC4YS_FJuBz/"
+      },
+      {
+        "number": 11,
+        "guest": "bluejaymbb guard _twannnnn",
+        "date": "2020-07-24",
+        "url": "https://www.instagram.com/p/CDAbb0QF8vq/"
+      },
+      {
+        "number": 12,
+        "guest": "4stillrunning",
+        "date": "2020-07-27",
+        "url": "https://www.instagram.com/p/CDJvRZtFlAo/"
+      },
+      {
+        "number": 13,
+        "guest": "miamidolphins RB patricklaird",
+        "date": "2020-08-01",
+        "url": "https://www.instagram.com/p/CDUvhI0lWZ_/"
+      },
+      {
+        "number": 14,
+        "guest": "nascar rcrracing driver anthonyalfredo",
+        "date": "2020-08-03",
+        "url": "https://www.instagram.com/p/CDZ4RegFTtS/"
+      },
+      {
+        "number": 15,
+        "guest": "former brooklynnets first round pick and pbaconnect champion and star briskuno",
+        "date": "2020-08-07",
+        "url": "https://www.instagram.com/p/CDkKZoxlAED/"
+      },
+      {
+        "number": 16,
+        "guest": "former MLB player and environmental activist chrisdickerson",
+        "date": "2020-08-10",
+        "url": "https://www.instagram.com/p/CDr9UDWAE3F/"
+      },
+      {
+        "number": 17,
+        "guest": "former braves rookie catcher williamcontreras42",
+        "date": "2020-08-14",
+        "url": "https://www.instagram.com/p/CD2Lv8CgM-a/"
+      },
+      {
+        "number": 18,
+        "guest": "chargers punter tyrlong2",
+        "date": "2020-08-19",
+        "url": "https://www.instagram.com/p/CEDGMQQAwJr/"
+      },
+      {
+        "number": 19,
+        "guest": "mets relief pitcher and 2016 All Star Brad Brach",
+        "date": "2020-08-22",
+        "url": "https://www.instagram.com/p/CEKsu04AxrB/"
+      },
+      {
+        "number": 20,
+        "guest": "orlandomagic guard viclawjr",
+        "date": "2020-08-24",
+        "url": "https://www.instagram.com/p/CEP9fR4gShM/"
+      },
+      {
+        "number": 21,
+        "guest": "former MLB infielder, current videographer and creator of the journeymanseries chasedarnaud",
+        "date": "2020-08-28",
+        "url": "https://www.instagram.com/p/CEalGF2As9i/"
+      },
+      {
+        "number": 22,
+        "guest": "atlantafalcons receiver w8k3mupruss",
+        "date": "2020-08-31",
+        "url": "https://www.instagram.com/p/CEh86PKAqgl/"
+      },
+      {
+        "number": 23,
+        "guest": "former MLB and KBO player and creator of xtraordinary_athletes xavier_scruggs",
+        "date": "2020-09-04",
+        "url": "https://www.instagram.com/p/CEsmCqMAd3J/"
+      },
+      {
+        "number": 24,
+        "guest": "Danny Valencia; former MLB player and Tokyo 2021 Olympian dvalencia22",
+        "date": "2020-09-11",
+        "url": "https://www.instagram.com/p/CE-k8DBgs_5/"
+      },
+      {
+        "number": 25,
+        "guest": "overtimelarry",
+        "date": "2020-09-14",
+        "url": "https://www.instagram.com/p/CFGU3rEgYD4/"
+      },
+      {
+        "number": 26,
+        "guest": "whitesox pitcher j.cordero52",
+        "date": "2020-09-18",
+        "url": "https://www.instagram.com/p/CFSI27dgC1s/"
+      },
+      {
+        "number": 27,
+        "guest": "lomogram",
+        "date": "2020-10-02",
+        "url": "https://www.instagram.com/p/CF0pehXgwcI/"
+      },
+      {
+        "number": 28,
+        "guest": "jonjayu",
+        "date": "2020-10-06",
+        "url": "https://www.instagram.com/p/CF-9VqrgX5L/"
+      },
+      {
+        "number": 29,
+        "guest": "iam_jcraw",
+        "date": "2020-10-16",
+        "url": "https://www.instagram.com/p/CGYiFEZA7OP/"
+      },
+      {
+        "number": 30,
+        "guest": "__jv90__",
+        "date": "2020-10-21",
+        "url": "https://www.instagram.com/p/CGnL0iXAMD1/"
+      },
+      {
+        "number": 31,
+        "guest": "ufc figther austinhubb155",
+        "date": "2020-10-29",
+        "url": "https://www.instagram.com/p/CG6VzFKAzWt/"
+      },
+      {
+        "number": 32,
+        "guest": null,
+        "date": null,
+        "url": null
+      },
+      {
+        "number": 33,
+        "guest": "nlopez3",
+        "date": "2020-11-24",
+        "url": "https://www.instagram.com/p/CH9B1_Egrzf/"
+      },
+      {
+        "number": 34,
+        "guest": "sagreeney",
+        "date": "2020-12-06",
+        "url": "https://www.instagram.com/p/CIeBRHIgSRR/"
+      },
+      {
+        "number": 35,
+        "guest": "razorblaydes265",
+        "date": "2020-12-09",
+        "url": "https://www.instagram.com/p/CIjks7ugmuq/"
+      },
+      {
+        "number": 36,
+        "guest": "first German player to play in the MLB Braunerhulk",
+        "date": "2020-12-14",
+        "url": "https://www.instagram.com/p/CIwqKp0gk0e/"
+      },
+      {
+        "number": 37,
+        "guest": "joseshortytorres",
+        "date": "2020-12-23",
+        "url": "https://www.instagram.com/p/CJHdwXQgjJj/"
+      },
+      {
+        "number": 38,
+        "guest": "vikings Rookie CB harrisonhandd",
+        "date": "2021-01-01",
+        "url": "https://www.instagram.com/p/CJfBNxPA3fk/"
+      },
+      {
+        "number": 39,
+        "guest": "alexyoung23",
+        "date": "2021-01-07",
+        "url": "https://www.instagram.com/p/CJuPB8QAsmQ/"
+      },
+      {
+        "number": 40,
+        "guest": null,
+        "date": null,
+        "url": null
+      },
+      {
+        "number": 41,
+        "guest": "lacrosse legend wesleyberg14",
+        "date": "2021-01-26",
+        "url": "https://www.instagram.com/p/CKfQ91uAKKu/"
+      },
+      {
+        "number": 42,
+        "guest": "miggyslocker",
+        "date": "2021-02-03",
+        "url": "https://www.instagram.com/p/CK0FCJZAJ9X/"
+      },
+      {
+        "number": 43,
+        "guest": "paulsewald",
+        "date": "2021-02-12",
+        "url": "https://www.instagram.com/p/CLM99QMAMr7/"
+      },
+      {
+        "number": 44,
+        "guest": "nfl draft prospect and just an awesome overall dude janariusrobinson",
+        "date": "2021-03-02",
+        "url": "https://www.instagram.com/p/CL5jKPuAEtq/"
+      },
+      {
+        "number": 45,
+        "guest": "camchidamma",
+        "date": "2021-03-21",
+        "url": "https://www.instagram.com/p/CMsS51ugKsj/"
+      },
+      {
+        "number": 46,
+        "guest": "nfldraft prospect mike_playmaker",
+        "date": "2021-04-09",
+        "url": "https://www.instagram.com/p/CNbYca_gR2k/"
+      },
+      {
+        "number": 47,
+        "guest": "julianmlove",
+        "date": "2021-04-16",
+        "url": "https://www.instagram.com/p/CNtXYz5gsC4/"
+      },
+      {
+        "number": 48,
+        "guest": "tamatzek",
+        "date": "2021-06-14",
+        "url": "https://www.instagram.com/p/CQHDm2Bguhu/"
+      },
+      {
+        "number": 49,
+        "guest": null,
+        "date": null,
+        "url": null
+      },
+      {
+        "number": 50,
+        "guest": "luke_williams0",
+        "date": "2021-07-28",
+        "url": "https://www.instagram.com/p/CR4G-ikgog8/"
+      },
+      {
+        "number": 51,
+        "guest": "_too_wavyy_",
+        "date": "2021-09-03",
+        "url": "https://www.instagram.com/p/CTXWKQ9gUDT/"
+      },
+      {
+        "number": 52,
+        "guest": null,
+        "date": null,
+        "url": null
+      },
+      {
+        "number": 53,
+        "guest": "_tisaacs10",
+        "date": "2022-02-11",
+        "url": "https://www.instagram.com/p/CZ0nyzhghgv/"
+      }
+    ]
+  }
+}

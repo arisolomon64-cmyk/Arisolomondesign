@@ -1,0 +1,1800 @@
+{
+  "note": "Photo credits for images that had photo_credit: null in package 18. Apply these credits to the same image paths. Logos are listed separately and should stay without a photo credit.",
+  "convention_for_photos_ari_supplied": "Photo supplied by Ari Solomon",
+  "convention_note": "The current redesign site uses \"Photo supplied by Ari Solomon\" for photos Ari supplied (homepage story portrait and Speaking background). Photos that the portfolio register credits to Stadium Custom Kicks keep \"Photo: Stadium Custom Kicks\".",
+  "credits": [
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p035-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p197-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p114-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p405-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p132-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p133-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p136-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p191-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p192-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p193-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p181-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p254-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p256-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "01_bio_about.json",
+      "image": "images/images/stories/wp-p324-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/stories/wp-p289-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "04_speaking.json",
+      "image": "images/redesign/ari/ari-speaking-background-bucs-2022.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "Current redesign site credit for Ari-supplied photos"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/players/abrams-1200.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same image credited Photo: Stadium Custom Kicks elsewhere in package 18"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p128-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/a1-p160-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p125-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p401-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/players/degrom-1200.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Gallery manifest credits the deGrom cleat image Photo: Stadium Custom Kicks"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p305-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p002-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p098-800.webp",
+      "photo_credit": "Photo supplied by Ari Solomon",
+      "basis": "From Ari's website photos album; current site convention for photos Ari supplied is Photo supplied by Ari Solomon"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/players/kelenic-1200.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same image credited Photo: Stadium Custom Kicks elsewhere in package 18"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p141-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p296-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/stories/wp-p049-800.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "portfolio credit for the same photo id"
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/mike-trout-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/juan-soto-640.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/bobby-witt-jr-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/manny-machado-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/jose-altuve-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/yordan-alvarez-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/pete-alonso-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/blake-snell-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/cody-bellinger-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/dylan-beavers-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/chase-burns-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/michael-busch-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/carlos-cortes-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/zac-gallen-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/zack-gelof-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/porter-hodge-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/jackson-holliday-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/ryan-jeffers-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/carter-jensen-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/josh-jung-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/royce-lewis-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/nolan-mclean-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/colson-montgomery-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/adrian-morejon-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/max-muncy-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/zach-neto-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/andrew-painter-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/jeremy-pena-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/ceddanne-rafaela-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/kumar-rocker-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/cam-schlittler-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/noah-schultz-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/bryson-stott-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/will-warren-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/james-wood-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "08_topps_2026.json",
+      "image": "images/images/topps-2026/trey-yesavage-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same Topps 2026 set; credited Topps images in package 18 use Photo: Stadium Custom Kicks. Album 3 credit rule: Stadium Custom Kicks unless attributed to Ari."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/ari-aj-brown-hero.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "16_CLAUDE_DESIGN_PACKAGE CREDITS.csv and handoff: AJ Brown hero is Stadium Custom Kicks"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/players/abrams-1200.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Same image credited Photo: Stadium Custom Kicks elsewhere in package 18"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/players/degrom-640.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "Gallery manifest credits the deGrom cleat image Photo: Stadium Custom Kicks"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/max-scherzer-design-poster.webp",
+      "photo_credit": "Video: Ari Solomon.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/alex-cora-alcs.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/diaz-cleats.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/eugenio-suarez-venezuela.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/ryan-smith-ali.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/sandy-alcantara.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/kolten-wong.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/christian-yelich.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/kelenic-series.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/degrom-first-cleats.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/vazquez-woody-buzz.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/matzek-independence.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/salvy-hrd-2021.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/dominguez-martian-2021.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/brennan-davis-2021.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/jalen-hurts-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/reed-blankenship-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/cam-bynum-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tyler-warren-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/quenton-nelson-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/josh-downs-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/mike-evans-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/andrew-adams-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/christian-benford-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tyler-smith-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/cardinals-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/greg-joseph-israel.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tyrann-mathieu-mcmc.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tatis-dbz-2023.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tatis-city-connect-2023.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tatis-camo-2023.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/glasnow-2021.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/ketel-marte.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/higashioka-camo.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/alonso-jrd.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/judge-fanatics.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/tennessee-baseball.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/baylor-baseball.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/lsu-baseball.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/cleats-for-kids-tx.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/denver-lacrosse.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/carrasco-v074-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/trevino-v072-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/hilliard-v004-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/contreras-v107-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/rojas-city-connect.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks. Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/escobar-v076-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/logan-ryan-v089-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/bucs-v041-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/urquidy-v012-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/quintana-v015-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/alvarez-v090-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/wisdom-v084-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/rangers-v027-poster.webp",
+      "photo_credit": "Video: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/acuna-players-weekend-2025.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/archive/elly-gingy-2024.webp",
+      "photo_credit": "Photo: Cincinnati Reds.",
+      "basis": "archive item credit in 06b_archive.json"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/cleats/ronald-acuna-jr-players-weekend-2025.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "16_CLAUDE_DESIGN_PACKAGE CREDITS.csv"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/cleats/aj-brown-cleats-design-render.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "basis": "16_CLAUDE_DESIGN_PACKAGE CREDITS.csv"
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/cleats/mike-evans-mcmc-2023.webp",
+      "photo_credit": "Photo: Kyle Zedaker/Tampa Bay Buccaneers",
+      "basis": "16_CLAUDE_DESIGN_PACKAGE CREDITS.csv"
+    }
+  ],
+  "still_unknown": [
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/projects/muncy.jpg",
+      "alt": "Max Muncy's Tommy Lasorda tribute cleat, Dodger blue with a skyline, the number 2, 1927-2021 and 'I bleed Dodger blue'",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/players/schwarber-1200.webp",
+      "alt": "Kyle Schwarber's NLCS custom cleats",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/players/soto-1200.webp",
+      "alt": "Juan Soto's New York-themed custom cleats",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/reel/reel04.webp",
+      "alt": "Team Israel player reviewing custom cleats with Ari Solomon",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    },
+    {
+      "file": "06_case_studies.json",
+      "image": "images/images/projects/vazquez.jpg",
+      "alt": "Christian Vázquez's Toy Story cleats: a Woody cow-print cleat and a Buzz Lightyear galaxy cleat",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/cleats/kyle-schwarber-nlcs-2022.webp",
+      "alt": "Kyle Schwarber's 2022 NLCS custom cleats",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/players/soto-640.webp",
+      "alt": "Juan Soto's New York-themed cleat with a yellow lace tag",
+      "photo_credit": null,
+      "recommendation": "Leave the credit blank. Do not invent a photographer. Do not use Courtesy of Ari Solomon; that phrase is not the established convention."
+    }
+  ],
+  "logos_no_photo_credit": [
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/logos-dark/teams/baylor.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/ventures/stadium-custom-kicks.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/ventures/blurrd.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/ventures/one-minute-halacha.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/ventures/aish-tamid.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "02_my_story.json",
+      "image": "images/images/ventures/lev-zahav-art.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "04_speaking.json",
+      "image": "images/redesign/ari-solomon-design-logo.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/ari-solomon-design-logo.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/redesign/brand/signature-white.svg",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/new-york-yankees.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/disney.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/dallas-cowboys.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/american-express.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/citi.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/mlbpa.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/los-angeles-dodgers.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/fanatics.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/philadelphia-eagles.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/topps.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/new-york-mets.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/adidas.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/instagram.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/boston-red-sox.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/new-balance.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/san-francisco-49ers.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/ford.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/atlanta-braves.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/pg.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/philadelphia-phillies.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/snapple.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/tampa-bay-buccaneers.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/7-eleven.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/alabama.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/ventures/stadium-custom-kicks.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/ventures/blurrd.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/ventures/one-minute-halacha.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/ventures/aish-tamid.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/ventures/lev-zahav-art.webp",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/jack-daniels.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/st-louis-cardinals.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/haribo.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/ucla.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/instacart.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/seattle-mariners.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/yahoo.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/denver-broncos.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/kpmg.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/kansas-city-royals.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/workday.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/baltimore-ravens.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/vanguard.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/texas-am.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/miami-dolphins.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/groupon.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/oklahoma.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/buffalo-bills.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/asana.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/minnesota-vikings.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/seatgeek.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/washington-nationals.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/st-jude.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/indianapolis-colts.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/gong.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/michigan-state.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/washington-commanders.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/icee.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/tennessee.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/netapp.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/houston-texans.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/llws.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/arizona-cardinals.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/american-cancer-society.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/oakland-athletics.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/israel-national-baseball-team.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/miami-marlins.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/tampa-bay-rays.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/madd.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/kansas.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/intercontinental-miami.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/texas-childrens.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/virginia.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/upmc-childrens.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/klutch-sports.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/illinois.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/wbhof.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/la-convention-center.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/villanova.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/octagon.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/united-hatzalah.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/vanderbilt.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/bbyo.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/ncsy.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/pitt.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/spice-world.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/freeform.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/arizona-state.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/avalonbay.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/taylor-morrison.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/tcu.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/gordon-brothers.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/milliman.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/kansas-state.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/transperfect.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/tricentis.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/boston-college.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/athletes-first.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/twin-cities-orthopedics.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/baylor.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/hapoel-jerusalem.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/rimas-sports.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/mississippi-state.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/monarch-health.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/prasco.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/stony-brook.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/arisglobal.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/functional-devices.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/creighton.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/moolah-kicks.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/state-affairs.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/northern-illinois.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/illicit.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/acquire-up.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/kent-state.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/arctiq.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/gordon-companies.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/south-alabama.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/vstock-transfer.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/ic-group.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/high-point.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/visit-corpus-christi.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/i-want-to-mow-your-lawn.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/evansville.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/finns-fighters.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/project-nicu.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/ut-chattanooga.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/nova-pediatric.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/thomas-pest-services.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/fairleigh-dickinson.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/apex-baseball.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/poudre-valley-rea.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/teams/nebraska-omaha.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/tidewater-logistics.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/awrs.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/dyouville.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/noble-care.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/sports-academy.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/oakland-city.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/young-israel-teaneck.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/dkja.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/teams/montreat.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/israel-national-news.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/the-jewish-link.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/jewish-standard.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/jewish-press.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/thrive-global.svg",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/times-of-israel.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/bleacher-report.svg",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/the-athletic.svg",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/tmz-sports.svg",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/new-york-daily-news.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/wfan.svg",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/milwaukee-journal-sentinel.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    },
+    {
+      "file": "12_other_pages.json",
+      "image": "images/images/logos-dark/press/dodger-nation.png",
+      "photo_credit": null,
+      "recommendation": "Logo or team mark, not a photograph. No photo credit should be shown."
+    }
+  ]
+}

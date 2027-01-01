@@ -1,0 +1,1162 @@
+{
+  "note": "Cause fills for MCMC photos whose cause was empty in package 18. Only causes verified in the approved MCMC roster are included. The 23 Colts 2025 records with a pending photo credit stay out.",
+  "colts_2025_pending_photo_credit": {
+    "send": false,
+    "count": 23,
+    "reason": "All 23 records are CONFIRMED but publication YELLOW, and photo_credit is still \"pending\". Credits are not confirmed, so these records stay out."
+  },
+  "cause_fills": [
+    {
+      "id": "MCMC-2023-indianapolis-colts-adetomiwa-adebawore-1",
+      "player": "Adetomiwa Adebawore",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Disease Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-mo-alie-cox-1",
+      "player": "Mo Alie-Cox",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-liam-anderson-1",
+      "player": "Liam Anderson",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-tony-brown-1",
+      "player": "Tony Brown",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Caregiver Appreciation",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-taven-bryan-1",
+      "player": "Taven Bryan",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Trafficking",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-cameron-mcgrone-1",
+      "player": "Cameron McGrone",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Autism Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-marcel-dabo-1",
+      "player": "Marcel Dabo",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-darrell-baker-jr-1",
+      "player": "Darrell Baker Jr.",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Autism Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-josh-downs-1",
+      "player": "Josh Downs",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Homelessness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-samson-ebukam-1",
+      "player": "Samson Ebukam",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Humanitarianism",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-blake-freeland-1",
+      "player": "Blake Freeland",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-matt-gay-1",
+      "player": "Matt Gay",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Military Support",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-tyler-goodson-1",
+      "player": "Tyler Goodson",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-grant-stuard-1",
+      "player": "Grant Stuard",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Disadvantaged Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-darren-hall-1",
+      "player": "Darren Hall",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Substance Abuse",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-arlington-hambright-1",
+      "player": "Arlington Hambright",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Cancer Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-ronnie-harrison-jr-1",
+      "player": "Ronnie Harrison Jr.",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-eric-johnson-ii-1",
+      "player": "Eric Johnson II",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Military",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-jaylon-jones-1",
+      "player": "Jaylon Jones",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-julian-blackmon-1",
+      "player": "Julian Blackmon",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Trafficking",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-ryan-kelly-1",
+      "player": "Ryan Kelly",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Pregnancy",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-lewis-kidd-1",
+      "player": "Lewis Kidd",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-chris-lammons-1",
+      "player": "Chris Lammons",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-isaiah-land-1",
+      "player": "Isaiah Land",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Cancer Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-will-mallory-1",
+      "player": "Will Mallory",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Cancer Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-jake-martin-1",
+      "player": "Jake Martin",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Animals",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-isaiah-mckenzie-1",
+      "player": "Isaiah McKenzie",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Women in Flag",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-d-j-montgomery-1",
+      "player": "D.J. Montgomery",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-al-quadin-muhammad-1",
+      "player": "Al-Quadin Muhammad",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-dayo-odeyingbo-1",
+      "player": "Dayo Odeyingbo",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Pediatric Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-alec-pierce-1",
+      "player": "Alec Pierce",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Pediatric Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-bernhard-raimann-1",
+      "player": "Bernhard Raimann",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-amari-rodgers-1",
+      "player": "Amari Rodgers",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-sam-ehlinger-1",
+      "player": "Sam Ehlinger",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Drug Prevention",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-rigoberto-sanchez-1",
+      "player": "Rigoberto Sanchez",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Cancer Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-zavier-scott-1",
+      "player": "Zavier Scott",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth Health/Wellness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-josh-sills-1",
+      "player": "Josh Sills",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-braden-smith-1",
+      "player": "Braden Smith",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Disability",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-grover-stewart-1",
+      "player": "Grover Stewart",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mentorship, Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-trey-sermon-1",
+      "player": "Trey Sermon",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-tyquan-lewis-1",
+      "player": "Tyquan Lewis",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Alzheimers",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-jelani-woods-1",
+      "player": "Jelani Woods",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-adetomiwa-adebawore-1",
+      "player": "Adetomiwa Adebawore",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Disease Awareness/Prevention",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-alec-pierce-1",
+      "player": "Alec Pierce",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Breast Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-anthony-gould-1",
+      "player": "Anthony Gould",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-anthony-richardson-1",
+      "player": "Anthony Richardson",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Youth Empowerment",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-ashton-dulin-1",
+      "player": "Ashton Dulin",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Pancreatic Cancer/Suicicide Prevention",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-ashton-dulin-2",
+      "player": "Ashton Dulin",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Pancreatic Cancer/Suicicide Prevention",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-ashton-dulin-3",
+      "player": "Ashton Dulin",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Pancreatic Cancer/Suicicide Prevention",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-atonio-mafi-1",
+      "player": "Atonio Mafi",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Disease Awareness/Prevention",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-bernhard-raimann-1",
+      "player": "Bernhard Raimann",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Brain Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-blake-freeland-1",
+      "player": "Blake Freeland",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-braden-smith-1",
+      "player": "Braden Smith",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Homeless",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-d-j-montgomery-1",
+      "player": "D.J. Montgomery",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Gun Violence",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-dalton-tucker-1",
+      "player": "Dalton Tucker",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-david-long-jr-1",
+      "player": "David Long Jr.",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Disadvantaged Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-dayo-odeyingbo-1",
+      "player": "Dayo Odeyingbo",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-e-j-speed-1",
+      "player": "E.J. Speed",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-grant-stuard-1",
+      "player": "Grant Stuard",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Childhood Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-grover-stewart-1",
+      "player": "Grover Stewart",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Young Male Empowerment",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-isaiah-land-1",
+      "player": "Isaiah Land",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-jason-bean-1",
+      "player": "Jason Bean",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-jaylin-simpson-1",
+      "player": "Jaylin Simpson",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-jaylon-carlies-1",
+      "player": "Jaylon Carlies",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-jaylon-jones-1",
+      "player": "Jaylon Jones",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-josh-downs-1",
+      "player": "Josh Downs",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Community Service",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-julian-blackmon-1",
+      "player": "Julian Blackmon",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-liam-anderson-1",
+      "player": "Liam Anderson",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-luke-rhodes-1",
+      "player": "Luke Rhodes",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Religion",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-marcel-dabo-1",
+      "player": "Marcel Dabo",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-matt-goncalves-1",
+      "player": "Matt Goncalves",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-michael-pittman-jr-1",
+      "player": "Michael Pittman Jr.",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Disabilities",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-nick-cross-1",
+      "player": "Nick Cross",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-raekwon-davis-1",
+      "player": "Raekwon Davis",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-rigoberto-sanchez-1",
+      "player": "Rigoberto Sanchez",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer Awareness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-rodney-thomas-ii-1",
+      "player": "Rodney Thomas II",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-ryan-kelly-1",
+      "player": "Ryan Kelly",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Disabilities",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-sam-ehlinger-1",
+      "player": "Sam Ehlinger",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Drug Abuse",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-samuel-womack-iii-1",
+      "player": "Samuel Womack III",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Law enforcement",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-sean-mckeon-1",
+      "player": "Sean McKeon",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-segun-olubi-1",
+      "player": "Segun Olubi",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Disadvantaged Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-taven-bryan-1",
+      "player": "Taven Bryan",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Humanitarian",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-tanor-bortolini-1",
+      "player": "Tanor Bortolini",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-trevor-denbow-1",
+      "player": "Trevor Denbow",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-trey-sermon-1",
+      "player": "Trey Sermon",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-tyler-goodson-1",
+      "player": "Tyler Goodson",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-will-fries-1",
+      "player": "Will Fries",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Milatary Appreciation/Support",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-danny-pinter-1",
+      "player": "Danny Pinter",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Firefighter Remeberance",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-kylen-granson-1",
+      "player": "Kylen Granson",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2024-minnesota-vikings-dalton-risner-1",
+      "player": "Dalton Risner",
+      "team": "Minnesota Vikings",
+      "year": 2024,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-arkeem-byrd-1",
+      "player": "Arkeem Byrd",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-ben-ellefson-1",
+      "player": "Ben Ellefson",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-charlie-frye-1",
+      "player": "Charlie Frye",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-chris-o-hara-1",
+      "player": "Chris O Hara",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-curtis-modkins-1",
+      "player": "Curtis Modkins",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-dalmin-gibson-1",
+      "player": "Dalmin Gibson",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-derron-montgomery-1",
+      "player": "Derron Montgomery",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-imarjaye-albury-1",
+      "player": "Imarjaye Albury",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-jasper-brinkley-1",
+      "player": "Jasper Brinkley",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-keenan-mc-cardell-1",
+      "player": "Keenan Mc Cardell",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Cancer/Medical",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-kwesi-1",
+      "player": "Kwesi",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-matt-daniels-1",
+      "player": "Matt Daniels",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Other",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-mike-pettine-1",
+      "player": "Mike Pettine",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Mental Health",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-mike-siravo-1",
+      "player": "Mike Siravo",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Special Needs",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-pat-hill-1",
+      "player": "Pat Hill",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-ryan-cordell-1",
+      "player": "Ryan Cordell",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Health & Wellness",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-tony-sorrentino-1",
+      "player": "Tony Sorrentino",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Cancer/Medical",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-jalen-nailor-1",
+      "player": "Jalen Nailor",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-jalen-redmond-1",
+      "player": "Jalen Redmond",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Cancer/Medical",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-ryan-kelly-1",
+      "player": "Ryan Kelly",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Pregnancy resources",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-tai-felton-1",
+      "player": "Tai Felton",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Other",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-theo-jackson-1",
+      "player": "Theo Jackson",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "cause": "Youth Initiatives",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-kristin-ballard-1",
+      "player": "Kristin Ballard",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Spinal Muscular Atrophy",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-deforest-buckner-1",
+      "player": "DeForest Buckner",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Trafficking",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-quenton-nelson-1",
+      "player": "Quenton Nelson",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Cancer",
+      "basis": "approved MCMC roster, same player, team and year"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-ike-boettger-1",
+      "player": "Ike Boettger",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-andrew-ogletree-1",
+      "player": "Andrew Ogletree",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Youth",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-chris-ballard-general-manager-1",
+      "player": "Chris Ballard General Manager",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Spinal Muscular Atrophy",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    },
+    {
+      "id": "MCMC-2023-indianapolis-colts-head-coach-shane-steichen-1",
+      "player": "Head Coach Shane Steichen",
+      "team": "Indianapolis Colts",
+      "year": 2023,
+      "cause": "Autism Awareness",
+      "basis": "approved MCMC roster, same team and year, documented name variant"
+    }
+  ],
+  "causes_still_missing": [
+    {
+      "id": "MCMC-2024-indianapolis-colts-jonathan-taylor-1",
+      "player": "Jonathan Taylor",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "organization": "Pat Tillman Foundation",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-jonathan-taylor-2",
+      "player": "Jonathan Taylor",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "organization": "Pat Tillman Foundation",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-laquon-treadwell-1",
+      "player": "Laquon Treadwell",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "organization": "Lead the Way Foundation",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2024-indianapolis-colts-zaire-franklin-1",
+      "player": "Zaire Franklin",
+      "team": "Indianapolis Colts",
+      "year": 2024,
+      "organization": "National Multiple Sclerosis Society",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-indianapolis-colts-anthony-gould-1",
+      "player": "Anthony Gould",
+      "team": "Indianapolis Colts",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-indianapolis-colts-matt-goncalves-1",
+      "player": "Matt Goncalves",
+      "team": "Indianapolis Colts",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-indianapolis-colts-mike-hilton-1",
+      "player": "Mike Hilton",
+      "team": "Indianapolis Colts",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-indianapolis-colts-mo-alie-cox-1",
+      "player": "Mo Alie-Cox",
+      "team": "Indianapolis Colts",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-indianapolis-colts-zaire-franklin-1",
+      "player": "Zaire Franklin",
+      "team": "Indianapolis Colts",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-chris-reed-1",
+      "player": "Chris Reed",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "American Heart Association and Chuck Reed Memoriable Fund",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-chris-reed-2",
+      "player": "Chris Reed",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "American Heart Association and Chuck Reed Memoriable Fund",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-brian-angelichio-1",
+      "player": "Brian Angelichio",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-joshua-dobbs-1",
+      "player": "Joshua Dobbs",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "Astrordinary",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-joshua-dobbs-2",
+      "player": "Joshua Dobbs",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "Astrordinary",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-joshua-dobbs-3",
+      "player": "Joshua Dobbs",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "Astrordinary",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-t-j-hockenson-1",
+      "player": "T.J. Hockenson",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "Warrior Rising",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-t-j-hockenson-2",
+      "player": "T.J. Hockenson",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "Warrior Rising",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2023-minnesota-vikings-t-j-hockenson-3",
+      "player": "T.J. Hockenson",
+      "team": "Minnesota Vikings",
+      "year": 2023,
+      "organization": "Warrior Rising",
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-isaiah-rodgers-1",
+      "player": "Isaiah Rodgers",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-tj-hockenson-1",
+      "player": "TJ Hockenson",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-minnesota-vikings-walter-rouse-1",
+      "player": "Walter Rouse",
+      "team": "Minnesota Vikings",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    },
+    {
+      "id": "MCMC-2025-miami-dolphins-joe-cardona-1",
+      "player": "Joe Cardona",
+      "team": "Miami Dolphins",
+      "year": 2025,
+      "organization": null,
+      "cause": null,
+      "reason": "No verified cause for this player, team and year in the approved roster"
+    }
+  ]
+}

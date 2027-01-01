@@ -1,0 +1,7 @@
+{
+  "route": "/portfolio",
+  "recommendation": "Keep /portfolio as a 301 redirect to /work. Do not make it a separate page.",
+  "to": "/work",
+  "status": 301,
+  "reason": "The gallery is the Gallery view of /work in the package 18 structure. There is no separate gallery route."
+}

@@ -1,0 +1,93 @@
+{
+  "note": "Project cards that currently show a logo instead of a photo of the work. A photo is supplied only when a publication-safe credited file already exists on the site.",
+  "cards": [
+    {
+      "href": "/work/alex-cora-alcs-2021",
+      "title": "Alex Cora: ALCS Game 3",
+      "image": "images/images/archive/alex-cora-alcs.webp",
+      "image_alt": "Group photo at Fenway Park with Alex Cora and the custom shoes",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "status": "supplied"
+    },
+    {
+      "href": "/work/edwin-diaz-wild-card-2022",
+      "title": "Edwin Díaz: 2022 Wild Card",
+      "image": "images/images/archive/diaz-cleats.webp",
+      "image_alt": "Custom cleats for Edwin Díaz of the Mets for the 2022 Wild Card Series",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "status": "supplied"
+    },
+    {
+      "href": "/work/carlos-carrasco-cookie-monster-2022",
+      "title": "Carlos Carrasco: Cookie Monster",
+      "image": "images/images/archive/carrasco-v074-poster.webp",
+      "image_alt": "Carlos Carrasco Cookie Monster-inspired cleats",
+      "photo_credit": "Video: Stadium Custom Kicks",
+      "status": "supplied",
+      "note": "Poster frame from the Stadium Custom Kicks video already used on the archive."
+    },
+    {
+      "href": "/work/jonathan-india-reds-2023",
+      "title": "Jonathan India: Reds City Connect",
+      "image": null,
+      "status": "none",
+      "reason": "No publication-safe photo of this pair is in the site or evidence files."
+    },
+    {
+      "href": "/work/oneil-cruz-el-mono-2022",
+      "title": "Oneil Cruz: El Mono Cleats",
+      "image": null,
+      "status": "none",
+      "reason": "No publication-safe photo of this pair is in the site or evidence files."
+    },
+    {
+      "href": "/work/jazz-chisholm-bahamas-2025",
+      "title": "Jazz Chisholm Jr.: Bahamas 2025",
+      "image": null,
+      "status": "none",
+      "reason": "The available image is a watermarked Getty photo, which stays off the site. The MLB.com screenshot is evidence only."
+    },
+    {
+      "href": "/my-story/five-minute-drop",
+      "title": "The 5-Minute Drop",
+      "image": null,
+      "status": "none",
+      "reason": "No verified photo of the 5-Minute Drop itself. The Instagram logo stays."
+    },
+    {
+      "href": "/ventures",
+      "title": "Stadium Custom Kicks",
+      "image": null,
+      "status": "none",
+      "reason": "The card already uses the official Stadium Custom Kicks logo. No separate approved product photo was added for this card."
+    },
+    {
+      "href": "/ventures",
+      "title": "BLURRD",
+      "image": null,
+      "status": "none",
+      "reason": "The card already uses the official BLURRD logo. Venture product images were not previously approved and credited for this personal site."
+    },
+    {
+      "href": "/ventures",
+      "title": "One Minute Halacha",
+      "image": null,
+      "status": "none",
+      "reason": "The card already uses the official One Minute Halacha logo. No approved product photo for this card."
+    },
+    {
+      "href": "/ventures",
+      "title": "Aish Tamid Collective",
+      "image": null,
+      "status": "none",
+      "reason": "The card already uses the official Aish Tamid Collective logo. Product images in the venture workspace were not previously approved and credited for this personal site."
+    },
+    {
+      "href": "/ventures",
+      "title": "Lev Zahav Art",
+      "image": null,
+      "status": "none",
+      "reason": "The card already uses the official Lev Zahav Art logo. Product images in the venture workspace were not previously approved and credited for this personal site."
+    }
+  ]
+}

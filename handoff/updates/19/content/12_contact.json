@@ -1,0 +1,13 @@
+{
+  "route": "/contact",
+  "heading": "Say hello",
+  "paragraphs": [
+    "If you would like me to speak at your school, community, team or event, the invite form is the best way to reach me.",
+    "For press, a collaboration, or a general question, use the form on this page."
+  ],
+  "invite_link": {
+    "url": "/invite",
+    "label": "Invite Ari to Speak"
+  },
+  "note": "No email address. The page points speaking inquiries to the invite form."
+}

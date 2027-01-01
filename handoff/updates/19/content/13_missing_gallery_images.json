@@ -1,0 +1,47 @@
+{
+  "note": "Seven gallery images missing from the current build. None is sent as a replacement file in this content package. Media is staged separately only when a publication-safe credited file exists.",
+  "items": [
+    {
+      "title": "Mike Evans",
+      "missing_file": "/redesign/cleats/mike-evans-gold-2021.webp",
+      "decision": "stays out",
+      "reason": "No file of the 2021 gold Mike Evans cleat was found. The existing Mike Evans photo is the 2023 My Cause My Cleats pair, a different subject."
+    },
+    {
+      "title": "Ronald Acuña Jr.",
+      "missing_file": "/redesign/cleats/ronald-acuna-jr-topps-2026.webp",
+      "decision": "stays out as a new file",
+      "reason": "The missing filename does not exist. Credited finished Topps 2026 photos of Ronald Acuña Jr. already exist on the site, for example /images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg, credit Photo: Stadium Custom Kicks. Claude can point this favorite at that existing file if a substitute of the same subject is wanted. No new file is added under the missing name."
+    },
+    {
+      "title": "Kyle Schwarber",
+      "missing_file": "/redesign/cleats/kyle-schwarber-schwarburger-2024.webp",
+      "decision": "stays out",
+      "reason": "No Schwarburger 2024 file was found. The existing Schwarber photo is the 2022 NLCS pair, a different subject."
+    },
+    {
+      "title": "CJ Abrams",
+      "missing_file": "/redesign/cleats/cj-abrams-cherry-blossom-2024.webp",
+      "decision": "stays out",
+      "reason": "No Cherry Blossom 2024 file was found. The existing Abrams photo is the 2024 All-Star alien pair, a different subject."
+    },
+    {
+      "title": "On the field · MLB",
+      "missing_file": "/images/portfolio/a2-p019-640.webp",
+      "decision": "stays out",
+      "reason": "a2-p019 is a byte-identical duplicate of a2-p018, which is already published. It is not a separate photo."
+    },
+    {
+      "title": "Live design session",
+      "missing_file": "/images/portfolio/a1-p015-640.webp",
+      "decision": "stays out",
+      "reason": "Album 1 P015 is marked do not publish because a child is in the photo."
+    },
+    {
+      "title": "Pregame on the field",
+      "missing_file": "/images/portfolio/a2-p030-640.webp",
+      "decision": "stays out",
+      "reason": "The album record describes a baby photograph on the cleats, and this photo was not included in the published portfolio. It is not treated as publication-safe."
+    }
+  ]
+}

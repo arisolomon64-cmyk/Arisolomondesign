@@ -1,0 +1,528 @@
+{
+  "count": 54,
+  "note": "The 51 press items on /media in published order (items 1-16 name Ari; items 17-51 are coverage of his designs). names_ari marks items that name Ari. url is null where the item is print or has no working link.",
+  "items": [
+    {
+      "order": 1,
+      "outlet": "The Wall Street Journal",
+      "headline": "Measuring Success in Feet",
+      "date": "2023",
+      "url": null,
+      "outlet_logo": "images/redesign/logos/press/wall-street-journal.png",
+      "type": "print article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 2,
+      "outlet": "Forbes",
+      "headline": "Minor League Pitcher Alex Katz's Artistic Footwear Customization Business Is Spreading Beyond Baseball",
+      "date": "2021-07-08",
+      "url": "https://www.forbes.com/sites/timnewcomb/2021/07/08/pitcher-alex-katz-artistic-footwear-customization-taking-over-pro-sports/",
+      "outlet_logo": "images/redesign/logos/press/forbes.png",
+      "type": "article",
+      "author": "Tim Newcomb",
+      "names_ari": true
+    },
+    {
+      "order": 3,
+      "outlet": "Forbes (contributor)",
+      "headline": "A Tale Of Two Golf Gloves",
+      "date": "2026-11-05",
+      "url": "https://www.forbes.com/sites/mikedojc/2026/11/05/a-tale-of-two-golf-gloves/",
+      "outlet_logo": "images/redesign/logos/press/forbes.png",
+      "type": "article",
+      "author": "Mike Dojc",
+      "names_ari": true
+    },
+    {
+      "order": 4,
+      "outlet": "Associated Press",
+      "headline": "World Baseball Classic players get artsy with custom cleats",
+      "date": "2023-03",
+      "url": "https://apnews.com/article/world-baseball-classic-art-footwear-797bef7f88805f684ea2b6c13e297a4b",
+      "outlet_logo": "images/redesign/logos/press/associated-press.png",
+      "type": "article",
+      "author": "Ronald Blum",
+      "names_ari": true
+    },
+    {
+      "order": 5,
+      "outlet": "FOX Sports",
+      "headline": "World Baseball Classic players get artsy with custom cleats",
+      "date": "2023-03-10",
+      "url": "https://www.foxsports.com/stories/mlb/world-baseball-classic-players-get-artsy-with-custom-cleats",
+      "outlet_logo": "images/redesign/logos/press/fox-sports.png",
+      "type": "article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 6,
+      "outlet": "MLB.com",
+      "headline": "Jarred Kelenic wears custom cleats for MLB debut",
+      "date": "2021-05-14",
+      "url": "https://www.mlb.com/mariners/news/jarred-kelenic-wears-custom-cleats-for-mlb-debut",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "type": "article",
+      "author": "Daniel Kramer",
+      "names_ari": true
+    },
+    {
+      "order": 7,
+      "outlet": "MLB.com",
+      "headline": "'Shoe Guy' Goes Global: Katz's Custom Cleats Hit Classic",
+      "date": "2023",
+      "url": "https://www.mlb.com/news/alex-katz-brings-stadium-custom-cleats-to-world-baseball-classic",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "type": "article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 8,
+      "outlet": "The Forward",
+      "headline": "Meet the Orthodox Jewish artist designing custom cleats for MLB stars",
+      "date": "2022-10-21",
+      "url": "https://forward.com/news/sports/521943/ari-solomon-custom-cleats-world-series-jewish-orthodox/",
+      "outlet_logo": "images/redesign/logos/press/the-forward.svg",
+      "type": "article",
+      "author": "Louis Keene",
+      "names_ari": true
+    },
+    {
+      "order": 9,
+      "outlet": "ComicBook.com",
+      "headline": "Boston Red Sox Players Wear Custom X-Men, Toy Story Cleats on Opening Day",
+      "date": "2022-04",
+      "url": "https://comicbook.com/marvel/news/boston-red-sox-players-wear-x-men-toy-story-cleats-opening-day/",
+      "outlet_logo": "images/redesign/logos/press/comicbook.png",
+      "type": "article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 10,
+      "outlet": "Playbill",
+      "headline": "Yankees Outfielder Juan Soto Gives Playbill Some Love in Custom Cleats",
+      "date": "2024-04-09",
+      "url": "https://playbill.com/article/photos-yankees-outfielder-juan-soto-gives-playbill-some-love-in-custom-cleats",
+      "outlet_logo": "images/redesign/logos/press/playbill.svg",
+      "type": "article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 11,
+      "outlet": "Israel National News",
+      "headline": "Team Israel reveals Jewish-themed shoes for upcoming tournament",
+      "date": "2023-03",
+      "url": "https://www.israelnationalnews.com/news/368456",
+      "outlet_logo": "images/images/logos-dark/press/israel-national-news.png",
+      "type": "article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 12,
+      "outlet": "The Jewish Link",
+      "headline": "Using Holy Inspiration to Customize Baseball Cleats and Gloves",
+      "date": "2022-06-02",
+      "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+      "outlet_logo": "images/images/logos-dark/press/the-jewish-link.png",
+      "type": "article",
+      "author": "Danielle Barta",
+      "names_ari": true
+    },
+    {
+      "order": 13,
+      "outlet": "The Jewish Standard (Times of Israel network)",
+      "headline": "How much did you say those shoes cost?",
+      "date": "2020-11-24",
+      "url": "https://jewishstandard.timesofisrael.com/how-much-did-you-say-those-shoes-cost/",
+      "outlet_logo": "images/images/logos-dark/press/jewish-standard.png",
+      "type": "article",
+      "author": "Abigail Klein",
+      "names_ari": true
+    },
+    {
+      "order": 14,
+      "outlet": "The Jewish Press",
+      "headline": "21-Year-Old YU Student Designs Shoes For Professional Athletes",
+      "date": "2021-01-15",
+      "url": null,
+      "outlet_logo": "images/images/logos-dark/press/jewish-press.png",
+      "type": "print article",
+      "author": "Mike Wagenheim",
+      "names_ari": true
+    },
+    {
+      "order": 15,
+      "outlet": "Thrive Global (community contributor platform)",
+      "headline": "Ari Solomon's Journey from Designing Bar Mitzvah Logos to Jacob DeGrom's Cleats",
+      "date": "2020-11",
+      "url": "https://community.thriveglobal.com/ari-solomons-journey-from-designing-bar-mitzvah-logos-to-jacob-degroms-cleats/",
+      "outlet_logo": "images/images/logos-dark/press/thrive-global.svg",
+      "type": "contributed article",
+      "author": null,
+      "names_ari": true
+    },
+    {
+      "order": 16,
+      "outlet": "The Times of Israel Blogs (contributed)",
+      "headline": "Ari Solomon - A practicing Jew finding success in the sports design industry",
+      "date": "unknown (archived 2023-10-25)",
+      "url": "https://blogs.timesofisrael.com/ari-solomon-a-practicing-jew-finding-success-in-the-sports-design-industry/",
+      "outlet_logo": "images/images/logos-dark/press/times-of-israel.png",
+      "type": "contributed blog post",
+      "author": "Michael Peres (blogger)",
+      "names_ari": true
+    },
+    {
+      "order": 17,
+      "outlet": "GQ",
+      "headline": "Fernando Tatis Jr. is Baseball's New Cleat God",
+      "date": "2023-06-09",
+      "url": "https://www.gq.com/story/fernando-tatis-jr-cleat-god",
+      "outlet_logo": "images/redesign/logos/press/gq.svg",
+      "names_ari": false
+    },
+    {
+      "order": 18,
+      "outlet": "Sports Illustrated",
+      "headline": "Damian Lillard's Adidas Shoes Nod to Portland Airport",
+      "date": "2022-11-17",
+      "url": "https://www.si.com/fannation/sneakers/news/damian-lillards-adidas-shoes-nod-to-portland-airport",
+      "outlet_logo": "images/redesign/logos/press/sports-illustrated.svg",
+      "names_ari": false
+    },
+    {
+      "order": 19,
+      "outlet": "Sports Illustrated",
+      "headline": "The 5 Best Mother's Day Cleats Worn in MLB",
+      "date": "2023-05-15",
+      "url": "https://www.si.com/fannation/sneakers/news/the-5-best-mothers-day-cleats-worn-in-mlb",
+      "outlet_logo": "images/redesign/logos/press/sports-illustrated.svg",
+      "names_ari": false
+    },
+    {
+      "order": 20,
+      "outlet": "Sports Illustrated",
+      "headline": "Jonathan India Might Have the Best Cleats in MLB",
+      "date": "2023-06-03",
+      "url": "https://www.si.com/fannation/sneakers/news/jonathan-india-might-have-the-best-cleats-in-mlb",
+      "outlet_logo": "images/redesign/logos/press/sports-illustrated.svg",
+      "names_ari": false
+    },
+    {
+      "order": 21,
+      "outlet": "Sports Illustrated",
+      "headline": "The 10 Best Cleats of the 2024 MLB All-Star Game",
+      "date": "2024-07-17",
+      "url": "https://www.si.com/fannation/sneakers/news/the-10-best-cleats-of-the-2024-mlb-all-star-game",
+      "outlet_logo": "images/redesign/logos/press/sports-illustrated.svg",
+      "names_ari": false
+    },
+    {
+      "order": 22,
+      "outlet": "Sports Illustrated",
+      "headline": "Atlanta Braves Rock Custom Cleats for Charity During MLB Players' Weekend",
+      "date": "2025-08-17",
+      "url": "https://www.si.com/fannation/sneakers/news/atlanta-braves-rock-custom-cleats-for-charity-during-mlb-players-weekend",
+      "outlet_logo": "images/redesign/logos/press/sports-illustrated.svg",
+      "names_ari": false
+    },
+    {
+      "order": 23,
+      "outlet": "MLB on FOX",
+      "headline": "Juan Soto cleat delivery, Little League Classic",
+      "date": "August 17, 2025",
+      "url": null,
+      "outlet_logo": "images/redesign/logos/press/fox-sports.png",
+      "names_ari": false
+    },
+    {
+      "order": 24,
+      "outlet": "MLB.com",
+      "headline": "MLB commemorates Lou Gehrig Day",
+      "date": "2022",
+      "url": "https://www.mlb.com/stories/mlb-commemorates-lou-gehrig-day",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "names_ari": false
+    },
+    {
+      "order": 25,
+      "outlet": "MLB.com",
+      "headline": "MLB celebrates 2nd annual Lou Gehrig Day",
+      "date": "2022-06-02",
+      "url": "https://www.mlb.com/news/mlb-celebrates-second-annual-lou-gehrig-day",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "names_ari": false
+    },
+    {
+      "order": 26,
+      "outlet": "MLB.com",
+      "headline": "Best cleats in Baseball 2025",
+      "date": "2025",
+      "url": "https://www.mlb.com/stories/best-cleats-in-baseball-2025",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "names_ari": false
+    },
+    {
+      "order": 27,
+      "outlet": "MLB.com",
+      "headline": "Elly De La Cruz wears custom pink cleats at All-Star Game",
+      "date": "2024-07-17",
+      "url": "https://www.mlb.com/news/elly-de-la-cruz-wears-custom-pink-cleats-at-all-star-game",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "names_ari": false
+    },
+    {
+      "order": 28,
+      "outlet": "MLB.com",
+      "headline": "Elly De La Cruz's Gingerbread cleats",
+      "date": "2024-08-16",
+      "url": "https://www.mlb.com/reds/video/elly-de-la-cruz-s-ginger-bread-cleats",
+      "outlet_logo": "images/redesign/logos/press/mlb-com.svg",
+      "names_ari": false
+    },
+    {
+      "order": 29,
+      "outlet": "CBS Sports",
+      "headline": "Edwin Diaz's postseason cleats",
+      "date": "October 2022",
+      "url": "https://x.com/CBSSports/status/1578534890009595904",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 30,
+      "outlet": "Bleacher Report",
+      "headline": "Yankees' Juan Soto Debuts Custom Cleats with LED Laces, NY Graphics for Home Debut",
+      "date": "2024",
+      "url": "https://bleacherreport.com/articles/10115721-yankees-juan-soto-debuts-custom-cleats-with-led-laces-ny-graphics-for-home-debut",
+      "outlet_logo": "images/images/logos-dark/press/bleacher-report.svg",
+      "names_ari": false
+    },
+    {
+      "order": 31,
+      "outlet": "Bleacher Report",
+      "headline": "Edwin Diaz's Playoff Cleats",
+      "date": "October 2022",
+      "url": null,
+      "outlet_logo": "images/images/logos-dark/press/bleacher-report.svg",
+      "names_ari": false
+    },
+    {
+      "order": 32,
+      "outlet": "Bleacher Report",
+      "headline": "B/R Kicks featured Tatis Jr.'s Air Jordan 1 High \"Washed Pink\" cleats on his return",
+      "date": "2023-04",
+      "url": "https://www.facebook.com/BRKicks/posts/6166000863492892/",
+      "outlet_logo": "images/images/logos-dark/press/bleacher-report.svg",
+      "names_ari": false
+    },
+    {
+      "order": 33,
+      "outlet": "The Athletic",
+      "headline": "Custom Cleats For A Good Cause: Behind Baseball's Most 'Creative' Initiative",
+      "date": "2020",
+      "url": "https://www.nytimes.com/athletic/2095560/2020/09/28/custom-cleats-for-good-cause-behind-baseballs-most-creative-initiative/",
+      "outlet_logo": "images/images/logos-dark/press/the-athletic.svg",
+      "names_ari": false
+    },
+    {
+      "order": 34,
+      "outlet": "New York Post",
+      "headline": "Yankees' Juan Soto unveils NYC-themed cleats in 'tough' home opener",
+      "date": "2024",
+      "url": "https://nypost.com/2024/04/05/sports/yankees-juan-soto-unveils-nyc-themed-cleats-in-tough-home-opener/",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 35,
+      "outlet": "TMZ Sports",
+      "headline": "Dodgers' Max Muncy Has Awesome Tribute to Tommy Lasorda for W.S. Ring Ceremony",
+      "date": "2021",
+      "url": "https://www.tmz.com/2021/04/09/dodgers-max-muncy-honors-tommy-lasorda/",
+      "outlet_logo": "images/images/logos-dark/press/tmz-sports.svg",
+      "type": "article",
+      "author": null,
+      "names_ari": false
+    },
+    {
+      "order": 36,
+      "outlet": "Complex",
+      "headline": "Sound the trumpets",
+      "date": "October 2022",
+      "url": "https://x.com/ComplexSneakers/status/1578435230871920640",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 37,
+      "outlet": "Sporting News",
+      "headline": "Edwin Diaz's playoff cleats are ready!",
+      "date": "October 2022",
+      "url": "https://x.com/sn_mlb/status/1578435790790569984",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 38,
+      "outlet": "Darren Rovell",
+      "headline": "Playoff cleats for Mets reliever Edwin Díaz",
+      "date": "October 2022",
+      "url": "https://x.com/darrenrovell/status/1578429515352530951",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 39,
+      "outlet": "New York Daily News",
+      "headline": "A Long Islander Helped Design Juan Soto's NYC-Themed Cleats",
+      "date": "2024",
+      "url": "https://www.nydailynews.com/2024/04/06/a-long-islander-helped-design-juan-sotos-nyc-themed-cleats/",
+      "outlet_logo": "images/images/logos-dark/press/new-york-daily-news.png",
+      "names_ari": false
+    },
+    {
+      "order": 40,
+      "outlet": "WFAN",
+      "headline": "Juan Soto's cleats for Yankees home opener are peak New York",
+      "date": "2024",
+      "url": "https://www.audacy.com/wfan/sports/yankees/juan-sotos-cleats-for-yankees-home-opener-are-peak-new-york",
+      "outlet_logo": "images/images/logos-dark/press/wfan.svg",
+      "names_ari": false
+    },
+    {
+      "order": 41,
+      "outlet": "Newsday",
+      "headline": "The Buzz: Can custom cleats make Mets 'shoe-ins'?",
+      "date": "October 2022",
+      "url": null,
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 42,
+      "outlet": "Milwaukee Journal Sentinel",
+      "headline": "Seattle Mariners' Jarred Kelenic represents Waukesha with cleats",
+      "date": "2021",
+      "url": "https://www.jsonline.com/story/communities/waukesha/sports/2021/05/13/seattle-mariners-jarred-kelenic-represents-waukesha-stadium-custom-cleats-girlfriend-gift-mlb-debut/5084080001/",
+      "outlet_logo": "images/images/logos-dark/press/milwaukee-journal-sentinel.png",
+      "names_ari": false
+    },
+    {
+      "order": 43,
+      "outlet": "Cincinnati Enquirer",
+      "headline": "Elly De La Cruz wore custom pink Louis Vuitton cleats in MLB All-Star Game",
+      "date": "2024-07-17",
+      "url": "https://www.cincinnati.com/story/sports/mlb/reds/2024/07/17/elly-de-la-cruz-wore-custom-pink-louis-vuitton-cleats-in-mlb-all-star-game/74435887007/",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 44,
+      "outlet": "Boston.com",
+      "headline": "Look: Alex Cora's Game 3 cleats rep Boston sports icons",
+      "date": "October 18, 2021",
+      "url": null,
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 45,
+      "outlet": "KGW",
+      "headline": "Sorry, those Dame 8 PDX carpet colorways aren't in stores",
+      "date": "2022-11-16",
+      "url": "https://www.kgw.com/article/sports/nba/blazers/adidas-dame-8-pdx-carpet-colorway/283-0284a8f0-01a1-4a92-81b0-df276f539f0e",
+      "outlet_logo": "images/redesign/logos/press/kgw.png",
+      "names_ari": false
+    },
+    {
+      "order": 46,
+      "outlet": "News 12 Long Island",
+      "headline": "New Hyde Park Company Makes Tom Seaver Tribute Cleats For Jacob deGrom",
+      "date": "2020",
+      "url": "https://longisland.news12.com/new-hyde-park-company-makes-tom-seaver-tribute-cleats-for-jacob-degrom",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 47,
+      "outlet": "Talkin' Baseball",
+      "headline": "Featured by Talkin' Baseball: Elly De La Cruz's Players' Weekend cleats (via @stadiumcustomkicks)",
+      "date": "2024",
+      "url": "https://www.threads.com/@talkinbaseball_/post/C-wHdmTOFq_",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 48,
+      "outlet": "cllct",
+      "headline": "cllct featured the 2025 Braves cleats for Ozzie Albies and Austin Riley",
+      "date": "2025-08-16",
+      "url": "https://www.instagram.com/p/DNbZG_nOqXt/",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 49,
+      "outlet": "cllct",
+      "headline": "cllct on X featured Ozzie Albies's 2026 Braves Players' Weekend cleats",
+      "date": "2026-08-24",
+      "url": "https://x.com/cllctMedia/status/2091900657053634682",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 50,
+      "outlet": "Dodger Nation",
+      "headline": "Max Muncy to Wear Cleats Honoring Tommy Lasorda at Home Opener",
+      "date": "2021",
+      "url": "https://dodgersnation.com/dodgers-max-muncy-to-wear-cleats-honoring-tommy-lasorda-at-home-opener/2021/04/09/",
+      "outlet_logo": "images/images/logos-dark/press/dodger-nation.png",
+      "type": "article",
+      "author": null,
+      "names_ari": false
+    },
+    {
+      "order": 51,
+      "outlet": "What Pros Wear",
+      "headline": "Oneil Cruz's New Balance FuelCell 4040 v6 Mid Cleats",
+      "date": "2022-09-20",
+      "url": "https://www.whatproswear.com/baseball/oneil-cruz/cleats/oneil-cruzs-new-balance-fuelcell-4040-v6-mid-cleats/",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 52,
+      "outlet": "theScore",
+      "headline": "Jacob deGrom's custom Tom Seaver cleats",
+      "date": "2020-09-23",
+      "url": "https://x.com/theScore/status/1308766064843522048",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 53,
+      "outlet": "Darren Rovell",
+      "headline": "Jacob deGrom will honor Tom Seaver with custom cleats",
+      "date": "2020-09-22",
+      "url": "https://x.com/darrenrovell/status/1308561191141343233",
+      "outlet_logo": null,
+      "names_ari": false
+    },
+    {
+      "order": 54,
+      "outlet": "Anthony DiComo",
+      "headline": "Jacob deGrom's custom Tom Seaver cleats",
+      "date": "2020-09-22",
+      "url": "https://x.com/AnthonyDiComo/status/1308564301880463362",
+      "outlet_logo": null,
+      "names_ari": false
+    }
+  ]
+}

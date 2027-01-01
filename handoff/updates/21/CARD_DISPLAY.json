@@ -1,0 +1,296 @@
+{
+  "note": "Proposed display settings for Claude. The current build does not read this file.",
+  "cards": {
+    "/work/texas-childrens-houston-open-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/texas-childrens-houston-open.png",
+          "alt": "Texas Children's Houston Open logo"
+        },
+        {
+          "src": "images/images/logos-dark/teams/texas-childrens.png",
+          "alt": "Texas Children's Hospital logo"
+        }
+      ],
+      "featured_tier": 1
+    },
+    "/work/vanguard-custom-sneakers": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/vanguard.png",
+          "alt": "Vanguard logo"
+        }
+      ],
+      "featured_tier": 1
+    },
+    "/work/vikings-color-my-cleats-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/twin-cities-orthopedics.png",
+          "alt": "Twin Cities Orthopedics logo"
+        },
+        {
+          "src": "images/images/teams/minnesota-vikings.png",
+          "alt": "Minnesota Vikings logo"
+        }
+      ],
+      "featured_tier": 1
+    },
+    "/work/febreze-custom-cleats": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/febreze.png",
+          "alt": "Febreze logo"
+        }
+      ],
+      "featured_tier": 2
+    },
+    "/work/ravens-scouting-my-cause-my-cleats-2025": {
+      "brand_logos": [
+        {
+          "src": "images/images/teams/baltimore-ravens.png",
+          "alt": "Baltimore Ravens logo"
+        }
+      ],
+      "featured_tier": 2
+    },
+    "/work/morgan-wallen-baltimore-2026": {
+      "brand_logos": [],
+      "featured_tier": 2
+    },
+    "/work/core-hydration-giveaway": {
+      "brand_logos": [],
+      "featured_tier": 2
+    },
+    "/work/snapple-marvel-avengers": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/snapple.png",
+          "alt": "Snapple logo"
+        }
+      ],
+      "featured_tier": 2
+    },
+    "/work/lsu-baseball-blue-boot-foundation": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/lsu.png",
+          "alt": "LSU logo"
+        },
+        {
+          "src": "images/images/logos-dark/teams/blue-boot-foundation.png",
+          "alt": "Blue Boot Foundation logo"
+        }
+      ],
+      "featured_tier": 2
+    },
+    "/work/kpmg-employee-conference": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/kpmg.png",
+          "alt": "KPMG logo"
+        }
+      ],
+      "featured_tier": 2
+    },
+    "/work/jack-daniels-holiday-gifts": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/jack-daniels.png",
+          "alt": "Jack Daniel's logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/nova-pediatric-dentistry-orthodontics-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/nova-pediatric.png",
+          "alt": "NOVA Pediatric Dentistry & Orthodontics logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/gong-custom-sneakers-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/gong.png",
+          "alt": "Gong logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/workday-custom-air-force-1-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/workday.png",
+          "alt": "Workday logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/avb-events": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/avb-events.png",
+          "alt": "AVB Events logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/icee-giveaway-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/icee.png",
+          "alt": "ICEE logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/disney-worlds-collide-tour-2025": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/disney.png",
+          "alt": "Disney logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/state-affairs-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/state-affairs.png",
+          "alt": "State Affairs logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/danny-gokey-custom-sneakers": {
+      "brand_logos": [],
+      "featured_tier": null
+    },
+    "/work/jordan-feliz-custom-sneakers": {
+      "brand_logos": [],
+      "featured_tier": null
+    },
+    "/work/dc-united-inter-miami-baltimore-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/dc-united.png",
+          "alt": "D.C. United logo"
+        },
+        {
+          "src": "images/images/logos-dark/teams/inter-miami-cf.png",
+          "alt": "Inter Miami CF logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/rice-owls-baseball-2025": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/rice-owls.png",
+          "alt": "Rice Owls logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/nectar-arizona-diamondbacks": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/nectar.png",
+          "alt": "Nectar logo"
+        },
+        {
+          "src": "images/images/logos-dark/teams/arizona-diamondbacks.png",
+          "alt": "Arizona Diamondbacks logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/pottstown-scout-cs99tv": {
+      "brand_logos": [],
+      "featured_tier": 2
+    },
+    "/work/acquireup-launch": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/acquire-up.png",
+          "alt": "Acquire Up logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/rib-custom-stan-smiths": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/rib.png",
+          "alt": "RIB logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/mets-omg-concept": {
+      "brand_logos": [],
+      "featured_tier": 2
+    },
+    "/work/vstock-transfer-on-clouds": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/vstock-transfer.png",
+          "alt": "VStock Transfer logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/tanium-pit-crew-vans": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/tanium.png",
+          "alt": "Tanium logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/yahoo-custom-new-balance-550s-for-creators": {
+      "brand_logos": [
+        {
+          "src": "images/images/teams/yahoo.png",
+          "alt": "Yahoo logo"
+        }
+      ],
+      "featured_tier": 2
+    },
+    "/work/degrom-seaver-2020": {
+      "brand_logos": [],
+      "featured_tier": 2
+    },
+    "/work/new-balance-stadium-custom-kicks": {
+      "brand_logos": [
+        {
+          "src": "images/images/teams/new-balance.png",
+          "alt": "New Balance logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/pete-alonso-paralympics-2021": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/citi.png",
+          "alt": "Citi logo"
+        }
+      ],
+      "featured_tier": null
+    },
+    "/work/topps-2026": {
+      "brand_logos": [
+        {
+          "src": "images/images/logos-dark/teams/topps.png",
+          "alt": "Topps logo"
+        }
+      ],
+      "featured_tier": null
+    }
+  }
+}

@@ -1,47 +1,75 @@
 # arisolomondesign.com
 
-Repository for Ari Solomon's personal website ([arisolomondesign.com](https://arisolomondesign.com)): a speaker-first personal brand site for a designer, speaker, and Yeshiva Rabbi.
+Ari Solomon's personal website ([arisolomondesign.com](https://arisolomondesign.com)): a speaker-first site for a designer, speaker, and Yeshiva Rabbi. Plain HTML, CSS and a little JavaScript. No framework, no analytics, no tracking, no email address on any page.
 
-The site is **not built in this seed**. Claude Design finishes the design; Claude Code builds the production site here later.
+Site rules are in **`CLAUDE.md`**. Read it before changing anything.
 
-## Workflow
+## Build
 
-1. **Claude Design** fixes and finishes the design using `handoff/PROMPT_CLAUDE_DESIGN.md` and the rest of `handoff/`.
-2. Claude Design's export goes in **`design/`**.
-3. **Claude Code** builds the site in this repo, following **`CLAUDE.md`** (design in `design/`, verified content in `handoff/content/`).
-4. **Ari's assistant** adds new content by editing the content files and handles Netlify deploys.
+    python3 build.py
 
-## Content updates and full-resolution media
+- **Build command:** `python3 build.py` (Python 3.8 or newer, standard library only, nothing to install)
+- **Publish folder:** `dist/`
+- Netlify settings are in `netlify.toml`. Netlify only needs to be connected to this repo.
 
-Content updates live in `handoff/updates/<n>/`. Read `CHANGES.md` first.
+Preview locally: `cd dist && python3 -m http.server 8000`, then open http://localhost:8000.
 
-Full-resolution media lives in `/media-staging/`, mirroring the site paths. When building, copy or move those files to the matching public paths, replacing the small previews under the same filenames.
+## How content gets onto the site
+
+The build reads content straight from the handoff folders. Nothing is copied by hand.
+
+- `handoff/content/` is the original verified package.
+- `handoff/updates/<n>/content/` are later updates. If the same filename exists in more than one place, **the highest number wins**. To update content, add a new numbered folder (or edit a file) and rebuild.
+- New kinds of content files need a few lines in `pages.py` to be used. Update 19's files are all wired in.
+
+## How photos and video get onto the site
+
+The build layers media into `dist/`, later layers replacing earlier ones:
+
+1. `handoff/images/` and `handoff/video/` (small previews)
+2. `public/` (fonts and anything site-only)
+3. `media-staging/` (full-size photos and all video)
+
+So full-size files replace the previews automatically, under the same paths. To add or replace a photo or video, put it in `media-staging/` at its site path and rebuild.
+
+The small previews are also published under `/thumbs/` and used for gallery tiles, cards and logos, so pages stay fast. The full-size photo loads when a visitor opens the detail view.
 
 ## Folder map
 
 ```
 .
-├── CLAUDE.md                 Build rules for Claude Code
-├── README.md                 This file
-├── .gitignore
-├── design/                   Claude Design export (placeholder until step 2)
-│   └── README.md
-├── media-staging/            Full-resolution media, mirroring site paths
-│   ├── images/
-│   ├── logo/
-│   ├── redesign/
-│   └── videos/
-└── handoff/                  Design and content handoff package
-    ├── README.md             Package overview and the two-step process
-    ├── PROMPT_CLAUDE_DESIGN.md
-    ├── PROMPT_CLAUDE_CODE.md
-    ├── ISSUES.md             Numbered problems in the current build
-    ├── content/              Verified, publication-safe site content
-    ├── updates/              Later content drops
-    │   └── 19/               Package 19 content update (read CHANGES.md first)
-    ├── images/               Web-preview images (full-res swapped in at deploy)
-    ├── video/                Alt-Cast quote clip and posters
-    └── screenshots/          Ari's phone shots, current build, original design
+├── CLAUDE.md          Site rules
+├── README.md          This file
+├── REPORT.md          What was built, checks run, what is still missing
+├── build.py           Page shell, shared components, content and media loading
+├── pages.py           One template per page type
+├── src/               site.css, site.js, timeline and scroll-story code
+├── public/            Fonts and site-only files, copied as-is
+├── _redirects         Netlify 301 redirects (old-site URLs from updates/19, plus shortcuts)
+├── netlify.toml       Build command and publish folder
+├── design/            Design reference: tokens, components, screenshots
+├── handoff/           Verified content, updates, preview images
+├── media-staging/     Full-size photos and video, mirroring site paths
+└── dist/              Build output (not committed)
 ```
 
-Content files are the source of truth for copy, facts, galleries, press, and partners. Do not invent names, numbers, quotes, or credits. Never commit credentials.
+## Forms
+
+`/invite` (form name `booking`) and `/contact` (form name `contact`) use Netlify Forms with a honeypot field. Netlify detects them at deploy. Submissions go to `/invite/thanks` and `/contact/thanks`.
+
+## Rules the templates enforce
+
+- Gallery tiles are photos only. Player, team, year, cause and photo credit appear in the detail view that opens on tap or click (Escape closes, arrow keys and swipe move, focus is trapped).
+- A photo credit is shown when one exists. A photo or project is never hidden because it has no credit.
+- My Cause My Cleats: pairs marked `Stadium Custom Kicks` are described as "A Stadium Custom Kicks pair." and never credited to Ari.
+- Gallery entries marked `image_available: false`, and any image file that is missing, are left out at build time.
+- YouTube videos load only after the visitor presses play.
+- The footer credit and the main call to action are set once in `build.py` (`FOOT_CREDIT`, `INVITE`).
+
+## Deploys
+
+This project does not deploy itself and does not touch DNS or the domain. Ari's assistant connects Netlify and handles deploys. Never commit credentials.
+
+## How updates work
+
+Content updates go in `handoff/updates/<n>/`. Read `CHANGES.md` first. Full-size media goes in `media-staging/`, mirroring the site paths. Rebuild with `python3 build.py` after an update.

@@ -1,5 +1,5 @@
 [build]
-  command = "python3 build.py"
+  command = "pip install -q -r requirements.txt || true; python3 build.py"
   publish = "dist"
 
 [[headers]]

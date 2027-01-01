@@ -16,6 +16,8 @@ The original step-2 brief is `handoff/PROMPT_CLAUDE_CODE.md`. If this file and t
 
 Every gallery on the site shows **clean photos only**, with **no words on tiles**: no team/year eyebrow, no player name, no cause, no photo credit, no caption, and no caption gradient over the photo. This includes the Work gallery, MCMC hub and team pages, case-study galleries, Topps 2026, Braves Players' Weekend, About photo grids, and any other photo grid.
 
+**Hover caption (Ari, Jan 1 2027).** On desktop, rolling over a tile fades in a short caption (what it is, and "See the full project" when it has a project page). Tiles at rest, and all tiles on phones, stay photo-only. The cursor is a normal pointer, not a magnifying glass.
+
 Tapping or clicking a photo opens the design's detail view (lightbox) with the details (player, team, year, cause, caption). Show a photo credit there only when one exists. Keyboard and screen-reader accessible: focus trap, Escape to close, arrow keys to move, alt text on every image.
 
 **Photo credits are optional (Ari, Jan 1 2027).** Show a credit in the detail view only when one exists, and never hide a photo, pair, or project because it has no credit. Do not invent a credit, and do not display "Photo: pending".

@@ -76,9 +76,11 @@ def build_pages(c):
         xs = [b['text'] for b in blocks if b['type'] == typ]
         return xs[idx] if len(xs) > idx else ''
 
-    def seen_strip(cls=''):
-        logos = ''.join('<img src="%s" alt="%s" loading="lazy">' % (c.thumb(u(i['src'])), e(i['name'])) for i in seen['items'] if c.exists(u(i['src'])))
-        return '<section class="seen %s"><div class="wrap seen-in"><div class="eyebrow" style="white-space:nowrap">%s</div><div class="seen-logos">%s</div></div></section>' % (cls, e(seen['heading']), logos)
+    def seen_strip(cls='', link=True):
+        logos = ''.join('<a href="/media" title="%s"><img src="%s" alt="%s" loading="lazy"></a>' % (e(i['name']), u(i['src']), e(i['name'])) for i in seen['items'] if c.exists(u(i['src'])))
+        more = '<a class="tlink" href="/media">See all media &rarr;</a>' if link else ''
+        return ('<section class="seen %s"><div class="wrap seen-in"><div class="seen-head"><div class="eyebrow">%s</div>%s</div>'
+                '<div class="seen-logos">%s</div></div></section>') % (cls, e(seen['heading']), more, logos)
 
     def wall(items, cls=''):
         out = []
@@ -170,7 +172,7 @@ def build_pages(c):
             continue
         o = {'i': s, 'a': it.get('alt') or '', 't': it.get('title') or '', 'm': it.get('meta') or '', 'c': it.get('photo_credit') or '', 'cat': it['category']}
         if it.get('link'):
-            o['h'] = it['link']; o['hl'] = "See this player's pairs" if '/players/' in it['link'] else 'See the story'
+            o['h'] = it['link']; o['hl'] = "See this player's pairs" if '/players/' in it['link'] else ('See the full project' if c.is_project(it['link']) else 'See more'); o['p'] = 1 if c.is_project(it['link']) else 0
         if it.get('team'):
             o['team'] = it['team']
         if it.get('year'):
@@ -608,7 +610,7 @@ def build_pages(c):
                      % (e(s['who']), e(s['text']), e(s['handle']), e(s['date']), e(s['url'])) for s in pods['shoutouts'])
     bios = ''.join('<div class="stack rv" style="gap:12px"><div class="eyebrow">%s</div><p id="bio-%d" class="muted">%s</p><div><button type="button" class="pill" data-copy="#bio-%d">Copy</button></div></div>' % (l, i, e(t), i)
                    for i, (l, t) in enumerate((('Short bio', bio['bio_short']), ('Medium bio', bio['bio_medium']), ('Speaker introduction', bio['speaker_intro']))))
-    body = (phead('Media', 'In <em>the press.</em>', txt(M, 'p', 0)) + seen_strip() +
+    body = (phead('Media', 'In <em>the press.</em>', txt(M, 'p', 0)) + seen_strip(link=False) +
             '<section class="sec"><div class="wrap stack" style="gap:28px"><div class="stack rv" style="gap:12px"><h2 class="h2">Press</h2><p class="lede">%s</p></div><ol class="rows">%s</ol></div></section>' % (e(txt(M, 'p', 1)), rows) +
             '<section class="sec sec--black"><div class="wrap stack" style="gap:28px"><h2 class="h2 rv">Podcasts</h2><ol class="rows">%s</ol></div></section>' % pod_rows +
             '<section class="sec" id="watch"><div class="wrap stack" style="gap:36px"><h2 class="h2 rv">Watch <em>Ari</em></h2><div class="g2 one">%s</div></div></section>' % watch +

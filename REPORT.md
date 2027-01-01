@@ -1,6 +1,6 @@
 # Build report, January 1, 2027
 
-Build command: `python3 build.py`. Publish folder: `dist/`.
+Build command: `pip install -q -r requirements.txt || true; python3 build.py`. Publish folder: `dist/`.
 
 The site is built straight from the design and the verified content in `handoff/`. The design and the build are the same files.
 
@@ -59,6 +59,12 @@ Not checked: Safari and Firefox, a real iPhone, and form delivery (Netlify Forms
 
 - Update 20 is picked up automatically (full replacement files): 442 My Cause My Cleats photos, 1,003 gallery photos, 10 new player pages.
 - Phone home page: the MLB video could sit about 35 px past the right edge. The cause was a sideways slide-in effect that could stop part-way. It now fades upward instead, and was measured at 360, 375, 390 and 430 px wide while scrolling: 0 px past the edge.
+
+## Gallery and home page changes (Jan 1, later)
+
+- **Sharper gallery previews.** Tiles and cards were using the small handoff previews (some only 440 px wide), which looked soft. The build now makes 900 px previews from the full-size photos.
+- **Gallery hover.** Normal pointer instead of a magnifying glass. A short caption fades in on hover on desktop, with "See the full project" where a project page exists. Phones stay photo-only.
+- **"As seen on" on the home page.** Logos are larger, each one links to Media, they lift on hover, and a "See all media" link sits beside the heading.
 
 ## Things to know
 

@@ -71,10 +71,66 @@ def exists(site_path):
     return False
 
 
+PHOTO_EXT = ('.jpg', '.jpeg', '.webp')
+THUMB_EDGE = 900   # long edge of a tile/card preview, sharp on high-density screens
+
+
 def thumb(site_path):
-    """Small preview of an image for tiles and cards (the full-size file opens in the detail view)."""
+    """Preview of an image for tiles, cards and logos (the full-size file opens in the detail view)."""
     rel = (site_path or '').lstrip('/')
-    return '/thumbs/' + rel if rel and os.path.exists(os.path.join(ROOT, 'handoff', 'images', rel)) else site_path
+    if not rel:
+        return site_path
+    if os.path.exists(os.path.join(ROOT, 'handoff', 'images', rel)):
+        return '/thumbs/' + rel
+    if rel.lower().endswith(PHOTO_EXT) and os.path.exists(os.path.join(ROOT, 'media-staging', rel)):
+        return '/thumbs/' + rel
+    return site_path
+
+
+def _one_thumb(job):
+    src, dst = job
+    try:
+        from PIL import Image, ImageOps
+        im = Image.open(src)
+        im = ImageOps.exif_transpose(im)
+        if max(im.size) > THUMB_EDGE:
+            im.thumbnail((THUMB_EDGE, THUMB_EDGE), Image.LANCZOS)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        if dst.lower().endswith('.webp'):
+            im.save(dst, 'WEBP', quality=78, method=4)
+        else:
+            im.convert('RGB').save(dst, 'JPEG', quality=80, optimize=True, progressive=True)
+        return 1
+    except Exception:
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copyfile(src, dst)   # no Pillow, or an unreadable file: use the full-size photo so quality never drops
+        return 0
+
+
+def make_thumbs():
+    """Write /thumbs/<path> for every photo, resized from the full-size file. Logos and SVGs keep the handoff preview."""
+    jobs = []
+    for base in ('media-staging', os.path.join('handoff', 'images')):
+        top = os.path.join(ROOT, base)
+        for r, _, fs in os.walk(top):
+            for f in fs:
+                if not f.lower().endswith(PHOTO_EXT):
+                    continue
+                rel = os.path.relpath(os.path.join(r, f), top)
+                if rel.startswith('videos') and 'poster' not in f:
+                    continue
+                jobs.append((rel, os.path.join(r, f)))
+    best = {}
+    for rel, src in jobs:          # media-staging is listed first, so the full-size source wins
+        best.setdefault(rel, src)
+    todo = [(src, os.path.join(DIST, 'thumbs', rel)) for rel, src in best.items()]
+    try:
+        from multiprocessing import Pool
+        with Pool() as pool:
+            done = sum(pool.map(_one_thumb, todo, chunksize=16))
+    except Exception:
+        done = sum(_one_thumb(j) for j in todo)
+    print('previews: %d resized, %d copied full-size' % (done, len(todo) - done))
 
 
 def slug(s):
@@ -129,12 +185,22 @@ def phead(eyebrow, h1, lede='', crumb=None, extra=''):
                  '<p class="lede">%s</p>' % e(lede) if lede else '', extra)
 
 
+def is_project(href):
+    return bool(href) and href.startswith('/work/') and '/my-cause-my-cleats' not in href and href != '/work/archive'
+
+
 def tile(src, alt, t='', m='', d='', c='', h='', hl='', v='', big=False, val=''):
-    """A clean gallery tile: photo only. Every word lives in data-* and shows in the detail view."""
+    """A gallery tile. At rest it is the photo only. On desktop hover a short caption fades in; click opens the detail view."""
+    if is_project(h) and (not hl or hl == 'See the story'):
+        hl = 'See the full project'
     a = ''.join(' data-%s="%s"' % (k, e(x)) for k, x in (('t', t), ('m', m), ('d', d), ('c', c), ('h', h), ('hl', hl), ('v', v), ('val', val)) if x)
     play = '<span class="tile-play" aria-hidden="true"></span>' if v else ''
-    return ('<button type="button" class="tile%s" aria-label="View details: %s"%s data-full="%s"><img src="%s" alt="%s" loading="lazy" decoding="async">%s</button>'
-            ) % (' big' if big else '', e(alt or t or 'photo'), a, e(src), e(src if big else thumb(src)), e(alt), play)
+    head = t or d or alt
+    cap = ''
+    if head:
+        cap = '<span class="cap" aria-hidden="true"><b>%s</b>%s%s</span>' % (e(head), '<small>%s</small>' % e(m) if m and t else '', '<i>See the full project &rarr;</i>' if is_project(h) else '')
+    return ('<button type="button" class="tile%s" aria-label="View details: %s"%s data-full="%s"><img src="%s" alt="%s" loading="lazy" decoding="async">%s%s</button>'
+            ) % (' big' if big else '', e(alt or t or 'photo'), a, e(src), e(src if big else thumb(src)), e(alt), play, cap)
 
 
 def mosaic(tiles, cls='mosaic--in', rhythm=0):
@@ -332,6 +398,7 @@ def main():
     os.makedirs(os.path.join(DIST, 'assets'), exist_ok=True)
     for f in os.listdir(os.path.join(ROOT, 'src')):
         shutil.copy(os.path.join(ROOT, 'src', f), os.path.join(DIST, 'assets', f))
+    make_thumbs()
     build_pages(sys.modules[__name__])
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>' % ''.join(
         '<url><loc>%s%s</loc></url>' % (SITE, p if p != '/' else '/') for p in sorted(set(PAGES))))

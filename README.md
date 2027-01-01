@@ -8,7 +8,8 @@ Site rules are in **`CLAUDE.md`**. Read it before changing anything.
 
     python3 build.py
 
-- **Build command:** `python3 build.py` (Python 3.8 or newer, standard library only, nothing to install)
+- **Build command:** `pip install -q -r requirements.txt || true; python3 build.py` (Python 3.8 or newer)
+- Pillow (in `requirements.txt`) is used to make sharp gallery previews from the full-size photos. Without it the build still works and uses the full-size photos instead.
 - **Publish folder:** `dist/`
 - Netlify settings are in `netlify.toml`. Netlify only needs to be connected to this repo.
 
@@ -32,7 +33,7 @@ The build layers media into `dist/`, later layers replacing earlier ones:
 
 So full-size files replace the previews automatically, under the same paths. To add or replace a photo or video, put it in `media-staging/` at its site path and rebuild.
 
-The small previews are also published under `/thumbs/` and used for gallery tiles, cards and logos, so pages stay fast. The full-size photo loads when a visitor opens the detail view.
+The build also makes a 900 px preview of every photo under `/thumbs/`, resized from the full-size file, for gallery tiles and cards. The full-size photo loads when a visitor opens the detail view. Logos use the handoff previews.
 
 ## Folder map
 
@@ -59,7 +60,7 @@ The small previews are also published under `/thumbs/` and used for gallery tile
 
 ## Rules the templates enforce
 
-- Gallery tiles are photos only. Player, team, year, cause and photo credit appear in the detail view that opens on tap or click (Escape closes, arrow keys and swipe move, focus is trapped).
+- Gallery tiles are photos only at rest. On desktop a short caption fades in on hover. Player, team, year, cause and photo credit appear in the detail view that opens on tap or click (Escape closes, arrow keys and swipe move, focus is trapped).
 - A photo credit is shown when one exists. A photo or project is never hidden because it has no credit.
 - My Cause My Cleats: pairs marked `Stadium Custom Kicks` are described as "A Stadium Custom Kicks pair." and never credited to Ari.
 - Gallery entries marked `image_available: false`, and any image file that is missing, are left out at build time.

@@ -391,3 +391,15 @@ button,input,select,textarea{font:inherit;color:inherit}
 }
 .hero-grad{background:linear-gradient(90deg,#08080A 0%,#08080A 47.2%,rgba(8,8,10,.78) 51%,rgba(8,8,10,.42) 56%,rgba(8,8,10,.14) 62%,rgba(8,8,10,0) 69%)}
 .hero--speak .hero-grad{background:linear-gradient(90deg,#08080A 0%,#08080A 42.2%,rgba(8,8,10,.78) 46%,rgba(8,8,10,.45) 52%,rgba(8,8,10,.18) 60%,rgba(8,8,10,.1) 100%)}
+
+/* ---- phone fixes, Jan 1 ---- */
+/* the sideways slide-in could stop part-way and push the MLB video past the right edge: use the upward fade everywhere */
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.sl{animation-name:rise;animation-range:entry 0% entry 200px}}}
+.g2>*,.g65>*,.g21>*,.onair>*{min-width:0}
+.clip,.clip video{max-width:100%}
+@media (max-width:760px){
+  .g2,.g65,.g21,.onair{grid-template-columns:minmax(0,1fr)}
+  /* home and speaking hero: photo sits clean on top, words start below it */
+  .hero-photo::after{display:none}
+  .hero-body{margin-top:0;padding-top:28px}
+}

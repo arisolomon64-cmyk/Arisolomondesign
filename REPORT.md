@@ -6,10 +6,10 @@ The site is built straight from the design and the verified content in `handoff/
 
 ## What was built
 
-318 pages from `handoff/content/` and `handoff/updates/19/`:
+328 pages from `handoff/content/` and `handoff/updates/` (19 and 20):
 
-- Home (AJ Brown hero), Work (55 projects with filters, plus the 977-photo gallery), 39 case studies, Topps 2026, Archive (60 items)
-- My Cause My Cleats: hub (419 photos), 8 team pages, 249 player pages
+- Home (AJ Brown hero), Work (55 projects with filters, plus the 1,003-photo gallery), 39 case studies, Topps 2026, Archive (60 items)
+- My Cause My Cleats: hub (442 photos), 8 team pages, 259 player pages
 - My Story (11 chapters), drag timeline and scroll story (23 moments), The 5-Minute Drop (53 episodes)
 - Speaking, flagship keynote, Media (51 press items, 7 podcasts, 11 videos), About, Partners (136 logos), Ventures, Torah, Process
 - Invite, Contact, two thank-you pages, Privacy, 404
@@ -19,7 +19,7 @@ The site is built straight from the design and the verified content in `handoff/
 | # | Problem | Now |
 |---|---|---|
 | 1, 7 | Words on gallery tiles, heavy controls | Every photo grid is photos only. Details and photo credit open in the detail view. One row of pills, two dropdowns for My Cause My Cleats, one search box. |
-| 2, 19 | Phone hero text over the photo | Photo on top, clean. Text below it. Same on Speaking. |
+| 2, 19 | Phone hero text over the photo | Photo on top, clean, with no fade or overlap on phone. Headline starts below it. Same on Speaking. (Desktop keeps the side fade.) |
 | 3, 17 | Tiny press logos and tiny quote video on phone | Logos in three columns at readable size. Video full width under the quote. |
 | 4 | Sideways scrolling on phone | All 318 pages measured at 390 px: none wider than the screen. |
 | 5 | Footer columns colliding | Two columns on phone. |
@@ -54,6 +54,11 @@ Not checked: Safari and Firefox, a real iPhone, and form delivery (Netlify Forms
 - **Contact page:** heading "Say hello" and the two supplied sentences.
 - **Privacy page:** confirmed text, last updated December 16, 2026.
 - Unchanged by decision: MLB quote has no host named; the seven missing gallery images stay out; the 23 Colts 2025 records stay out; the four other talks show title and audience only.
+
+## Update 20 and phone fixes (Jan 1)
+
+- Update 20 is picked up automatically (full replacement files): 442 My Cause My Cleats photos, 1,003 gallery photos, 10 new player pages.
+- Phone home page: the MLB video could sit about 35 px past the right edge. The cause was a sideways slide-in effect that could stop part-way. It now fades upward instead, and was measured at 360, 375, 390 and 430 px wide while scrolling: 0 px past the edge.
 
 ## Things to know
 

@@ -429,3 +429,26 @@ button,input,select,textarea{font:inherit;color:inherit}
   .seen-logos a{height:48px}
   .seen-logos img{max-height:38px}
 }
+
+/* ---- Work: featured project cards (update 21). Rows stretch to fill, so filters never leave a hole mid-grid. ---- */
+.pgrid{display:flex;flex-wrap:wrap;gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
+.pgrid+.pgrid{margin-top:clamp(12px,2vw,24px)}
+.pgrid>.card{flex:0 0 calc((100% - 3*clamp(16px,2vw,28px))/4);min-width:0}
+.pgrid--2>.card{flex:1 1 calc((100% - 2*clamp(16px,2vw,28px))/3);max-width:100%}
+.pgrid--1>.card{flex:1 1 calc((100% - clamp(16px,2vw,28px))/2)}
+.pgrid--1>.card:first-child:nth-last-child(3){flex-basis:100%}
+.pgrid--1 .card-img,.pgrid--2 .card-img{aspect-ratio:16/10;max-height:620px}
+.pgrid--1>.card:first-child:nth-last-child(3) .card-img{aspect-ratio:21/9}
+.card--f1 .card-name{font-size:clamp(24px,2.4vw,34px)}
+.card--f2 .card-name{font-size:clamp(20px,1.9vw,26px)}
+.card--f1 .card-desc,.card--f2 .card-desc{-webkit-line-clamp:4;max-width:44em}
+.card-logos{display:flex;align-items:center;gap:16px;min-height:30px;margin:4px 0 2px}
+.card-logos img{height:28px;width:auto;max-width:120px;object-fit:contain}
+.card--f1 .card-logos img{height:36px;max-width:160px}
+@media (max-width:1000px){.pgrid>.card{flex-basis:calc((100% - 2*clamp(16px,2vw,28px))/3)}.pgrid--2>.card{flex-basis:calc((100% - clamp(16px,2vw,28px))/2)}}
+@media (max-width:760px){
+  .pgrid{gap:28px 14px}
+  .pgrid>.card{flex:0 0 calc((100% - 14px)/2)}
+  .pgrid--1>.card,.pgrid--2>.card{flex:1 1 100%}
+  .pgrid--1 .card-img,.pgrid--2 .card-img,.pgrid--1>.card:first-child:nth-last-child(3) .card-img{aspect-ratio:4/3}
+}

@@ -21,6 +21,7 @@ The build reads content straight from the handoff folders. Nothing is copied by 
 
 - `handoff/content/` is the original verified package.
 - `handoff/updates/<n>/content/` are later updates. If the same filename exists in more than one place, **the highest number wins**. To update content, add a new numbered folder (or edit a file) and rebuild.
+- `CARD_DISPLAY.json` in an update folder (beside `content/`) sets featured project cards (`featured_tier` 1 or 2) and the brand logos shown on cards.
 - New kinds of content files need a few lines in `pages.py` to be used. Update 19's files are all wired in.
 
 ## How photos and video get onto the site

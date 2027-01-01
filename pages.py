@@ -142,8 +142,13 @@ def build_pages(c):
 
     # ------------------------------------------------------------ WORK (projects + gallery)
     TAGS = [('', 'All'), ('P', 'Players'), ('T', 'Teams'), ('B', 'Brands'), ('C', 'Campaigns'), ('R', 'Creative')]
-    cards = []
+    try:
+        display = load('CARD_DISPLAY.json').get('cards', {})
+    except FileNotFoundError:
+        display = {}
+    cards = {0: [], 1: [], 2: []}
     for p in projects:
+        dsp = display.get(p['href'], {}); tier = dsp.get('featured_tier') or 0; lgs = dsp.get('brand_logos') or ()
         ct = list(p['card_text'])
         if len(ct) == 5:
             ct = ct[1:]
@@ -154,16 +159,16 @@ def build_pages(c):
         attrs = ' data-tags="%s" data-league="%s"' % (e(p['tags']), e(p['league']))
         img = u(p['image'])
         if p['image_kind'] == 'photo' and c.exists(img):
-            cards.append(card(p['href'], img, p['image_alt'], meta, name, desc, credit, attrs=attrs))
+            cards[tier].append(card(p['href'], img, p['image_alt'], meta, name, desc, credit, attrs=attrs, logos=lgs, cls='card--f%d' % tier if tier else ''))
         else:
-            cards.append(card(p['href'], '', '', meta, name, desc, '', attrs=attrs, plate=name))
+            cards[tier].append(card(p['href'], '', '', meta, name, desc, '', attrs=attrs, plate=name, logos=lgs, cls='card--f%d' % tier if tier else ''))
     leagues = [l for l in ('MLB', 'NFL', 'NBA') if any(p['league'] == l for p in projects)]
     proj_filters = ('<div class="filters"><div class="pills" role="group" aria-label="Filter projects">%s</div>'
                     '<label class="sr" for="league">League</label><select class="sel" id="league" data-league-sel><option value="">All leagues</option>%s</select>'
                     '<span class="count" data-proj-count>%d projects</span></div>'
                     ) % (''.join('<button type="button" class="pill" data-tag="%s" aria-pressed="%s">%s</button>' % (k, 'true' if not k else 'false', l) for k, l in TAGS),
                          ''.join('<option>%s</option>' % l for l in leagues), len(projects))
-    CATS = [('', 'All'), ('favorites', "Ari's Favorites"), ('mcmc', 'My Cause My Cleats'), ('cleats', 'Cleats'), ('field', 'On the Field'), ('design', 'Design Sessions'), ('topps', 'Topps 2026'), ('bts', 'Bats & BTS')]
+    CATS = [('', 'All'), ('favorites', "Ari's Favorites"), ('mcmc', 'My Cause My Cleats'), ('cleats', 'Cleats'), ('field', 'On the Field'), ('design', 'Design Sessions'), ('creative', 'Creative Designs'), ('topps', 'Topps 2026'), ('bts', 'Bats & BTS')]
     gitems = []
     pair_by_img = {p_['image']: p_ for p_ in mcmc['pairs']}
     for it in gallery['items']:
@@ -173,6 +178,8 @@ def build_pages(c):
         o = {'i': s, 'a': it.get('alt') or '', 't': it.get('title') or '', 'm': it.get('meta') or '', 'c': it.get('photo_credit') or '', 'cat': it['category']}
         if it.get('link'):
             o['h'] = it['link']; o['hl'] = "See this player's pairs" if '/players/' in it['link'] else ('See the full project' if c.is_project(it['link']) else 'See more'); o['p'] = 1 if c.is_project(it['link']) else 0
+        if it.get('group') == 'custom-creative-designs':
+            o['g'] = 'creative'
         if it.get('team'):
             o['team'] = it['team']
         if it.get('year'):
@@ -188,7 +195,8 @@ def build_pages(c):
     c.write('assets/data/gallery.json', json.dumps(gitems, ensure_ascii=False, separators=(',', ':')))
     teams = sorted(set(i['team'] for i in gitems if i.get('team') and i['cat'] == 'mcmc'))
     years = sorted(set(i['y'] for i in gitems if i['cat'] == 'mcmc' and i.get('y')))
-    n_by = {k: sum(1 for i in gitems if not k or i['cat'] == k) for k, _ in CATS}
+    n_by = {k: sum(1 for i in gitems if not k or i['cat'] == k or i.get('g') == k) for k, _ in CATS}
+    CATS = [(k, l) for k, l in CATS if n_by[k]]
 
     def gal_controls(cats=True, only=''):
         o = '<div class="filters">'
@@ -206,11 +214,11 @@ def build_pages(c):
            '<div class="mosaic" data-lb></div><div class="more"><button type="button" class="btn" data-more hidden>Load more photos</button></div></div>') % gal_controls(True, 'mcmc')
     switch = ('<div class="pills" role="group" aria-label="View"><button type="button" class="pill" data-show="projects" aria-pressed="true">Projects</button>'
               '<button type="button" class="pill" data-show="gallery" aria-pressed="false">Gallery</button></div>')
-    work_body = ('<div data-work>%s<div data-view="projects"><section class="wrap stack" style="gap:36px;padding-bottom:var(--sec)">%s<div class="g3">%s</div>'
+    work_body = ('<div data-work>%s<div data-view="projects"><section class="wrap stack" style="gap:36px;padding-bottom:var(--sec)">%s%s'
                  '<div class="hero-cta"><a class="tlink" href="/work/my-cause-my-cleats">My Cause My Cleats &rarr;</a><a class="tlink" href="/work/archive">The Archive &rarr;</a></div></section></div>'
                  '<div data-view="gallery" hidden>%s</div></div>'
                  ) % (phead('Work', 'Stories you can wear <em>on the field.</em>', 'Cleats, campaigns and team projects I designed. Open a project for the story, or switch to the gallery to see everything.', extra=switch),
-                      proj_filters, ''.join(cards), gal)
+                      proj_filters, ''.join('<div class="pgrid pgrid--%d" data-pgrid>%s</div>' % (t, ''.join(cards[t])) for t in (1, 2, 0) if cards[t]), gal)
     page('/work', 'Work: Ari Solomon', 'Custom cleat designs, team projects and campaigns by Ari Solomon.', work_body + cta(), current='/work')
 
     # ------------------------------------------------------------ CASE STUDIES

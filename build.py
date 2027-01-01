@@ -41,7 +41,7 @@ def update_dirs():
 
 def load(name, original=False):
     """Read a content file. The newest update that contains the file wins; original=True reads the first package."""
-    places = ([] if original else update_dirs()) + [CONTENT]
+    places = ([] if original else update_dirs() + [os.path.dirname(d) for d in update_dirs()]) + [CONTENT]
     for d in places:
         f = os.path.join(d, name)
         if os.path.exists(f):
@@ -232,16 +232,19 @@ def hosted_video(src, poster='', label='Play video'):
             ) % (p, e(src), e(poster), e(label))
 
 
-def card(href, img, alt, meta, name, desc='', credit='', chip='', attrs='', plate=''):
+def card(href, img, alt, meta, name, desc='', credit='', chip='', attrs='', plate='', logos=(), cls=''):
     if plate:
         pic = '<div class="card-img"><div class="card-plate"><span>%s</span></div></div>' % e(plate)
     else:
         pic = '<div class="card-img"><img src="%s" alt="%s" loading="lazy" decoding="async">%s</div>' % (e(thumb(img)), e(alt), '<span class="chip">%s</span>' % e(chip) if chip else '')
-    inner = ('%s<div class="stack" style="gap:6px"><div class="card-meta">%s</div><div class="card-name">%s</div>%s%s</div>'
-             ) % (pic, e(meta), e(name), '<p class="card-desc">%s</p>' % e(desc) if desc else '', '<div class="credit">%s</div>' % e(credit) if credit else '')
+    lg = ''.join('<img src="%s" alt="%s" loading="lazy">' % (e(thumb(u(l['src']))), e(l.get('alt') or '')) for l in logos if exists(u(l['src'])))
+    lg = '<div class="card-logos">%s</div>' % lg if lg else ''
+    inner = ('%s<div class="stack" style="gap:6px">%s<div class="card-meta">%s</div><div class="card-name">%s</div>%s%s</div>'
+             ) % (pic, lg, e(meta), e(name), '<p class="card-desc">%s</p>' % e(desc) if desc else '', '<div class="credit">%s</div>' % e(credit) if credit else '')
+    k = 'card rv' + (' ' + cls if cls else '')
     if href:
-        return '<a class="card rv" href="%s"%s>%s</a>' % (e(href), attrs, inner)
-    return '<div class="card rv"%s>%s</div>' % (attrs, inner)
+        return '<a class="%s" href="%s"%s>%s</a>' % (k, e(href), attrs, inner)
+    return '<div class="%s"%s>%s</div>' % (k, attrs, inner)
 
 
 # ---------------------------------------------------------------- generic block flow

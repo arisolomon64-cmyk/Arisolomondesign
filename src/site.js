@@ -117,6 +117,7 @@
         c.hidden = !ok; if (ok) n++;
       });
       if (cnt) cnt.textContent = n + (n === 1 ? ' project' : ' projects');
+      $$('[data-pgrid]', work).forEach(function (g) { g.hidden = !$$('[data-tags]', g).some(function (c) { return !c.hidden; }); });
     };
     $$('[data-tag]', work).forEach(function (b) {
       b.addEventListener('click', function () {
@@ -172,7 +173,7 @@
     function refresh() {
       var q = f.q.toLowerCase();
       list = all.filter(function (it) {
-        return (!f.cat || it.cat === f.cat) && (!f.team || it.team === f.team) && (!f.year || String(it.y) === f.year) && (!q || (it.q || '').indexOf(q) > -1);
+        return (!f.cat || it.cat === f.cat || it.g === f.cat) && (!f.team || it.team === f.team) && (!f.year || String(it.y) === f.year) && (!q || (it.q || '').indexOf(q) > -1);
       });
       grid.innerHTML = ''; shown = 0; addBatch();
       $$('[data-cat]', root).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.cat === f.cat ? 'true' : 'false'); });

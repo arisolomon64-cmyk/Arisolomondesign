@@ -66,6 +66,12 @@ Not checked: Safari and Firefox, a real iPhone, and form delivery (Netlify Forms
 - **Gallery hover.** Normal pointer instead of a magnifying glass. A short caption fades in on hover on desktop, with "See the full project" where a project page exists. Phones stay photo-only.
 - **"As seen on" on the home page.** Logos are larger, each one links to Media, they lift on hover, and a "See all media" link sits beside the heading.
 
+## Update 21 (Jan 1)
+
+- Content is picked up automatically: 86 projects, 70 case-study pages, 1,019 gallery photos, 143 partner logos. The site is now 359 pages.
+- From the update's design notes: brand logos now show under the photo on project cards; 3 largest and 11 featured project cards are bigger on desktop and tablet and single-column on phones; the gallery has a "Creative Designs" filter (9 photos). Regular project cards are now four across on desktop instead of three, so the featured ones read as larger.
+- `CARD_DISPLAY.json` in the newest update folder controls which cards are featured and which logos they show.
+
 ## Things to know
 
 1. **Full-size photos and all 70 video files are in.** They come from `media-staging/` at build time. Tiles, cards and logos use the small previews; the full-size photo loads in the detail view.

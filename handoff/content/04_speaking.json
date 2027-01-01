@@ -1,0 +1,293 @@
+{
+ "talks": [
+  {
+   "id": "TALK-FLAGSHIP",
+   "slug": "more-than-a-pair-of-cleats",
+   "title": "More Than a Pair of Cleats",
+   "flagship": true,
+   "audiences": [
+    "schools",
+    "communities",
+    "universities",
+    "corporate",
+    "galas"
+   ],
+   "length": "20-60 min",
+   "takeaways": [
+    "Listen for the story before designing",
+    "Setbacks as starting lines",
+    "How causes become visible",
+    "Carrying identity into rare rooms"
+   ]
+  },
+  {
+   "id": "TALK-RESTART",
+   "slug": "start-over-louder",
+   "title": "Start Over Louder",
+   "audiences": [
+    "students",
+    "youth"
+   ]
+  },
+  {
+   "id": "TALK-KIPPAH",
+   "slug": "kippah-in-the-clubhouse",
+   "title": "Kippah in the Clubhouse",
+   "audiences": [
+    "Jewish communities"
+   ]
+  },
+  {
+   "id": "TALK-DESIGN",
+   "slug": "designing-for-the-person-who-wears-it",
+   "title": "Designing for the Person Who Wears It",
+   "audiences": [
+    "corporate",
+    "creative teams"
+   ]
+  },
+  {
+   "id": "TALK-OUTREACH",
+   "slug": "cold-dms-to-the-big-leagues",
+   "title": "Cold DMs to the Big Leagues",
+   "audiences": [
+    "universities"
+   ]
+  }
+ ],
+ "formats": [
+  "Keynote",
+  "Fireside chat",
+  "Live design session",
+  "Student workshop",
+  "Torah shiur"
+ ],
+ "speaking_page": [
+  {
+   "type": "image",
+   "image": "images/redesign/ari/ari-speaking-background-bucs-2022.webp",
+   "alt": "Ari Solomon, wearing his kippah, looking out over Raymond James Stadium in Tampa",
+   "photo_credit": null
+  },
+  {
+   "type": "image",
+   "image": "images/redesign/ari-solomon-design-logo.png",
+   "alt": "Ari Solomon Design",
+   "photo_credit": null
+  },
+  {
+   "type": "h1",
+   "text": "Every pair has a story. Bring it to your room."
+  },
+  {
+   "type": "p",
+   "text": "Ari Solomon speaks to schools, universities, Jewish communities, conferences and teams about turning stories into design, starting over from zero, and carrying identity into rare rooms."
+  },
+  {
+   "type": "h2",
+   "text": "More Than a Pair of Cleats"
+  },
+  {
+   "type": "p",
+   "text": "A pitcher's tribute to a legend. A player's cause, worn in December. A rookie's first big-league day. Ari walks audiences through how an athlete's story becomes a custom pair of cleats — and what he learned rebuilding his portfolio from a wiped hard drive."
+  },
+  {
+   "type": "li",
+   "text": "Listen for the story before designing"
+  },
+  {
+   "type": "li",
+   "text": "Setbacks as starting lines"
+  },
+  {
+   "type": "li",
+   "text": "How causes become visible"
+  },
+  {
+   "type": "li",
+   "text": "Carrying identity into rare rooms"
+  },
+  {
+   "type": "h2",
+   "text": "More keynotes & sessions"
+  },
+  {
+   "type": "h3",
+   "text": "Start Over Louder"
+  },
+  {
+   "type": "h3",
+   "text": "Kippah in the Clubhouse"
+  },
+  {
+   "type": "h3",
+   "text": "Designing for the Person Who Wears It"
+  },
+  {
+   "type": "h3",
+   "text": "Cold DMs to the Big Leagues"
+  },
+  {
+   "type": "h2",
+   "text": "On air and in conversation"
+  },
+  {
+   "type": "video",
+   "src": "/videos/press/ari-solomon-mlb-altcast-2022.mp4",
+   "sources": [],
+   "poster": "images/videos/press/altcast-quote-wide-poster.jpg"
+  },
+  {
+   "type": "video_embed",
+   "embed_url": "https://www.youtube-nocookie.com/embed/5CC3JT9cF0o"
+  },
+  {
+   "type": "video_embed",
+   "embed_url": "https://www.youtube-nocookie.com/embed/vf59oj_IPNQ"
+  },
+  {
+   "type": "h2",
+   "text": "Stage introduction"
+  },
+  {
+   "type": "quote",
+   "text": "Our next speaker designs the cleats you've seen on some of the biggest stages in sports. Ari Solomon is Lead Designer and Head of Special Projects at Stadium Custom Kicks. His very first assignment was a pair of cleats for Jacob deGrom honoring the late Tom Seaver. Since then he has designed for MLB and NFL players, for Team Israel, and for NFL My Cause My Cleats campaigns, and he has shown his work live on MLB Network's YouTube Alt Cast. Before any of that, he lost his entire portfolio in a computer crash and had to start from zero. Please welcome Ari Solomon."
+  },
+  {
+   "type": "h2",
+   "text": "Bring the story to your audience."
+  }
+ ],
+ "flagship_keynote_page": [
+  {
+   "type": "p",
+   "text": "Flagship keynote · 20–60 min"
+  },
+  {
+   "type": "h1",
+   "text": "More than a pair of cleats."
+  },
+  {
+   "type": "p",
+   "text": "Invite Ari to Speak"
+  },
+  {
+   "type": "p",
+   "text": "In 2020 Jacob deGrom took the mound in cleats honoring Tom Seaver. The designer had his\n        phone off for Shabbat and didn't know until after Shabbat whether the pitcher had worn\n        them. That pair, Ari Solomon's first assignment, opened a career designing for MLB and NFL\n        players and the causes they play for."
+  },
+  {
+   "type": "h2",
+   "text": "What audiences take away"
+  },
+  {
+   "type": "li",
+   "text": "01 How to listen for the story before designing anything"
+  },
+  {
+   "type": "li",
+   "text": "02 Why a setback (Ari’s wiped portfolio) can be the real starting line"
+  },
+  {
+   "type": "li",
+   "text": "03 How causes become visible: inside My Cause My Cleats"
+  },
+  {
+   "type": "li",
+   "text": "04 How to carry your identity into rooms where it’s rare"
+  },
+  {
+   "type": "video",
+   "src": "/videos/press/ari-solomon-mlb-altcast-2022.mp4",
+   "sources": [],
+   "poster": "images/videos/press/ari-solomon-mlb-altcast-2022-poster.jpg"
+  },
+  {
+   "type": "link",
+   "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+   "text": "Original broadcast on YouTube"
+  },
+  {
+   "type": "link",
+   "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+   "text": "Original broadcast on YouTube ↗"
+  },
+  {
+   "type": "h2",
+   "text": "Built for"
+  },
+  {
+   "type": "li",
+   "text": "Schools and youth programs"
+  },
+  {
+   "type": "li",
+   "text": "Jewish communities"
+  },
+  {
+   "type": "li",
+   "text": "Universities"
+  },
+  {
+   "type": "li",
+   "text": "Corporate creative and ERG events"
+  },
+  {
+   "type": "li",
+   "text": "Charity galas"
+  },
+  {
+   "type": "h2",
+   "text": "Also available as"
+  },
+  {
+   "type": "p",
+   "text": "Fireside chat · Live design session · Student workshop · Torah shiur"
+  },
+  {
+   "type": "p",
+   "text": "For your host"
+  },
+  {
+   "type": "h2",
+   "text": "A speaker introduction, ready to read aloud."
+  },
+  {
+   "type": "p",
+   "text": "Copy introduction"
+  },
+  {
+   "type": "quote",
+   "text": "Our next speaker designs the cleats you've seen on some of the biggest stages in sports. Ari Solomon is Lead Designer and Head of Special Projects at Stadium Custom Kicks. His very first assignment was a pair of cleats for Jacob deGrom honoring the late Tom Seaver. Since then he has designed for MLB and NFL players, for Team Israel, and for NFL My Cause My Cleats campaigns, and he has shown his work live on MLB Network's YouTube Alt Cast. Before any of that, he lost his entire portfolio in a computer crash and had to start from zero. Please welcome Ari Solomon."
+  }
+ ],
+ "invite_page": [
+  {
+   "type": "h1",
+   "text": "Invite Ari to Speak."
+  },
+  {
+   "type": "p",
+   "text": "Share your event date, audience and format. Ari speaks in person and virtually for schools, universities, Jewish communities, conferences and teams."
+  },
+  {
+   "type": "p",
+   "text": "Your request goes directly to Ari's speaking team. We review your date, audience and format and reply to coordinate a quick call and confirm availability."
+  },
+  {
+   "type": "p",
+   "text": "Keynote · Fireside chat · Live design session · Student workshop · Torah shiur"
+  },
+  {
+   "type": "p",
+   "text": "* Required"
+  },
+  {
+   "type": "p",
+   "text": "Your details are used only to reply to this request. Privacy"
+  },
+  {
+   "type": "p",
+   "text": "Thank you. We'll be in touch soon."
+  }
+ ]
+}

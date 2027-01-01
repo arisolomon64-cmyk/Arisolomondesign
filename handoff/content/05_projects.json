@@ -1,0 +1,863 @@
+{
+ "count": 55,
+ "note": "The 55 project cards on /work (Projects view), in published order. card_text holds the card's visible strings in order (meta, title, description, photo credit). image_kind=logo_placeholder marks cards that currently show a logo instead of a photo of the work.",
+ "tag_legend": {
+  "P": "Players",
+  "T": "Teams",
+  "B": "Brands",
+  "C": "Campaigns",
+  "R": "Creative"
+ },
+ "projects": [
+  {
+   "order": 1,
+   "href": "/work/damian-lillard-pdx-2022",
+   "tags": "P",
+   "league": "NBA",
+   "card_text": [
+    "NBA · Trail Blazers · 2022",
+    "Damian Lillard",
+    "A custom 'PDX Carpet' Adidas Dame 8 in the pattern of the Portland airport carpet, worn and posted by Lillard.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/damian-lillard-pdx-carpet-2022.webp",
+   "image_alt": "Damian Lillard's PDX Carpet Adidas Dame 8 shoes on court",
+   "image_kind": "photo"
+  },
+  {
+   "order": 2,
+   "href": "/work/braves-players-weekend",
+   "tags": "TC",
+   "league": "MLB",
+   "card_text": [
+    "Team project",
+    "MLB · Atlanta Braves · 2025, 2026",
+    "Braves Players' Weekend",
+    "Partnered directly with the Atlanta Braves to design custom cleats for the roster, each supporting a cause of the player's choice.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/players/braves-players-weekend-work.webp",
+   "image_alt": "Atlanta Braves Players' Weekend custom cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 3,
+   "href": "/work/tatis-off-white-city-connect",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Padres · 2023",
+    "Fernando Tatis Jr.",
+    "Custom 'Off-White' Jordan 1 cleats in the Padres' City Connect colors, plus his 'Washed Pink' Mother's Day pair.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/fernando-tatis-jr-offwhite-city-connect-2023.webp",
+   "image_alt": "Fernando Tatis Jr.'s Off-White Jordan 1 cleats in Padres City Connect colors",
+   "image_kind": "photo"
+  },
+  {
+   "order": 4,
+   "href": "/work/pete-alonso-paralympics-2021",
+   "tags": "PBC",
+   "league": "MLB",
+   "card_text": [
+    "Campaign",
+    "MLB · Mets · 2021",
+    "Pete Alonso: Citi Paralympics",
+    "Custom cleats in support of Citi's Paralympics campaign, #StareAtGreatness, with artwork by B.D. White.",
+    "Photo: KeezCam"
+   ],
+   "image": "images/redesign/cleats/pete-alonso-citi-paralympics-2021.webp",
+   "image_alt": "Pete Alonso's Paralympics cleat for Citi",
+   "image_kind": "photo"
+  },
+  {
+   "order": 5,
+   "href": "/work/elly-de-la-cruz",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Reds · 2024",
+    "Elly De La Cruz",
+    "Custom pairs in 2024, including his All-Star Game pink Louis Vuitton cleats (#3 in Sports Illustrated) and Gingy Players' Weekend cleats.",
+    "Photo: Cincinnati Reds"
+   ],
+   "image": "images/redesign/cleats/elly-de-la-cruz-gingy-2024.webp",
+   "image_alt": "Elly De La Cruz's Gingy cleat on the field",
+   "image_kind": "photo"
+  },
+  {
+   "order": 6,
+   "href": "/work/bucs-mcmc-2021",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "Team project",
+    "NFL · Tampa Bay Buccaneers · 2021",
+    "Tampa Bay Buccaneers MCMC 2021",
+    "Our first My Cause My Cleats team: 65 personalized pairs in 2021, and the first NFL order I locked down on my own.",
+    "Photo supplied by Ari Solomon"
+   ],
+   "image": "images/redesign/ari/ari-hero-background-bucs-2022.webp",
+   "image_alt": "Ari Solomon on the field at a Tampa Bay Buccaneers game",
+   "image_kind": "photo"
+  },
+  {
+   "order": 7,
+   "href": "/work/degrom-seaver-2020",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mets · 2020",
+    "Jacob deGrom: Tom Seaver Tribute",
+    "My first Stadium Custom Kicks assignment: a tribute to the late Tom Seaver that raised $8,010 at a charity auction.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/jacob-degrom-tom-seaver-tribute-2020.webp",
+   "image_alt": "Jacob deGrom's Tom Seaver tribute cleat",
+   "image_kind": "photo"
+  },
+  {
+   "order": 8,
+   "href": "/work/topps-2026",
+   "tags": "BC",
+   "league": "MLB",
+   "card_text": [
+    "Brand",
+    "Brand · Topps · 2026",
+    "Topps × Stadium Custom Kicks 2026",
+    "Topps × Stadium Custom Kicks 2026: custom cleat concepts across 56 MLB players.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/topps-2026/mike-trout-1200.jpg",
+   "image_alt": "Mike Trout's Topps × Stadium Custom Kicks 2026 cleat mockup",
+   "image_kind": "photo"
+  },
+  {
+   "order": 9,
+   "href": "/work/soto-ny-2024",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Yankees · 2024",
+    "Juan Soto: Kings of New York",
+    "'Kings of New York' cleats for the Yankees, covered by Playbill, Bleacher Report and New York press.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/juan-soto-kings-of-new-york-2024.webp",
+   "image_alt": "Juan Soto's New York-themed cleat",
+   "image_kind": "photo"
+  },
+  {
+   "order": 10,
+   "href": "/work/ronald-acuna-jr",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Braves · 2022–2025",
+    "Ronald Acuña Jr.",
+    "2022 Home Run Derby cleats, Players' Weekend 2025 glitter cleats and 'Venezuela in our hearts' cleats.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/ronald-acuna-jr-players-weekend-2025.webp",
+   "image_alt": "Ronald Acuña Jr.'s Players' Weekend 2025 glitter cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 11,
+   "href": "/work/aj-brown-eagles",
+   "tags": "P",
+   "league": "NFL",
+   "card_text": [
+    "NFL · Eagles · 2023",
+    "AJ Brown",
+    "Custom orange and pink football cleats for Philadelphia Eagles receiver AJ Brown.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/aj-brown-cleats-design-render.webp",
+   "image_alt": "Design render of AJ Brown's orange and pink football cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 12,
+   "href": "/work/my-cause-my-cleats/players/mike-evans",
+   "tags": "PC",
+   "league": "NFL",
+   "card_text": [
+    "NFL · Buccaneers · 2023",
+    "Mike Evans",
+    "My Cause My Cleats pair for Buccaneers receiver Mike Evans supporting youth empowerment and education.",
+    "Photo: Kyle Zedaker/Tampa Bay Buccaneers"
+   ],
+   "image": "images/redesign/cleats/mike-evans-mcmc-2023.webp",
+   "image_alt": "Mike Evans's My Cause My Cleats pair, Tampa Bay Buccaneers 2023",
+   "image_kind": "photo"
+  },
+  {
+   "order": 13,
+   "href": "/work/schwarber-nlcs-2022",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Phillies · 2022",
+    "Kyle Schwarber",
+    "Custom cleats worn during the Philadelphia Phillies 2022 NLCS postseason run.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/cleats/kyle-schwarber-nlcs-2022.webp",
+   "image_alt": "Kyle Schwarber's 2022 NLCS cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 14,
+   "href": "/work/my-cause-my-cleats/players/jalen-hurts",
+   "tags": "PC",
+   "league": "NFL",
+   "card_text": [
+    "NFL · Eagles · 2024",
+    "Jalen Hurts",
+    "My Cause My Cleats pair for Philadelphia Eagles quarterback Jalen Hurts supporting Youth Development.",
+    "Photo: @Eagles on X"
+   ],
+   "image": "images/redesign/cleats/jalen-hurts-eagles-2024.webp",
+   "image_alt": "Jalen Hurts of the Philadelphia Eagles throwing a football before a game",
+   "image_kind": "photo"
+  },
+  {
+   "order": 15,
+   "href": "/work/scott-emerson-911-hall-of-fame",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Oakland Athletics · 2021",
+    "Scott Emerson's 9/11 Memorial Shoes",
+    "Worn on September 11, 2021 and now on display at the National Baseball Hall of Fame.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/portfolio/a3-p007-640.webp",
+   "image_alt": "Scott Emerson's 9/11 memorial custom shoes now in the Baseball Hall of Fame",
+   "image_kind": "photo"
+  },
+  {
+   "order": 16,
+   "href": "/work/all-star-week-futures-game-2021",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Chicago Cubs · 2021",
+    "Brennen Davis: Futures Game MVP",
+    "Won the 2021 MLB All-Star Futures Game MVP wearing the \"Suns in 4\" custom cleats.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/portfolio/a2-p044-640.webp",
+   "image_alt": "Brennen Davis wearing \"Suns in 4\" cleats at the 2021 Futures Game",
+   "image_kind": "photo"
+  },
+  {
+   "order": 17,
+   "href": "/work/abrams-asg-2024",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Nationals · 2024",
+    "CJ Abrams: Alien All-Star Cleats",
+    "Live design session and custom alien-themed cleats for the 2024 MLB All-Star Game.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/players/abrams-1200.webp",
+   "image_alt": "CJ Abrams's alien-themed 2024 All-Star Game cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 18,
+   "href": "/work/kelenic-debut-2021",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mariners · 2021",
+    "Jarred Kelenic: MLB Debut Cleats",
+    "Custom cleats worn for Jarred Kelenic's MLB debut with the Seattle Mariners; featured on MLB.com.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/players/kelenic-1200.webp",
+   "image_alt": "Jarred Kelenic's MLB debut custom cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 19,
+   "href": "/work/muncy-lasorda-2021",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Dodgers · 2021",
+    "Max Muncy: Tommy Lasorda Tribute",
+    "Custom Opening Day cleats honoring Dodgers legend Tommy Lasorda, covered by TMZ Sports and Dodger Nation.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/players/muncy-1200.webp",
+   "image_alt": "Max Muncy's Tommy Lasorda tribute cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 20,
+   "href": "/work/vazquez-toy-story-2022",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Red Sox · 2022",
+    "Christian Vázquez: Toy Story Cleats",
+    "Opening Day Toy Story custom cleats for Boston Red Sox catcher Christian Vázquez, featured in ComicBook.com.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/players/vazquez-1200.webp",
+   "image_alt": "Christian Vázquez's Toy Story Opening Day cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 21,
+   "href": "/work/team-israel-wbc-2023",
+   "tags": "T",
+   "league": "More",
+   "card_text": [
+    "Team project",
+    "International · Team Israel · 2023",
+    "Team Israel World Baseball Classic",
+    "Custom cleats for Team Israel at the 2023 World Baseball Classic, covered by the Associated Press and FOX Sports.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/portfolio/a1-v001-poster.webp",
+   "image_alt": "Danny Valencia of Team Israel unboxing custom cleats with Ari",
+   "image_kind": "photo"
+  },
+  {
+   "order": 22,
+   "href": "/work/jazz-chisholm-spring-training-2023",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Marlins · 2023",
+    "Jazz Chisholm: Spring Training 2023",
+    "On-site spring training design sessions and opening-week cleat reveal with Jazz Chisholm Jr.",
+    "Photo: Dave Levinger"
+   ],
+   "image": "images/images/portfolio/a1-p002-640.webp",
+   "image_alt": "Ari designing on a laptop with Jazz Chisholm at Miami Marlins spring training",
+   "image_kind": "photo"
+  },
+  {
+   "order": 23,
+   "href": "/work/miguel-rojas",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Marlins / Dodgers · 2022–2023",
+    "Miguel Rojas: Miami Vice & BAPE",
+    "Miami Vice-style fade cleats at Citi Field and BAPE Miami-themed cleats for Miguel Rojas.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/wp-p141-800.webp",
+   "image_alt": "Miguel Rojas's Miami Vice-style custom cleats at Citi Field",
+   "image_kind": "photo"
+  },
+  {
+   "order": 24,
+   "href": "/work/mets-little-league-classic-2025",
+   "tags": "TC",
+   "league": "MLB",
+   "card_text": [
+    "Team project",
+    "MLB · New York Mets · 2025",
+    "Mets × Little League Classic 2025",
+    "Custom comic-book and youth-inspired cleats for the New York Mets at the 2025 Little League Classic.",
+    "Photo: Alex Katz"
+   ],
+   "image": "images/images/portfolio/a1-p161-640.webp",
+   "image_alt": "Juan Soto receiving his comic-book-themed Little League Classic cleats",
+   "image_kind": "photo"
+  },
+  {
+   "order": 25,
+   "href": "/work/sam-hilliard-lou-gehrig-day-2022",
+   "tags": "PC",
+   "league": "MLB",
+   "card_text": [
+    "Campaign",
+    "MLB · Rockies · 2022",
+    "Sam Hilliard: Lou Gehrig Day",
+    "An MLBPA collaboration honoring Sam Hilliard’s father Jim, who died of ALS.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/wp-p296-800.webp",
+   "image_alt": "Ari Solomon with Sam Hilliard and his Lou Gehrig Day cleats at Coors Field",
+   "image_kind": "photo"
+  },
+  {
+   "order": 26,
+   "href": "/work/robinson-cano-jackie-robinson-day-2022",
+   "tags": "PC",
+   "league": "MLB",
+   "card_text": [
+    "Campaign",
+    "MLB · MLBPA · 2022",
+    "Robinson Canó: Jackie Robinson Day",
+    "Custom Jackie Robinson Day tribute cleats delivered at Citizens Bank Park in Philadelphia.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/wp-p203-800.webp",
+   "image_alt": "Ari Solomon with Jackie Robinson Day cleats for Robinson Canó",
+   "image_kind": "photo"
+  },
+  {
+   "order": 27,
+   "href": "/work/pete-alonso-magic-levinger",
+   "tags": "PR",
+   "league": "MLB",
+   "card_text": [
+    "Creative",
+    "MLB · Mets · 2023",
+    "Magic with Pete Alonso",
+    "A surprise magic cleat reveal with Pete Alonso and magician Shlomo Levinger at Citi Field.",
+    "Photo: Dave Levinger"
+   ],
+   "image": "images/images/portfolio/a1-p114-640.webp",
+   "image_alt": "Ari and magician Shlomo Levinger with Pete Alonso at Citi Field",
+   "image_kind": "photo"
+  },
+  {
+   "order": 28,
+   "href": "/work/willson-contreras-yadier-molina-2023",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Cardinals · 2023",
+    "Willson Contreras & Yadier Molina",
+    "Spring training cleat design session with Willson Contreras honoring Yadier Molina in St. Louis.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/a1-p047-800.webp",
+   "image_alt": "Designing with Willson Contreras at Cardinals spring training",
+   "image_kind": "photo"
+  },
+  {
+   "order": 29,
+   "href": "/work/jackson-olson-savannah-bananas-2024",
+   "tags": "P",
+   "league": "More",
+   "card_text": [
+    "Baseball · Savannah Bananas · 2024",
+    "Jackson Olson: Savannah Bananas",
+    "Custom Showman/Minion cleats for Savannah Bananas fan-favorite Jackson Olson.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/a1-p148-800.webp",
+   "image_alt": "Jackson Olson Showman/Minion custom cleats for the Savannah Bananas",
+   "image_kind": "photo"
+  },
+  {
+   "order": 30,
+   "href": "/work/adam-ottavino-citi-field-2023",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mets · 2023",
+    "Adam Ottavino: Citi Field Delivery",
+    "\"I'm gonna wear these tonight\" — on-field delivery with Mets reliever Adam Ottavino.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/a1-v092-poster.webp",
+   "image_alt": "Delivering custom cleats to Adam Ottavino at Citi Field",
+   "image_kind": "photo"
+  },
+  {
+   "order": 31,
+   "href": "/work/daniel-vogelbach-2023",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mets · 2023",
+    "Daniel Vogelbach & Drew Smith",
+    "On-field cleat design sessions and deliveries with Mets players Daniel Vogelbach and Drew Smith.",
+    "Photo: Dave Levinger"
+   ],
+   "image": "images/images/portfolio/a1-p109-640.webp",
+   "image_alt": "Ari interviewing Daniel Vogelbach on a Mets field",
+   "image_kind": "photo"
+  },
+  {
+   "order": 32,
+   "href": "/work/yankees-spring-training-2023",
+   "tags": "T",
+   "league": "MLB",
+   "card_text": [
+    "Team project",
+    "MLB · New York Yankees · 2023",
+    "Yankees Spring Training 2023",
+    "Spring training cleat sessions with Anthony Volpe and New York Yankees players.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/portfolio/a1-v047-poster.webp",
+   "image_alt": "Interviewing Anthony Volpe of the Yankees at spring training",
+   "image_kind": "photo"
+  },
+  {
+   "order": 33,
+   "href": "/work/field-of-dreams-2021",
+   "tags": "C",
+   "league": "MLB",
+   "card_text": [
+    "Campaign",
+    "MLB · Field of Dreams · 2021",
+    "MLB Field of Dreams 2021",
+    "Custom cleats crafted for the inaugural 2021 MLB Field of Dreams game in Dyersville, Iowa.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/portfolio/a3-p070-640.webp",
+   "image_alt": "Custom cleats for the 2021 MLB Field of Dreams game",
+   "image_kind": "photo"
+  },
+  {
+   "order": 34,
+   "href": "/work/fenway-park-2021",
+   "tags": "T",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Red Sox / Yankees · 2021",
+    "Fenway Park 2021",
+    "On-field cleat deliveries at Fenway Park with Boston Red Sox and New York Yankees players.",
+    "Photo: Stadium Custom Kicks"
+   ],
+   "image": "images/images/stories/wp-p337-800.webp",
+   "image_alt": "Ari Solomon on the field at Fenway Park, September 2021",
+   "image_kind": "photo"
+  },
+  {
+   "order": 35,
+   "href": "/work/alex-cora-alcs-2021",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Red Sox · 2021",
+    "Alex Cora: ALCS Game 3",
+    "Custom shoes worn by Boston Red Sox manager Alex Cora during ALCS Game 3 in 2021.",
+    "Boston Red Sox · 2021"
+   ],
+   "image": "images/redesign/logos/partners/14-boston-red-sox.png",
+   "image_alt": "Boston Red Sox logo for Alex Cora ALCS Game 3 cleats",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 36,
+   "href": "/work/edwin-diaz-wild-card-2022",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mets · 2022",
+    "Edwin Díaz: 2022 Wild Card",
+    "Postseason custom cleats for Mets closer Edwin Díaz during the 2022 Wild Card series.",
+    "New York Mets · 2022"
+   ],
+   "image": "images/redesign/logos/partners/11-new-york-mets.png",
+   "image_alt": "New York Mets logo for Edwin Díaz Wild Card cleats",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 37,
+   "href": "/work/carlos-carrasco-cookie-monster-2022",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mets · 2022",
+    "Carlos Carrasco: Cookie Monster",
+    "Cookie Monster custom cleats for Mets pitcher Carlos \"Cookie\" Carrasco.",
+    "New York Mets · 2022"
+   ],
+   "image": "images/redesign/logos/partners/11-new-york-mets.png",
+   "image_alt": "New York Mets logo for Carlos Carrasco Cookie Monster cleats",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 38,
+   "href": "/work/archive",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Mets · 2022",
+    "Max Scherzer: Design Session",
+    "On-field cleat design session with New York Mets pitcher Max Scherzer in July 2022.",
+    "Video: Ari Solomon"
+   ],
+   "image": "images/redesign/cleats/max-scherzer-design-session-2022-video-poster.webp",
+   "image_alt": "Ari Solomon with Max Scherzer during a cleat design session",
+   "image_kind": "photo"
+  },
+  {
+   "order": 39,
+   "href": "/work/jonathan-india-reds-2023",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Reds · 2023",
+    "Jonathan India: Reds City Connect",
+    "Custom Reds City Connect Air Jordan 1 cleats for Jonathan India, covered by Sports Illustrated.",
+    "Press: Sports Illustrated"
+   ],
+   "image": "images/redesign/logos/press/sports-illustrated.svg",
+   "image_alt": "Sports Illustrated coverage of Jonathan India Reds City Connect cleats",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 40,
+   "href": "/work/oneil-cruz-el-mono-2022",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Pirates · 2022",
+    "Oneil Cruz: \"El Mono\" Cleats",
+    "Custom \"El Mono\" New Balance 4040 cleats for Pittsburgh Pirates shortstop Oneil Cruz.",
+    "Featured on What Pros Wear"
+   ],
+   "image": "images/redesign/logos/partners/15-new-balance.png",
+   "image_alt": "New Balance logo for Oneil Cruz El Mono cleats",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 41,
+   "href": "/work/jazz-chisholm-bahamas-2025",
+   "tags": "P",
+   "league": "MLB",
+   "card_text": [
+    "MLB · Yankees · 2025",
+    "Jazz Chisholm Jr.: Bahamas 2025",
+    "Bahamian Independence Day cleats featured in MLB's Best Cleats in Baseball 2025.",
+    "Featured on MLB.com · 2025"
+   ],
+   "image": "images/redesign/logos/partners/01-new-york-yankees.png",
+   "image_alt": "New York Yankees logo for Jazz Chisholm Bahamian Independence Day cleats",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 42,
+   "href": "/work/my-cause-my-cleats/indianapolis-colts",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "105 pairs",
+    "NFL · My Cause My Cleats · 2023–2025",
+    "Indianapolis Colts · MCMC",
+    "105 confirmed My Cause My Cleats pairs across the 2023, 2024 and 2025 Indianapolis Colts rosters.",
+    "Photo: © Indianapolis Colts"
+   ],
+   "image": "images/images/mcmc/MCMC-2023-indianapolis-colts-adetomiwa-adebawore-1.jpg",
+   "image_alt": "Indianapolis Colts My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 43,
+   "href": "/work/my-cause-my-cleats/minnesota-vikings",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "94 pairs",
+    "NFL · My Cause My Cleats · 2023–2025",
+    "Minnesota Vikings · MCMC",
+    "94 confirmed My Cause My Cleats pairs across three seasons with the Minnesota Vikings.",
+    "Photo: Alli Rusco/Minnesota Vikings"
+   ],
+   "image": "images/images/mcmc/MCMC-2023-minnesota-vikings-andre-carter-ii-1.jpg",
+   "image_alt": "Minnesota Vikings My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 44,
+   "href": "/work/my-cause-my-cleats/dallas-cowboys",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "74 pairs",
+    "NFL · My Cause My Cleats · 2023–2025",
+    "Dallas Cowboys · MCMC",
+    "74 confirmed My Cause My Cleats pairs for Dallas Cowboys players supporting causes across North Texas and beyond.",
+    "Photo: Callena Williams/Dallas Cowboys"
+   ],
+   "image": "images/images/mcmc/MCMC-2023-dallas-cowboys-brandon-aubrey-1.jpg",
+   "image_alt": "Dallas Cowboys My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 45,
+   "href": "/work/my-cause-my-cleats/buffalo-bills",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "49 pairs",
+    "NFL · My Cause My Cleats · 2022–2025",
+    "Buffalo Bills · MCMC",
+    "49 confirmed My Cause My Cleats pairs produced through Stadium Custom Kicks for Buffalo Bills players.",
+    "Photo: Ben Green/Buffalo Bills"
+   ],
+   "image": "images/images/mcmc/MCMC-2022-buffalo-bills-david-quessenberry-1.jpg",
+   "image_alt": "Buffalo Bills My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 46,
+   "href": "/work/my-cause-my-cleats/philadelphia-eagles",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "44 pairs",
+    "NFL · My Cause My Cleats · 2023–2024",
+    "Philadelphia Eagles · MCMC",
+    "44 confirmed My Cause My Cleats pairs for Philadelphia Eagles players, including Jalen Hurts and AJ Brown.",
+    "Photo: Kiel Leggere"
+   ],
+   "image": "images/images/mcmc/MCMC-2023-philadelphia-eagles-boston-scott-1.jpg",
+   "image_alt": "Philadelphia Eagles My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 47,
+   "href": "/work/my-cause-my-cleats/washington-commanders",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "24 pairs",
+    "NFL · My Cause My Cleats · 2024–2025",
+    "Washington Commanders · MCMC",
+    "24 confirmed My Cause My Cleats pairs for Washington Commanders players and coaches.",
+    "Photo: © Washington Commanders"
+   ],
+   "image": "images/images/mcmc/MCMC-2024-washington-commanders-bobby-engram-1.jpg",
+   "image_alt": "Washington Commanders My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 48,
+   "href": "/work/my-cause-my-cleats/miami-dolphins",
+   "tags": "TC",
+   "league": "NFL",
+   "card_text": [
+    "12 pairs",
+    "NFL · My Cause My Cleats · 2025",
+    "Miami Dolphins · MCMC",
+    "12 confirmed My Cause My Cleats pairs for Miami Dolphins players in 2025.",
+    "Photo: Miami Dolphins on X"
+   ],
+   "image": "images/images/mcmc/MCMC-2025-miami-dolphins-alec-ingold-1.jpg",
+   "image_alt": "Miami Dolphins My Cause My Cleats custom pair",
+   "image_kind": "photo"
+  },
+  {
+   "order": 49,
+   "href": "/work/altcast-cleat-2022",
+   "tags": "R",
+   "league": "More",
+   "card_text": [
+    "Creative",
+    "Broadcast · MLB Network · 2022",
+    "MLB Network Alt-Cast Reveal",
+    "Revealed a custom cleat design live on MLB Network's YouTube Alt-Cast on August 17, 2022.",
+    "Video: MLB Network Alt-Cast"
+   ],
+   "image": "images/videos/press/altcast-quote-wide-poster.jpg",
+   "image_alt": "Ari Solomon live in the MLB Network Alt-Cast studio",
+   "image_kind": "photo"
+  },
+  {
+   "order": 50,
+   "href": "/my-story/five-minute-drop",
+   "tags": "R",
+   "league": "More",
+   "card_text": [
+    "Creative",
+    "Instagram Live · 2020",
+    "The 5-Minute Drop",
+    "The 2020 Instagram Live series where I interviewed athletes and designers — and met SCK founder Alex Katz as guest #4.",
+    "Instagram Live · 2020"
+   ],
+   "image": "images/redesign/logos/partners/13-instagram.png",
+   "image_alt": "Instagram logo for The 5-Minute Drop",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 51,
+   "href": "/ventures",
+   "tags": "BR",
+   "league": "Ventures",
+   "card_text": [
+    "Venture",
+    "Venture · Lead Designer & Head of Special Projects",
+    "Stadium Custom Kicks",
+    "Custom hand-painted cleats and sneakers for MLB, NFL, NBA, college programs and global brands.",
+    "Stadium Custom Kicks"
+   ],
+   "image": "images/redesign/logos/ventures/stadium-custom-kicks.webp",
+   "image_alt": "Stadium Custom Kicks logo",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 52,
+   "href": "/ventures",
+   "tags": "BR",
+   "league": "Ventures",
+   "card_text": [
+    "Venture",
+    "Venture · Co-Founder & Owner · Featured in Forbes 2026",
+    "BLURRD",
+    "Sneaker-inspired golf gloves and accessories brand driving creative direction, product design and innovation.",
+    "BLURRD"
+   ],
+   "image": "images/redesign/logos/ventures/blurrd.webp",
+   "image_alt": "BLURRD logo",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 53,
+   "href": "/ventures",
+   "tags": "R",
+   "league": "Ventures",
+   "card_text": [
+    "Venture",
+    "Venture · Founder & Teacher",
+    "One Minute Halacha",
+    "A free library and mobile app of concise, practical daily Halacha lessons.",
+    "One Minute Halacha"
+   ],
+   "image": "images/redesign/logos/ventures/one-minute-halacha.webp",
+   "image_alt": "One Minute Halacha logo",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 54,
+   "href": "/ventures",
+   "tags": "BR",
+   "league": "Ventures",
+   "card_text": [
+    "Venture",
+    "Venture · Co-Owner",
+    "Aish Tamid Collective",
+    "Jewish art and creative collective bringing meaningful design into homes and communities.",
+    "Aish Tamid Collective"
+   ],
+   "image": "images/redesign/logos/ventures/aish-tamid.webp",
+   "image_alt": "Aish Tamid Collective logo",
+   "image_kind": "logo_placeholder"
+  },
+  {
+   "order": 55,
+   "href": "/ventures",
+   "tags": "BR",
+   "league": "Ventures",
+   "card_text": [
+    "Venture",
+    "Venture · Brand Owner",
+    "Lev Zahav Art",
+    "Original Judaica and fine art brand rooted in warmth, craft and Jewish tradition.",
+    "Lev Zahav Art"
+   ],
+   "image": "images/redesign/logos/ventures/lev-zahav-art.webp",
+   "image_alt": "Lev Zahav Art logo",
+   "image_kind": "logo_placeholder"
+  }
+ ]
+}

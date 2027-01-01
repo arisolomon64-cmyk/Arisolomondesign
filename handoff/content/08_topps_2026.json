@@ -1,0 +1,956 @@
+{
+ "eyebrow": "Topps × Stadium Custom Kicks · 2026",
+ "heading": "Topps × Stadium Custom Kicks 2026",
+ "intro": "MLB players whose Topps × Stadium Custom Kicks cleats I designed in 2026.",
+ "list_intro": "The MLB players whose Topps × Stadium Custom Kicks cleats I designed in 2026.",
+ "count": 56,
+ "with_images": 50,
+ "note": "Ari designed the Topps 2026 player cleats. Kevin McGonigle is listed by name only (no team, no image). Player tiles in any gallery carry no words; details and photo credit go in the detail view.",
+ "players": [
+  {
+   "name": "Aaron Judge",
+   "team": "New York Yankees",
+   "number": 99,
+   "image": null,
+   "additional_images": []
+  },
+  {
+   "name": "Mike Trout",
+   "team": "Los Angeles Angels",
+   "number": 27,
+   "image": {
+    "image": "images/images/topps-2026/mike-trout-1200.jpg",
+    "alt": "Mike Trout's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Bryce Harper",
+   "team": "Philadelphia Phillies",
+   "number": 3,
+   "image": {
+    "image": "images/images/topps-2026/bryce-harper-finished-a3p143-1200.jpg",
+    "alt": "Bryce Harper's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/bryce-harper-finished-a3p144-1200.jpg",
+     "alt": "Bryce Harper's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/bryce-harper-1200.jpg",
+     "alt": "Bryce Harper's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Juan Soto",
+   "team": "New York Mets",
+   "number": 22,
+   "image": {
+    "image": "images/images/topps-2026/juan-soto-640.jpg",
+    "alt": "Juan Soto's Topps custom cleat, silver with blue laces and a Topps card image of Soto",
+    "photo_credit": null,
+    "kind": "finished cleats"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Ronald Acuña Jr.",
+   "team": "Atlanta Braves",
+   "number": 13,
+   "image": {
+    "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg",
+    "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p043-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p044-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p045-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/ronald-acuna-jr-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Bobby Witt Jr.",
+   "team": "Kansas City Royals",
+   "number": 7,
+   "image": {
+    "image": "images/images/topps-2026/bobby-witt-jr-1200.jpg",
+    "alt": "Silver cleats with hand-painted Royals baseball-card artwork, the Royals script and the number 7",
+    "photo_credit": null,
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p148-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p149-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p150-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    }
+   ]
+  },
+  {
+   "name": "Manny Machado",
+   "team": "San Diego Padres",
+   "number": 13,
+   "image": {
+    "image": "images/images/topps-2026/manny-machado-1200.jpg",
+    "alt": "Manny Machado's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Jose Altuve",
+   "team": "Houston Astros",
+   "number": 27,
+   "image": {
+    "image": "images/images/topps-2026/jose-altuve-1200.jpg",
+    "alt": "Jose Altuve's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Yordan Alvarez",
+   "team": "Houston Astros",
+   "number": 44,
+   "image": {
+    "image": "images/images/topps-2026/yordan-alvarez-1200.jpg",
+    "alt": "Yordan Alvarez's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Vladimir Guerrero Jr.",
+   "team": "Toronto Blue Jays",
+   "number": 27,
+   "image": {
+    "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p036-1200.jpg",
+    "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p034-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p035-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Fernando Tatis Jr.",
+   "team": "San Diego Padres",
+   "number": 23,
+   "image": {
+    "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p024-1200.jpg",
+    "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p023-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p040-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p041-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p042-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p052-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p053-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p054-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p055-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    }
+   ]
+  },
+  {
+   "name": "Corey Seager",
+   "team": "Texas Rangers",
+   "number": 5,
+   "image": null,
+   "additional_images": []
+  },
+  {
+   "name": "Gunnar Henderson",
+   "team": "Baltimore Orioles",
+   "number": 2,
+   "image": {
+    "image": "images/images/topps-2026/gunnar-henderson-finished-a3p031-1200.jpg",
+    "alt": "Gunnar Henderson's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p029-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p030-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/gunnar-henderson-1200.jpg",
+     "alt": "Gunnar Henderson's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Pete Alonso",
+   "team": "Baltimore Orioles",
+   "number": 25,
+   "image": {
+    "image": "images/images/topps-2026/pete-alonso-1200.jpg",
+    "alt": "Pete Alonso's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Alex Bregman",
+   "team": "Chicago Cubs",
+   "number": 3,
+   "image": {
+    "image": "images/images/topps-2026/alex-bregman-finished-a3p039-1200.jpg",
+    "alt": "Alex Bregman's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p037-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p038-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/alex-bregman-1200.jpg",
+     "alt": "Alex Bregman's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Elly De La Cruz",
+   "team": "Cincinnati Reds",
+   "number": 44,
+   "image": {
+    "image": "images/images/topps-2026/elly-de-la-cruz-finished-a3p022-1200.jpg",
+    "alt": "Elly De La Cruz's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/elly-de-la-cruz-1200.jpg",
+     "alt": "Elly De La Cruz's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Blake Snell",
+   "team": "Los Angeles Dodgers",
+   "number": 7,
+   "image": {
+    "image": "images/images/topps-2026/blake-snell-1200.jpg",
+    "alt": "Blake Snell's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Cody Bellinger",
+   "team": "New York Yankees",
+   "number": 35,
+   "image": {
+    "image": "images/images/topps-2026/cody-bellinger-1200.jpg",
+    "alt": "Cody Bellinger's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Jo Adell",
+   "team": "Los Angeles Angels and Cleveland Guardians",
+   "number": 7,
+   "image": {
+    "image": "images/images/topps-2026/jo-adell-finished-a3p145-1200.jpg",
+    "alt": "Jo Adell's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/jo-adell-finished-a3p146-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/jo-adell-finished-a3p147-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/jo-adell-1200.jpg",
+     "alt": "Jo Adell's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Luis Arraez",
+   "team": "San Francisco Giants and Philadelphia Phillies",
+   "number": 1,
+   "image": {
+    "image": "images/images/topps-2026/luis-arraez-finished-a3p016-1200.jpg",
+    "alt": "Luis Arraez's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p015-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p017-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p046-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p047-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p048-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/luis-arraez-1200.jpg",
+     "alt": "Luis Arraez's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Dylan Beavers",
+   "team": "Baltimore Orioles",
+   "number": 12,
+   "image": {
+    "image": "images/images/topps-2026/dylan-beavers-1200.jpg",
+    "alt": "Dylan Beavers's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Chase Burns",
+   "team": "Cincinnati Reds",
+   "number": 26,
+   "image": {
+    "image": "images/images/topps-2026/chase-burns-1200.jpg",
+    "alt": "Chase Burns's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Michael Busch",
+   "team": "Chicago Cubs",
+   "number": 29,
+   "image": {
+    "image": "images/images/topps-2026/michael-busch-1200.jpg",
+    "alt": "Michael Busch's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Dominic Canzone",
+   "team": "Seattle Mariners",
+   "number": 8,
+   "image": {
+    "image": "images/images/topps-2026/dominic-canzone-finished-a3p020-1200.jpg",
+    "alt": "Dominic Canzone's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p018-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p019-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/dominic-canzone-1200.jpg",
+     "alt": "Dominic Canzone's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Bubba Chandler",
+   "team": "Pittsburgh Pirates",
+   "number": 36,
+   "image": {
+    "image": "images/images/topps-2026/bubba-chandler-finished-a3p051-1200.jpg",
+    "alt": "Bubba Chandler's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p049-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p050-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/bubba-chandler-1200.jpg",
+     "alt": "Bubba Chandler's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Carlos Cortes",
+   "team": "Athletics",
+   "number": 26,
+   "image": {
+    "image": "images/images/topps-2026/carlos-cortes-1200.jpg",
+    "alt": "Carlos Cortes's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Jeremiah Estrada",
+   "team": "San Diego Padres",
+   "number": 56,
+   "image": null,
+   "additional_images": []
+  },
+  {
+   "name": "Zac Gallen",
+   "team": "Arizona Diamondbacks",
+   "number": 23,
+   "image": {
+    "image": "images/images/topps-2026/zac-gallen-1200.jpg",
+    "alt": "Zac Gallen's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Zack Gelof",
+   "team": "Athletics",
+   "number": 20,
+   "image": {
+    "image": "images/images/topps-2026/zack-gelof-1200.jpg",
+    "alt": "Zack Gelof's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Porter Hodge",
+   "team": "Chicago Cubs",
+   "number": 37,
+   "image": {
+    "image": "images/images/topps-2026/porter-hodge-1200.jpg",
+    "alt": "Porter Hodge's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Jackson Holliday",
+   "team": "Baltimore Orioles",
+   "number": 7,
+   "image": {
+    "image": "images/images/topps-2026/jackson-holliday-1200.jpg",
+    "alt": "Jackson Holliday's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Grant Holmes",
+   "team": "Atlanta Braves",
+   "number": 66,
+   "image": null,
+   "additional_images": []
+  },
+  {
+   "name": "Ryan Jeffers",
+   "team": "Minnesota Twins",
+   "number": 27,
+   "image": {
+    "image": "images/images/topps-2026/ryan-jeffers-1200.jpg",
+    "alt": "Ryan Jeffers's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Carter Jensen",
+   "team": "Kansas City Royals",
+   "number": 22,
+   "image": {
+    "image": "images/images/topps-2026/carter-jensen-1200.jpg",
+    "alt": "Carter Jensen's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Josh Jung",
+   "team": "Texas Rangers",
+   "number": 6,
+   "image": {
+    "image": "images/images/topps-2026/josh-jung-1200.jpg",
+    "alt": "Josh Jung's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Shea Langeliers",
+   "team": "Athletics",
+   "number": 23,
+   "image": {
+    "image": "images/images/topps-2026/shea-langeliers-finished-a3p028-1200.jpg",
+    "alt": "Shea Langeliers's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p026-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p027-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/shea-langeliers-1200.jpg",
+     "alt": "Shea Langeliers's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Royce Lewis",
+   "team": "Minnesota Twins",
+   "number": 27,
+   "image": {
+    "image": "images/images/topps-2026/royce-lewis-1200.jpg",
+    "alt": "Royce Lewis's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Kevin McGonigle",
+   "team": null,
+   "number": 7,
+   "image": null,
+   "additional_images": []
+  },
+  {
+   "name": "Nolan McLean",
+   "team": "New York Mets",
+   "number": 26,
+   "image": {
+    "image": "images/images/topps-2026/nolan-mclean-1200.jpg",
+    "alt": "Nolan McLean's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Colson Montgomery",
+   "team": "Chicago White Sox",
+   "number": 12,
+   "image": {
+    "image": "images/images/topps-2026/colson-montgomery-1200.jpg",
+    "alt": "Colson Montgomery's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Adrian Morejon",
+   "team": "San Diego Padres",
+   "number": 50,
+   "image": {
+    "image": "images/images/topps-2026/adrian-morejon-1200.jpg",
+    "alt": "Adrian Morejon's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Max Muncy",
+   "team": "Los Angeles Dodgers",
+   "number": 13,
+   "image": {
+    "image": "images/images/topps-2026/max-muncy-1200.jpg",
+    "alt": "Max Muncy's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Zach Neto",
+   "team": "Los Angeles Angels",
+   "number": 9,
+   "image": {
+    "image": "images/images/topps-2026/zach-neto-1200.jpg",
+    "alt": "Zach Neto's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Andrew Painter",
+   "team": "Philadelphia Phillies",
+   "number": 24,
+   "image": {
+    "image": "images/images/topps-2026/andrew-painter-1200.jpg",
+    "alt": "Andrew Painter's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Jeremy Peña",
+   "team": "Houston Astros",
+   "number": 3,
+   "image": {
+    "image": "images/images/topps-2026/jeremy-pena-1200.jpg",
+    "alt": "Jeremy Peña's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Ceddanne Rafaela",
+   "team": "Boston Red Sox",
+   "number": 3,
+   "image": {
+    "image": "images/images/topps-2026/ceddanne-rafaela-1200.jpg",
+    "alt": "Ceddanne Rafaela's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Kumar Rocker",
+   "team": "Texas Rangers",
+   "number": 80,
+   "image": {
+    "image": "images/images/topps-2026/kumar-rocker-1200.jpg",
+    "alt": "Kumar Rocker's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Dalton Rushing",
+   "team": "Los Angeles Dodgers",
+   "number": 68,
+   "image": null,
+   "additional_images": []
+  },
+  {
+   "name": "Cam Schlittler",
+   "team": "New York Yankees",
+   "number": 31,
+   "image": {
+    "image": "images/images/topps-2026/cam-schlittler-1200.jpg",
+    "alt": "Cam Schlittler's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Noah Schultz",
+   "team": "Chicago White Sox",
+   "number": 22,
+   "image": {
+    "image": "images/images/topps-2026/noah-schultz-1200.jpg",
+    "alt": "Noah Schultz's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Jorge Soler",
+   "team": "Los Angeles Angels",
+   "number": 12,
+   "image": {
+    "image": "images/images/topps-2026/jorge-soler-finished-a3p033-1200.jpg",
+    "alt": "Jorge Soler's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/jorge-soler-finished-a3p032-1200.jpg",
+     "alt": "Jorge Soler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "finished cleats"
+    },
+    {
+     "image": "images/images/topps-2026/jorge-soler-1200.jpg",
+     "alt": "Jorge Soler's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Sal Stewart",
+   "team": "Cincinnati Reds",
+   "number": 27,
+   "image": {
+    "image": "images/images/topps-2026/sal-stewart-finished-a3p025-1200.jpg",
+    "alt": "Sal Stewart's finished Topps custom cleats",
+    "photo_credit": "Photo: Stadium Custom Kicks",
+    "kind": "finished cleats"
+   },
+   "additional_images": [
+    {
+     "image": "images/images/topps-2026/sal-stewart-1200.jpg",
+     "alt": "Sal Stewart's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks",
+     "kind": "design mockup"
+    }
+   ]
+  },
+  {
+   "name": "Bryson Stott",
+   "team": "Philadelphia Phillies",
+   "number": 5,
+   "image": {
+    "image": "images/images/topps-2026/bryson-stott-1200.jpg",
+    "alt": "Bryson Stott's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Will Warren",
+   "team": "New York Yankees",
+   "number": 29,
+   "image": {
+    "image": "images/images/topps-2026/will-warren-1200.jpg",
+    "alt": "Will Warren's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "James Wood",
+   "team": "Washington Nationals",
+   "number": 29,
+   "image": {
+    "image": "images/images/topps-2026/james-wood-1200.jpg",
+    "alt": "James Wood's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  },
+  {
+   "name": "Trey Yesavage",
+   "team": "Toronto Blue Jays",
+   "number": 39,
+   "image": {
+    "image": "images/images/topps-2026/trey-yesavage-1200.jpg",
+    "alt": "Trey Yesavage's Topps custom cleats, design mockup",
+    "photo_credit": null,
+    "kind": "design mockup"
+   },
+   "additional_images": []
+  }
+ ]
+}

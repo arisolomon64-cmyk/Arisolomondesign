@@ -1,0 +1,75 @@
+{
+ "heading": "As seen on",
+ "items": [
+  {
+   "key": "mlb-network",
+   "name": "MLB Network",
+   "src": "images/redesign/logos/press/mlb-network.svg"
+  },
+  {
+   "key": "forbes",
+   "name": "Forbes",
+   "src": "images/redesign/logos/press/forbes.png"
+  },
+  {
+   "key": "gq",
+   "name": "GQ",
+   "src": "images/redesign/logos/press/gq.svg"
+  },
+  {
+   "key": "ap",
+   "name": "Associated Press",
+   "src": "images/redesign/logos/press/associated-press.png"
+  },
+  {
+   "key": "fox",
+   "name": "FOX Sports",
+   "src": "images/redesign/logos/press/fox-sports.png"
+  },
+  {
+   "key": "mlbcom",
+   "name": "MLB.com",
+   "src": "images/redesign/logos/press/mlb-com.svg"
+  },
+  {
+   "key": "i24",
+   "name": "i24NEWS",
+   "src": "images/redesign/logos/press/i24news.svg"
+  },
+  {
+   "key": "forward",
+   "name": "The Forward",
+   "src": "images/redesign/logos/press/the-forward.svg"
+  },
+  {
+   "key": "playbill",
+   "name": "Playbill",
+   "src": "images/redesign/logos/press/playbill.svg"
+  },
+  {
+   "key": "comicbook",
+   "name": "ComicBook.com",
+   "src": "images/redesign/logos/press/comicbook.png"
+  },
+  {
+   "key": "mislaibeled",
+   "name": "Mislaibeled",
+   "src": "images/redesign/logos/press/podcast-mislaibeled.png"
+  },
+  {
+   "key": "shtark",
+   "name": "Shtark Tank",
+   "src": "images/redesign/logos/press/podcast-shtark-tank.png"
+  },
+  {
+   "key": "si",
+   "name": "Sports Illustrated",
+   "src": "images/redesign/logos/press/sports-illustrated.svg"
+  },
+  {
+   "key": "kgw",
+   "name": "KGW",
+   "src": "images/redesign/logos/press/kgw.png"
+  }
+ ]
+}

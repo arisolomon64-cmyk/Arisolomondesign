@@ -1,0 +1,449 @@
+{
+ "podcasts": [
+  {
+   "id": "POD-MISLAIBELED-2023",
+   "show": "Mislaibeled",
+   "title": "Episode 20 | The Orthodox Kid Who Designs Custom Cleats For the Biggest MLB & NFL Stars | Ari Solomon",
+   "date": "2023-01-24",
+   "description": "Ari Solomon talks about designing custom cleats for MLB and NFL stars.",
+   "url": "https://www.youtube.com/watch?v=5CC3JT9cF0o",
+   "youtube_id": "5CC3JT9cF0o",
+   "listen_url": "https://podcasts.apple.com/us/podcast/episode-20-the-orthodox-kid-who-designs-custom-cleats/id1577286957?i=1000596178603",
+   "logo": {
+    "key": "mislaibeled",
+    "name": "Mislaibeled",
+    "src": "/images/logos-dark/press/podcast-mislaibeled.png",
+    "width": 599,
+    "height": 342
+   },
+   "video_id": "VID-MISLAIBELED-2023",
+   "press_id": null,
+   "featured": true
+  },
+  {
+   "id": "POD-SHTARK-2025",
+   "show": "Shtark Tank",
+   "title": "BONUS: Stadiums, Spirituality and Sneakers- Ari Solomon’s Journey",
+   "date": "2025-02-05",
+   "description": "A conversation about the role of sports in the life of a Ben Torah, featuring Ari Solomon.",
+   "url": "https://www.youtube.com/watch?v=df9SwkxqLOc",
+   "youtube_id": "df9SwkxqLOc",
+   "listen_url": "https://podcasts.apple.com/us/podcast/bonus-stadiums-spirituality-and-sneakers-ari-solomons/id1724640544?i=1000689177888",
+   "logo": {
+    "key": "shtark-tank",
+    "name": "Shtark Tank",
+    "src": "/images/logos-dark/press/podcast-shtark-tank.png",
+    "width": 519,
+    "height": 264
+   },
+   "video_id": "VID-SHTARK-2025",
+   "press_id": null,
+   "featured": true
+  },
+  {
+   "id": "POD-DAYTIME-2023",
+   "show": "Daytime Dialogues",
+   "title": "Daytime Dialogues with Ari Solomon S3 E41",
+   "date": "2023-07-12",
+   "description": "Ari traces his career from the start and discusses the opportunities and challenges for observant Jews in the sports world.",
+   "url": "https://www.youtube.com/watch?v=RHpOKFp_JFk",
+   "youtube_id": "RHpOKFp_JFk",
+   "listen_url": "https://podcasts.apple.com/us/podcast/kins-presents-daytime-dialogues-with-ari-solomon-s3-e41/id1524029091?i=1000620931798",
+   "logo": {
+    "key": "daytime-dialogues",
+    "name": "Congregation K.I.N.S., presenter of Daytime Dialogues",
+    "src": "/images/logos-dark/press/daytime-dialogues.png",
+    "width": 320,
+    "height": 76
+   },
+   "video_id": null,
+   "press_id": "PRS-DAYTIME-2023",
+   "featured": false
+  },
+  {
+   "id": "POD-OURTRIBE-2022",
+   "show": "OurTribe Podcast",
+   "title": "OurTribe : The Podcast Episode 8 | A Conversation With Ari Solomon",
+   "date": "2022-06-22",
+   "description": "Ari Solomon, then a custom footwear designer at Stadium Custom Kicks, joins Rabbi Tuvia Kopstein to discuss creativity, pro sports and being openly Jewish.",
+   "url": "https://jewishpodcasts.fm/ourtribepodcast/38251",
+   "youtube_id": null,
+   "listen_url": "https://podcasts.apple.com/us/podcast/ourtribe-the-podcast-episode-8-a-conversation/id1626135340?i=1000567413062",
+   "logo": {
+    "key": "ourtribe-podcast",
+    "name": "OurTribe Podcast",
+    "src": "/images/logos-dark/press/ourtribe-podcast.jpg",
+    "width": 300,
+    "height": 300
+   },
+   "video_id": null,
+   "press_id": "PRS-OURTRIBE-2022",
+   "featured": false
+  },
+  {
+   "id": "POD-SPORTSTALKNY-2022",
+   "show": "SportsTalkNY",
+   "title": "Ari Solomon and Alex Katz of Stadium Custom Kicks",
+   "date": "2022-09-12",
+   "description": "SportsTalkNY’s Mark Rosenman talks with Ari Solomon and Alex Katz of Stadium Custom Kicks.",
+   "url": "https://www.youtube.com/watch?v=LVjcXaCQD8Q",
+   "youtube_id": "LVjcXaCQD8Q",
+   "listen_url": null,
+   "logo": {
+    "key": "sportstalkny",
+    "name": "Kiner’s Korner, the channel that published this SportsTalkNY interview",
+    "src": "/images/logos-dark/press/podcast-sportstalkny.png",
+    "width": 574,
+    "height": 327
+   },
+   "video_id": "VID-SPORTSTALKNY-2022",
+   "press_id": null,
+   "featured": false
+  },
+  {
+   "id": "POD-WOLFFDEN-2021",
+   "show": "The Wolff Den",
+   "title": "Episode #104 of The Wolff Den with Ari Solomon",
+   "date": "2021-07-15",
+   "description": "Graphic designer Ari Solomon discusses his work at Stadium Custom Kicks and the athletes he has created cleats for.",
+   "url": "https://www.youtube.com/watch?v=J4CGAQERiB4",
+   "youtube_id": "J4CGAQERiB4",
+   "listen_url": null,
+   "logo": {
+    "key": "wolff-den",
+    "name": "The Wolff Den",
+    "src": "/images/logos-dark/press/podcast-wolff-den.png",
+    "width": 565,
+    "height": 700
+   },
+   "video_id": "VID-WOLFFDEN-2021",
+   "press_id": null,
+   "featured": false
+  },
+  {
+   "id": "POD-LIVELUNCH-2021",
+   "show": "Thursday Live Lunch",
+   "title": "Zoom Live Lunch, Guest: Ari Solomon, creator of \"Ari Solomon Designs\" and designer for custom athletic footwear company \"Stadium Custom Kicks\"",
+   "date": "2021-01-21",
+   "description": "Ari Solomon appears as creator of Ari Solomon Designs and a designer for Stadium Custom Kicks.",
+   "url": "https://podcasts.apple.com/us/podcast/zoom-live-lunch-guest-ari-solomon-creator-of-ari/id1881356890?i=1000752331633",
+   "youtube_id": null,
+   "listen_url": null,
+   "logo": {
+    "key": "thursday-live-lunch",
+    "name": "Thursday Live Lunch",
+    "src": "/images/logos-dark/press/podcast-thursday-live-lunch.png",
+    "width": 600,
+    "height": 591
+   },
+   "video_id": null,
+   "press_id": null,
+   "featured": false
+  }
+ ],
+ "shoutouts": [
+  {
+   "handle": "@joonlee",
+   "who": "Joon Lee, ESPN",
+   "text": "Red Sox catcher Christian Vázquez's Toy Story cleats, \"designed by @stadiumck and @arisolomondsign\"",
+   "date": "Apr 2022",
+   "url": "https://x.com/joonlee/status/1512465308556173323"
+  },
+  {
+   "handle": "@i24NEWS_EN",
+   "who": "i24NEWS",
+   "text": "i24NEWS shared its Israel Business Weekly feature",
+   "date": "Feb 2021",
+   "url": "https://x.com/i24NEWS_EN/status/1358626890198749187"
+  },
+  {
+   "handle": "@jdforward",
+   "who": "The Forward",
+   "text": "The Forward shared its profile of my cleat design work",
+   "date": "Oct 2022",
+   "url": "https://x.com/jdforward/status/1583501654602940416"
+  }
+ ],
+ "coverage_of_designs": [
+  {
+   "outlet": "The Athletic",
+   "headline": "Custom Cleats For A Good Cause: Behind Baseball's Most 'Creative' Initiative",
+   "date": "2020",
+   "about": "Jacob deGrom's Tom Seaver tribute cleats",
+   "url": "https://www.nytimes.com/athletic/2095560/2020/09/28/custom-cleats-for-good-cause-behind-baseballs-most-creative-initiative/",
+   "project": "degrom-seaver-2020"
+  },
+  {
+   "outlet": "News 12 Long Island",
+   "headline": "New Hyde Park Company Makes Tom Seaver Tribute Cleats For Jacob deGrom",
+   "date": "2020",
+   "about": "Jacob deGrom's Tom Seaver tribute cleats",
+   "url": "https://longisland.news12.com/new-hyde-park-company-makes-tom-seaver-tribute-cleats-for-jacob-degrom",
+   "project": "degrom-seaver-2020"
+  },
+  {
+   "outlet": "TMZ Sports",
+   "headline": "Dodgers' Max Muncy Has Awesome Tribute to Tommy Lasorda for W.S. Ring Ceremony",
+   "date": "2021",
+   "about": "Max Muncy's Tommy Lasorda tribute cleats",
+   "url": "https://www.tmz.com/2021/04/09/dodgers-max-muncy-honors-tommy-lasorda/",
+   "project": "muncy-lasorda-2021"
+  },
+  {
+   "outlet": "Dodger Nation",
+   "headline": "Max Muncy to Wear Cleats Honoring Tommy Lasorda at Home Opener",
+   "date": "2021",
+   "about": "Max Muncy's Tommy Lasorda tribute cleats",
+   "url": "https://dodgersnation.com/dodgers-max-muncy-to-wear-cleats-honoring-tommy-lasorda-at-home-opener/2021/04/09/",
+   "project": "muncy-lasorda-2021"
+  },
+  {
+   "outlet": "Milwaukee Journal Sentinel",
+   "headline": "Seattle Mariners' Jarred Kelenic represents Waukesha with cleats",
+   "date": "2021",
+   "about": "Jarred Kelenic's MLB debut cleats",
+   "url": "https://www.jsonline.com/story/communities/waukesha/sports/2021/05/13/seattle-mariners-jarred-kelenic-represents-waukesha-stadium-custom-cleats-girlfriend-gift-mlb-debut/5084080001/",
+   "project": "kelenic-debut-2021"
+  },
+  {
+   "outlet": "Bleacher Report",
+   "headline": "Yankees' Juan Soto Debuts Custom Cleats with LED Laces, NY Graphics for Home Debut",
+   "date": "2024",
+   "about": "Juan Soto's New York-themed cleats",
+   "url": "https://bleacherreport.com/articles/10115721-yankees-juan-soto-debuts-custom-cleats-with-led-laces-ny-graphics-for-home-debut",
+   "project": "soto-ny-2024"
+  },
+  {
+   "outlet": "New York Post",
+   "headline": "Yankees' Juan Soto unveils NYC-themed cleats in 'tough' home opener",
+   "date": "2024",
+   "about": "Juan Soto's New York-themed cleats",
+   "url": "https://nypost.com/2024/04/05/sports/yankees-juan-soto-unveils-nyc-themed-cleats-in-tough-home-opener/",
+   "project": "soto-ny-2024"
+  },
+  {
+   "outlet": "New York Daily News",
+   "headline": "A Long Islander Helped Design Juan Soto's NYC-Themed Cleats",
+   "date": "2024",
+   "about": "Juan Soto's New York-themed cleats",
+   "url": "https://www.nydailynews.com/2024/04/06/a-long-islander-helped-design-juan-sotos-nyc-themed-cleats/",
+   "project": "soto-ny-2024"
+  },
+  {
+   "outlet": "WFAN",
+   "headline": "Juan Soto's cleats for Yankees home opener are peak New York",
+   "date": "2024",
+   "about": "Juan Soto's New York-themed cleats",
+   "url": "https://www.audacy.com/wfan/sports/yankees/juan-sotos-cleats-for-yankees-home-opener-are-peak-new-york",
+   "project": "soto-ny-2024"
+  },
+  {
+   "outlet": "MLB.com",
+   "headline": "MLB commemorates Lou Gehrig Day",
+   "date": "2022",
+   "about": "Coverage of the cleats and the initiative: \"Sam Hilliard pays tribute to his father with custom cleats representing the Team Hilliard Foundation\". Does not name Ari.",
+   "url": "https://www.mlb.com/stories/mlb-commemorates-lou-gehrig-day",
+   "project": "sam-hilliard-lou-gehrig-day-2022"
+  },
+  {
+   "outlet": "MLB.com",
+   "headline": "MLB celebrates 2nd annual Lou Gehrig Day",
+   "date": "2022-06-02",
+   "about": "Coverage of Lou Gehrig Day and Sam Hilliard's tribute to his father. Does not name Ari.",
+   "url": "https://www.mlb.com/news/mlb-celebrates-second-annual-lou-gehrig-day",
+   "project": "sam-hilliard-lou-gehrig-day-2022"
+  },
+  {
+   "outlet": "Newsday",
+   "headline": "The Buzz: Can custom cleats make Mets 'shoe-ins'?",
+   "date": "October 2022",
+   "about": "Edwin Díaz's 2022 Wild Card cleats and Carlos Carrasco's Cookie Monster cleats, print edition, baseball section, page A31",
+   "url": "",
+   "project": "edwin-diaz-wild-card-2022"
+  },
+  {
+   "outlet": "CBS Sports",
+   "headline": "Edwin Diaz's postseason cleats",
+   "date": "October 2022",
+   "about": "Edwin Díaz's 2022 Wild Card cleats",
+   "url": "https://x.com/CBSSports/status/1578534890009595904",
+   "project": "edwin-diaz-wild-card-2022"
+  },
+  {
+   "outlet": "Sporting News",
+   "headline": "Edwin Diaz's playoff cleats are ready!",
+   "date": "October 2022",
+   "about": "Edwin Díaz's 2022 Wild Card cleats",
+   "url": "https://x.com/sn_mlb/status/1578435790790569984",
+   "project": "edwin-diaz-wild-card-2022"
+  },
+  {
+   "outlet": "Complex",
+   "headline": "Sound the trumpets",
+   "date": "October 2022",
+   "about": "Edwin Díaz's 2022 Wild Card cleats",
+   "url": "https://x.com/ComplexSneakers/status/1578435230871920640",
+   "project": "edwin-diaz-wild-card-2022"
+  },
+  {
+   "outlet": "Darren Rovell",
+   "headline": "Playoff cleats for Mets reliever Edwin Díaz",
+   "date": "October 2022",
+   "about": "Edwin Díaz's 2022 Wild Card cleats",
+   "url": "https://x.com/darrenrovell/status/1578429515352530951",
+   "project": "edwin-diaz-wild-card-2022"
+  },
+  {
+   "outlet": "Boston.com",
+   "headline": "Look: Alex Cora's Game 3 cleats rep Boston sports icons",
+   "date": "October 18, 2021",
+   "about": "Alex Cora's ALCS Game 3 cleats",
+   "url": "",
+   "project": "alex-cora-alcs-2021"
+  },
+  {
+   "outlet": "MLB on FOX",
+   "headline": "Juan Soto cleat delivery, Little League Classic",
+   "date": "August 17, 2025",
+   "about": "MLB on FOX repost of the Juan Soto cleat delivery",
+   "url": "",
+   "project": "mets-little-league-classic-2025"
+  },
+  {
+   "outlet": "Bleacher Report",
+   "headline": "Edwin Diaz's Playoff Cleats",
+   "date": "October 2022",
+   "about": "Edwin Díaz's 2022 Wild Card cleats",
+   "url": "",
+   "project": "edwin-diaz-wild-card-2022"
+  },
+  {
+   "outlet": "Sports Illustrated",
+   "headline": "Damian Lillard's Adidas Shoes Nod to Portland Airport",
+   "date": "2022-11-17",
+   "about": "Sports Illustrated on the 'PDX Carpet' Dame 8s Ari designed for Damian Lillard",
+   "url": "https://www.si.com/fannation/sneakers/news/damian-lillards-adidas-shoes-nod-to-portland-airport",
+   "project": "damian-lillard-pdx-2022"
+  },
+  {
+   "outlet": "KGW",
+   "headline": "Sorry, those Dame 8 PDX carpet colorways aren't in stores",
+   "date": "2022-11-16",
+   "about": "KGW on the 'PDX Carpet' Dame 8s Ari designed for Damian Lillard",
+   "url": "https://www.kgw.com/article/sports/nba/blazers/adidas-dame-8-pdx-carpet-colorway/283-0284a8f0-01a1-4a92-81b0-df276f539f0e",
+   "project": "damian-lillard-pdx-2022"
+  },
+  {
+   "outlet": "MLB.com",
+   "headline": "Best cleats in Baseball 2025",
+   "date": "2025",
+   "about": "Jazz Chisholm Jr.'s Bahamian Independence Day cleats. Featured in MLB's Best Cleats in Baseball 2025.",
+   "url": "https://www.mlb.com/stories/best-cleats-in-baseball-2025",
+   "project": "jazz-chisholm-bahamas-2025"
+  },
+  {
+   "outlet": "Sports Illustrated",
+   "headline": "The 5 Best Mother's Day Cleats Worn in MLB",
+   "date": "2023-05-15",
+   "about": "Sports Illustrated ranked the Tatis Jr. Mother's Day cleats Ari designed #1 of MLB's 5 best Mother's Day cleats (2023)",
+   "url": "https://www.si.com/fannation/sneakers/news/the-5-best-mothers-day-cleats-worn-in-mlb",
+   "project": "tatis-off-white-city-connect"
+  },
+  {
+   "outlet": "Sports Illustrated",
+   "headline": "Jonathan India Might Have the Best Cleats in MLB",
+   "date": "2023-06-03",
+   "about": "Sports Illustrated on the Jonathan India cleats Ari designed: 'might have the best cleats in MLB'",
+   "url": "https://www.si.com/fannation/sneakers/news/jonathan-india-might-have-the-best-cleats-in-mlb",
+   "project": "jonathan-india-reds-2023"
+  },
+  {
+   "outlet": "Bleacher Report",
+   "headline": "B/R Kicks featured Tatis Jr.'s Air Jordan 1 High \"Washed Pink\" cleats on his return",
+   "date": "2023-04",
+   "about": "Bleacher Report's B/R Kicks featured the Tatis Jr. \"Washed Pink\" Mother's Day cleats Ari designed when Tatis returned in April 2023",
+   "url": "https://www.facebook.com/BRKicks/posts/6166000863492892/",
+   "project": "tatis-off-white-city-connect"
+  },
+  {
+   "outlet": "GQ",
+   "headline": "Fernando Tatis Jr. is Baseball's New Cleat God",
+   "date": "2023-06-09",
+   "about": "GQ on the pink Jordan cleats Ari designed for Fernando Tatis Jr.",
+   "url": "https://www.gq.com/story/fernando-tatis-jr-cleat-god",
+   "project": "tatis-off-white-city-connect"
+  },
+  {
+   "outlet": "MLB.com",
+   "headline": "Elly De La Cruz wears custom pink cleats at All-Star Game",
+   "date": "2024-07-17",
+   "about": "MLB.com on the pink Louis Vuitton cleats Ari designed for Elly De La Cruz's first All-Star Game.",
+   "url": "https://www.mlb.com/news/elly-de-la-cruz-wears-custom-pink-cleats-at-all-star-game",
+   "project": "elly-de-la-cruz"
+  },
+  {
+   "outlet": "Sports Illustrated",
+   "headline": "The 10 Best Cleats of the 2024 MLB All-Star Game",
+   "date": "2024-07-17",
+   "about": "Ranked #3 in Sports Illustrated's 10 Best Cleats of the 2024 MLB All-Star Game: Elly De La Cruz's pink Louis Vuitton cleats.",
+   "url": "https://www.si.com/fannation/sneakers/news/the-10-best-cleats-of-the-2024-mlb-all-star-game",
+   "project": "elly-de-la-cruz"
+  },
+  {
+   "outlet": "Cincinnati Enquirer",
+   "headline": "Elly De La Cruz wore custom pink Louis Vuitton cleats in MLB All-Star Game",
+   "date": "2024-07-17",
+   "about": "Cincinnati Enquirer on Elly De La Cruz's custom pink Louis Vuitton cleats at the 2024 MLB All-Star Game.",
+   "url": "https://www.cincinnati.com/story/sports/mlb/reds/2024/07/17/elly-de-la-cruz-wore-custom-pink-louis-vuitton-cleats-in-mlb-all-star-game/74435887007/",
+   "project": "elly-de-la-cruz"
+  },
+  {
+   "outlet": "MLB.com",
+   "headline": "Elly De La Cruz's Gingerbread cleats",
+   "date": "2024-08-16",
+   "about": "MLB.com video of Elly De La Cruz wearing Gingerbread cleats during Players' Weekend.",
+   "url": "https://www.mlb.com/reds/video/elly-de-la-cruz-s-ginger-bread-cleats",
+   "project": "elly-de-la-cruz"
+  },
+  {
+   "outlet": "Talkin' Baseball",
+   "headline": "Featured by Talkin' Baseball: Elly De La Cruz's Players' Weekend cleats (via @stadiumcustomkicks)",
+   "date": "2024",
+   "about": "Talkin' Baseball on Threads featured Elly De La Cruz's Players' Weekend cleats, crediting Stadium Custom Kicks.",
+   "url": "https://www.threads.com/@talkinbaseball_/post/C-wHdmTOFq_",
+   "project": "elly-de-la-cruz"
+  },
+  {
+   "outlet": "What Pros Wear",
+   "headline": "Oneil Cruz's New Balance FuelCell 4040 v6 Mid Cleats",
+   "date": "2022-09-20",
+   "about": "What Pros Wear on Oneil Cruz's Dominican Republic flag and \"El Mono\" cleats.",
+   "url": "https://www.whatproswear.com/baseball/oneil-cruz/cleats/oneil-cruzs-new-balance-fuelcell-4040-v6-mid-cleats/",
+   "project": "oneil-cruz-el-mono-2022"
+  },
+  {
+   "outlet": "Sports Illustrated",
+   "headline": "Atlanta Braves Rock Custom Cleats for Charity During MLB Players' Weekend",
+   "date": "2025-08-17",
+   "about": "Sports Illustrated reported that the Braves were the first MLB team to place a team order with Stadium Custom Kicks, for Players' Weekend 2025.",
+   "url": "https://www.si.com/fannation/sneakers/news/atlanta-braves-rock-custom-cleats-for-charity-during-mlb-players-weekend",
+   "project": "braves-players-weekend"
+  },
+  {
+   "outlet": "cllct",
+   "headline": "cllct featured the 2025 Braves cleats for Ozzie Albies and Austin Riley",
+   "date": "2025-08-16",
+   "about": "cllct featured Ozzie Albies's and Austin Riley's Braves Players' Weekend cleats and named Stadium Custom Kicks.",
+   "url": "https://www.instagram.com/p/DNbZG_nOqXt/",
+   "project": "braves-players-weekend"
+  },
+  {
+   "outlet": "cllct",
+   "headline": "cllct on X featured Ozzie Albies's 2026 Braves Players' Weekend cleats",
+   "date": "2026-08-24",
+   "about": "cllct featured Ozzie Albies's 2026 dog-adoption cleats and credited Stadium Custom Kicks.",
+   "url": "https://x.com/cllctMedia/status/2091900657053634682",
+   "project": "braves-players-weekend"
+  }
+ ]
+}

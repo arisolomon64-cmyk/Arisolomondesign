@@ -1,0 +1,102 @@
+{
+ "count": 12,
+ "heading": "Notable players I've designed for",
+ "items": [
+  {
+   "name": "Damian Lillard",
+   "meta": "NBA · Trail Blazers · 2022",
+   "image": "images/redesign/cleats/damian-lillard-pdx-carpet-2022.webp",
+   "alt": "Damian Lillard's PDX Carpet Adidas Dame 8 shoes on court",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/damian-lillard-pdx-2022"
+  },
+  {
+   "name": "Fernando Tatis Jr.",
+   "meta": "MLB · Padres · 2023",
+   "image": "images/redesign/cleats/fernando-tatis-jr-offwhite-city-connect-2023.webp",
+   "alt": "Fernando Tatis Jr.'s Off-White Jordan 1 cleats in pink, mint and yellow",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/tatis-off-white-city-connect"
+  },
+  {
+   "name": "Ronald Acuña Jr.",
+   "meta": "MLB · Braves · 2025",
+   "image": "images/redesign/cleats/ronald-acuna-jr-players-weekend-2025.webp",
+   "alt": "Ronald Acuña Jr.'s Players' Weekend 2025 glitter cleats",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/ronald-acuna-jr"
+  },
+  {
+   "name": "Elly De La Cruz",
+   "meta": "MLB · Reds · 2024",
+   "image": "images/redesign/cleats/elly-de-la-cruz-gingy-2024.webp",
+   "alt": "Elly De La Cruz's Gingy cleat on the field",
+   "photo_credit": "Photo: Cincinnati Reds",
+   "link": "/work/elly-de-la-cruz"
+  },
+  {
+   "name": "Jacob deGrom",
+   "meta": "MLB · Mets · 2020",
+   "image": "images/redesign/cleats/jacob-degrom-tom-seaver-tribute-2020.webp",
+   "alt": "Jacob deGrom's Tom Seaver tribute cleat",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/degrom-seaver-2020"
+  },
+  {
+   "name": "Juan Soto",
+   "meta": "MLB · Yankees · 2024",
+   "image": "images/redesign/cleats/juan-soto-kings-of-new-york-2024.webp",
+   "alt": "Juan Soto's New York-themed cleat",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/soto-ny-2024"
+  },
+  {
+   "name": "AJ Brown",
+   "meta": "NFL · Eagles · 2023",
+   "image": "images/redesign/cleats/aj-brown-cleats-design-render.webp",
+   "alt": "Design render of AJ Brown's orange and pink football cleats",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/aj-brown-eagles"
+  },
+  {
+   "name": "Mike Evans",
+   "meta": "NFL · Buccaneers · 2023",
+   "image": "images/redesign/cleats/mike-evans-mcmc-2023.webp",
+   "alt": "Mike Evans's My Cause My Cleats cleat on the grass",
+   "photo_credit": "Photo: Kyle Zedaker/Tampa Bay Buccaneers",
+   "link": "/work/my-cause-my-cleats/players/mike-evans"
+  },
+  {
+   "name": "Pete Alonso",
+   "meta": "MLB · Mets · 2021",
+   "image": "images/redesign/cleats/pete-alonso-citi-paralympics-2021.webp",
+   "alt": "Pete Alonso's Paralympics cleat for Citi",
+   "photo_credit": "Photo: KeezCam",
+   "link": "/work/pete-alonso-paralympics-2021"
+  },
+  {
+   "name": "Kyle Schwarber",
+   "meta": "MLB · Phillies · 2022",
+   "image": "images/redesign/cleats/kyle-schwarber-nlcs-2022.webp",
+   "alt": "Kyle Schwarber's 2022 NLCS custom cleats",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/schwarber-nlcs-2022"
+  },
+  {
+   "name": "Jalen Hurts",
+   "meta": "NFL · Eagles · 2024",
+   "image": "images/redesign/cleats/jalen-hurts-eagles-2024.webp",
+   "alt": "Jalen Hurts of the Philadelphia Eagles throwing a football before a game",
+   "photo_credit": "Photo: @Eagles on X",
+   "link": "/work/my-cause-my-cleats/players/jalen-hurts"
+  },
+  {
+   "name": "CJ Abrams",
+   "meta": "MLB · Nationals · 2024",
+   "image": "images/images/players/abrams-1200.webp",
+   "alt": "CJ Abrams's alien-themed 2024 All-Star Game cleats",
+   "photo_credit": "Photo: Stadium Custom Kicks",
+   "link": "/work/abrams-asg-2024"
+  }
+ ]
+}

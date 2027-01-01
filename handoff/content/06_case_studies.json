@@ -1,0 +1,5101 @@
+{
+ "count": 40,
+ "note": "Full published text of every project/case-study page under /work (excluding the MCMC hub, team and player pages, which are covered by 07_mcmc.json). Blocks are in page order: headings, paragraphs, list items, quotes, images (with alt and photo credit), video embeds and external press links. Related-story strips and the closing speaking band are left out.",
+ "case_studies": [
+  {
+   "slug": "5min-drop-2020",
+   "route": "/work/5min-drop-2020",
+   "title": "The 5-Minute Drop (Instagram Live interview show)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "2020"
+    },
+    {
+     "type": "h1",
+     "text": "The 5-Minute Drop (Instagram Live interview show)"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+     "text": "The Jewish Link ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://community.thriveglobal.com/ari-solomons-journey-from-designing-bar-mitzvah-logos-to-jacob-degroms-cleats/",
+     "text": "Thrive Global (community contributor platform) ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.youtube.com/watch?v=5CC3JT9cF0o",
+     "text": "Mislaibeled podcast ↗"
+    },
+    {
+     "type": "p",
+     "text": "Watch"
+    },
+    {
+     "type": "video_embed",
+     "embed_url": "https://www.youtube-nocookie.com/embed/5CC3JT9cF0o",
+     "caption": "Episode 20 | The Orthodox Kid Who Designs Custom Cleats For the Biggest MLB & NFL Stars | Ari Solomon · Mislaibeled podcast · Jan 24, 2023"
+    }
+   ],
+   "images": [],
+   "external_links": [
+    {
+     "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+     "text": "The Jewish Link ↗"
+    },
+    {
+     "url": "https://community.thriveglobal.com/ari-solomons-journey-from-designing-bar-mitzvah-logos-to-jacob-degroms-cleats/",
+     "text": "Thrive Global (community contributor platform) ↗"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5CC3JT9cF0o",
+     "text": "Mislaibeled podcast ↗"
+    }
+   ]
+  },
+  {
+   "slug": "abrams-asg-2024",
+   "route": "/work/abrams-asg-2024",
+   "title": "CJ Abrams: alien All-Star cleats (design session)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Washington Nationals · 2024"
+    },
+    {
+     "type": "h1",
+     "text": "CJ Abrams: alien All-Star cleats (design session)"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Washington Nationals"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://www.youtube.com/watch?v=vf59oj_IPNQ",
+     "text": "Stadium Custom Kicks YouTube ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/players/abrams-1200.webp",
+     "alt": "CJ Abrams's 2024 All-Star Game alien custom cleats",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "Watch"
+    },
+    {
+     "type": "video_embed",
+     "embed_url": "https://www.youtube-nocookie.com/embed/vf59oj_IPNQ",
+     "caption": "You Won't Believe the Alien Cleats CJ Abrams Designed for the All-Star Game! · Stadium Custom Kicks YouTube · Sep 9, 2024"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/players/abrams-1200.webp",
+     "alt": "CJ Abrams's 2024 All-Star Game alien custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://www.youtube.com/watch?v=vf59oj_IPNQ",
+     "text": "Stadium Custom Kicks YouTube ↗"
+    }
+   ]
+  },
+  {
+   "slug": "adam-ottavino-citi-field-2023",
+   "route": "/work/adam-ottavino-citi-field-2023",
+   "title": "Adam Ottavino: \"I'm gonna wear these tonight\"",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · Citi Field · June 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Adam Ottavino: \"I'm gonna wear these tonight\""
+    },
+    {
+     "type": "video",
+     "src": "/videos/stories/a1-v092.mp4",
+     "sources": [],
+     "poster": "images/images/stories/a1-v092-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Two pairs, delivered at Citi Field"
+    },
+    {
+     "type": "p",
+     "text": "In June 2023, on a Mets vs Phillies game day at Citi Field, I delivered custom cleats to Adam Ottavino of the Mets. I designed two pairs for him: a white home pair with tie-dye and pinstripes, and an orange, black and blue pair for any uniform."
+    },
+    {
+     "type": "quote",
+     "text": "\"This is amazing, thank you guys. I'm gonna wear these tonight.\" Adam Ottavino"
+    },
+    {
+     "type": "label",
+     "text": "Player"
+    },
+    {
+     "type": "value",
+     "text": "Adam Ottavino, New York Mets"
+    },
+    {
+     "type": "label",
+     "text": "Where"
+    },
+    {
+     "type": "value",
+     "text": "Citi Field, Mets vs Phillies"
+    },
+    {
+     "type": "label",
+     "text": "When"
+    },
+    {
+     "type": "value",
+     "text": "June 2023"
+    },
+    {
+     "type": "h2",
+     "text": "Another cut, with the cleat renders"
+    },
+    {
+     "type": "video",
+     "src": "/videos/stories/a1-v096.mp4",
+     "sources": [],
+     "poster": "images/images/stories/a1-v096-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "Daniel Vogelbach: designed together at spring training →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "aj-brown-eagles",
+   "route": "/work/aj-brown-eagles",
+   "title": "AJ Brown: custom cleats for the Eagles",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "NFL · Philadelphia Eagles"
+    },
+    {
+     "type": "h1",
+     "text": "AJ Brown: custom cleats for the Eagles"
+    },
+    {
+     "type": "p",
+     "text": "Design content with AJ Brown of the Philadelphia Eagles, and the finished orange and pink custom cleats I designed."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p128-800.webp",
+     "alt": "Ari Solomon with AJ Brown of the Philadelphia Eagles, December 2023",
+     "photo_credit": null
+    },
+    {
+     "type": "h2",
+     "text": "With AJ Brown"
+    },
+    {
+     "type": "p",
+     "text": "With AJ Brown of the Philadelphia Eagles, December 2023."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/a1-p160-800.webp",
+     "alt": "AJ Brown's orange and pink custom football cleats, design render",
+     "photo_credit": null
+    },
+    {
+     "type": "h2",
+     "text": "The finished cleats"
+    },
+    {
+     "type": "p",
+     "text": "The orange and pink custom football cleats I designed for AJ Brown."
+    },
+    {
+     "type": "h2",
+     "text": "With AJ Brown"
+    },
+    {
+     "type": "li",
+     "text": "Orange and turquoise football cleats lettered Parental and A.J. Brown Foundation. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v120.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v120-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Ari talking with AJ Brown near the Eagles player tunnel. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v126.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v126-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Another angle of Ari talking with AJ Brown. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v127.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v127-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Philadelphia Eagles My Cause My Cleats recap. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v145.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v145-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Design preview of AJ Brown's orange and pink cleats. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v165.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v165-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Edited video with AJ Brown's orange and pink cleat design. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v166.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v166-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "My Cause My Cleats archive →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p128-800.webp",
+     "alt": "Ari Solomon with AJ Brown of the Philadelphia Eagles, December 2023",
+     "photo_credit": null
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/a1-p160-800.webp",
+     "alt": "AJ Brown's orange and pink custom football cleats, design render",
+     "photo_credit": null
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "alex-cora-alcs-2021",
+   "route": "/work/alex-cora-alcs-2021",
+   "title": "Alex Cora: ALCS cleats at Fenway Park",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Boston Red Sox · October 2021"
+    },
+    {
+     "type": "h1",
+     "text": "Alex Cora: ALCS cleats at Fenway Park"
+    },
+    {
+     "type": "p",
+     "text": "Custom sneakers and turf shoes for Alex Cora, the Boston Red Sox manager, delivered pregame before the ALCS against the Astros at Fenway Park."
+    },
+    {
+     "type": "image",
+     "image": "images/images/archive/alex-cora-alcs.webp",
+     "alt": "Group photo at Fenway Park with Alex Cora and the custom shoes",
+     "photo_credit": "Photo: Stadium Custom Kicks."
+    },
+    {
+     "type": "h2",
+     "text": "Delivered at Fenway"
+    },
+    {
+     "type": "p",
+     "text": "Ari and Alex delivered the shoes before the ALCS. Boston.com wrote about Alex Cora's Game 3 cleats on October 18, 2021, under the headline \"Look: Alex Cora's Game 3 cleats rep Boston sports icons.\""
+    },
+    {
+     "type": "video",
+     "src": null,
+     "sources": [
+      "/videos/archive/cora-v047.mp4"
+     ],
+     "poster": "images/images/archive/cora-v047-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "Video: Stadium Custom Kicks."
+    },
+    {
+     "type": "p",
+     "text": "← Back to the archive"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/archive/alex-cora-alcs.webp",
+     "alt": "Group photo at Fenway Park with Alex Cora and the custom shoes",
+     "photo_credit": "Photo: Stadium Custom Kicks."
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "all-star-week-futures-game-2021",
+   "route": "/work/all-star-week-futures-game-2021",
+   "title": "All-Star Week and the Futures Game: MVP in the \"Suns in 4\" cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · All-Star Week · 2021 Futures Game · Coors Field"
+    },
+    {
+     "type": "h1",
+     "text": "All-Star Week and the Futures Game: MVP in the \"Suns in 4\" cleats"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a2-p044-640.webp",
+     "alt": "Brennen Davis \"Suns in 4\" cleats, 2021 MLB All-Star Futures Game",
+     "photo_credit": "Stadium Custom Kicks"
+    },
+    {
+     "type": "p",
+     "text": "Headline · Chicago Cubs prospect"
+    },
+    {
+     "type": "h2",
+     "text": "Brennen Davis: \"Suns in 4\""
+    },
+    {
+     "type": "p",
+     "text": "I designed the \"Suns in 4\" cleats for Brennen Davis, a Chicago Cubs prospect from Arizona, as a homage to the Phoenix Suns' 2021 NBA Finals run. He wore them in the All-Star Futures Game at Coors Field on July 11, 2021, hit two solo home runs and went 2-for-3 as the National League won 8–3. He was named the game's MVP and received the Larry Doby Award."
+    },
+    {
+     "type": "p",
+     "text": "MLB.com: how all 30 teams' reps fared in the 2021 Futures Game ↗"
+    },
+    {
+     "type": "h2",
+     "text": "Brett Baty: Futures Game cleats"
+    },
+    {
+     "type": "p",
+     "text": "Cleats I designed for Brett Baty of the Mets for the MLB All-Star Futures Game."
+    },
+    {
+     "type": "h2",
+     "text": "Jasson Domínguez: \"Martian\" cleats"
+    },
+    {
+     "type": "p",
+     "text": "Custom \"Martian\" cleats I designed for Jasson Domínguez, the Yankees' top prospect, for the MLB All-Star Futures Game."
+    },
+    {
+     "type": "h2",
+     "text": "Salvador Perez: Home Run Derby cleats"
+    },
+    {
+     "type": "p",
+     "text": "Home Run Derby cleats I designed for Salvador Perez of the Kansas City Royals, painted by Andrew Urrutia."
+    },
+    {
+     "type": "h2",
+     "text": "Steve Aoki: celebrity softball sneakers"
+    },
+    {
+     "type": "p",
+     "text": "Custom sneakers for DJ Steve Aoki to wear in the celebrity softball game at MLB All-Star."
+    },
+    {
+     "type": "p",
+     "text": "Scott Emerson: 9/11 memorial shoes in the Baseball Hall of Fame →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a2-p044-640.webp",
+     "alt": "Brennen Davis \"Suns in 4\" cleats, 2021 MLB All-Star Futures Game",
+     "photo_credit": "Stadium Custom Kicks"
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "altcast-cleat-2022",
+   "route": "/work/altcast-cleat-2022",
+   "title": "MLB Network Alt Cast custom cleat reveal",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "2022"
+    },
+    {
+     "type": "h1",
+     "text": "MLB Network Alt Cast custom cleat reveal"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+     "text": "MLB Network ↗"
+    },
+    {
+     "type": "p",
+     "text": "Watch"
+    },
+    {
+     "type": "video",
+     "src": "/videos/press/ari-solomon-mlb-altcast-2022.mp4",
+     "sources": [],
+     "poster": "images/videos/press/ari-solomon-mlb-altcast-2022-poster.jpg"
+    },
+    {
+     "type": "link",
+     "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+     "text": "Original broadcast on YouTube"
+    },
+    {
+     "type": "link",
+     "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+     "text": "Original broadcast on YouTube ↗"
+    }
+   ],
+   "images": [],
+   "external_links": [
+    {
+     "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+     "text": "MLB Network ↗"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+     "text": "Original broadcast on YouTube"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+     "text": "Original broadcast on YouTube ↗"
+    }
+   ]
+  },
+  {
+   "slug": "braves-players-weekend",
+   "route": "/work/braves-players-weekend",
+   "title": "Braves Players' Weekend",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Atlanta Braves · 2025 and 2026"
+    },
+    {
+     "type": "h1",
+     "text": "Braves Players' Weekend"
+    },
+    {
+     "type": "p",
+     "text": "Ari partnered directly with the Atlanta Braves and designed custom cleats for the players, each supporting a cause of the player's choice. The cleats were worn during Players' Weekend and auctioned for those causes."
+    },
+    {
+     "type": "p",
+     "text": "Players and causes"
+    },
+    {
+     "type": "h2",
+     "text": "Every pair, a cause."
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DNbpwIAR48d/",
+     "text": "View the Ronald Acuña Jr. 2025 post on Instagram"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DNbpwIAR48d/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DcWL6KCEeHS/",
+     "text": "View the Ronald Acuña Jr. 2026 post on Instagram"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DcWL6KCEeHS/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DNbDxUWO9su/",
+     "text": "View the Ozzie Albies 2025 post on Instagram"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DNbDxUWO9su/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://x.com/bravesfdn/status/1957602727325802620",
+     "text": "View the Spencer Strider 2025 post on X"
+    },
+    {
+     "type": "link",
+     "url": "https://x.com/bravesfdn/status/1957602727325802620",
+     "text": "View on X ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DNbNUv1xkXe/",
+     "text": "View the Austin Riley 2025 post on Instagram"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DNbNUv1xkXe/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DN6omDtkZgE/",
+     "text": "View the Matt Olson 2025 post on Instagram"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DN6omDtkZgE/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DcmU7t_Fk2g/",
+     "text": "View the Chris Sale 2026 post on Instagram"
+    },
+    {
+     "type": "link",
+     "url": "https://www.instagram.com/p/DcmU7t_Fk2g/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "type": "p",
+     "text": "Braves Foundation Players' Weekend 2026 cleat auction →"
+    },
+    {
+     "type": "p",
+     "text": "In the press"
+    },
+    {
+     "type": "h2",
+     "text": "Coverage"
+    },
+    {
+     "type": "p",
+     "text": "Sports Illustrated reported on August 17, 2025 that the Braves were the first MLB team to place a team order with Stadium Custom Kicks. Read the Sports Illustrated story →"
+    },
+    {
+     "type": "p",
+     "text": "cllct featured the cleats of Ozzie Albies and Austin Riley in 2025, and Albies again in 2026. 2025 coverage → · 2026 coverage →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": [
+    {
+     "url": "https://www.instagram.com/p/DNbpwIAR48d/",
+     "text": "View the Ronald Acuña Jr. 2025 post on Instagram"
+    },
+    {
+     "url": "https://www.instagram.com/p/DNbpwIAR48d/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "url": "https://www.instagram.com/p/DcWL6KCEeHS/",
+     "text": "View the Ronald Acuña Jr. 2026 post on Instagram"
+    },
+    {
+     "url": "https://www.instagram.com/p/DcWL6KCEeHS/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "url": "https://www.instagram.com/p/DNbDxUWO9su/",
+     "text": "View the Ozzie Albies 2025 post on Instagram"
+    },
+    {
+     "url": "https://www.instagram.com/p/DNbDxUWO9su/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "url": "https://x.com/bravesfdn/status/1957602727325802620",
+     "text": "View the Spencer Strider 2025 post on X"
+    },
+    {
+     "url": "https://x.com/bravesfdn/status/1957602727325802620",
+     "text": "View on X ↗"
+    },
+    {
+     "url": "https://www.instagram.com/p/DNbNUv1xkXe/",
+     "text": "View the Austin Riley 2025 post on Instagram"
+    },
+    {
+     "url": "https://www.instagram.com/p/DNbNUv1xkXe/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "url": "https://www.instagram.com/p/DN6omDtkZgE/",
+     "text": "View the Matt Olson 2025 post on Instagram"
+    },
+    {
+     "url": "https://www.instagram.com/p/DN6omDtkZgE/",
+     "text": "View on Instagram ↗"
+    },
+    {
+     "url": "https://www.instagram.com/p/DcmU7t_Fk2g/",
+     "text": "View the Chris Sale 2026 post on Instagram"
+    },
+    {
+     "url": "https://www.instagram.com/p/DcmU7t_Fk2g/",
+     "text": "View on Instagram ↗"
+    }
+   ]
+  },
+  {
+   "slug": "bucs-mcmc-2021",
+   "route": "/work/bucs-mcmc-2021",
+   "title": "Tampa Bay Buccaneers My Cause My Cleats 2021",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "NFL · Tampa Bay Buccaneers · 2021"
+    },
+    {
+     "type": "h1",
+     "text": "Tampa Bay Buccaneers My Cause My Cleats 2021"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Tampa Bay Buccaneers"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+     "text": "The Jewish Link ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/mcmc-sideline/bucs-2022/bucs-2022-04-960.webp",
+     "alt": "Tampa Bay Buccaneers My Cause My Cleats pairs on the sideline",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p125-800.webp",
+     "alt": "Ari Solomon and Alex Katz with Joe Tryon-Shoyinka of the Tampa Bay Buccaneers at the My Cause My Cleats game at the Atlanta Falcons, December 5, 2021",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "My Cause My Cleats · December 5, 2021"
+    },
+    {
+     "type": "h2",
+     "text": "With Joe Tryon-Shoyinka in Atlanta"
+    },
+    {
+     "type": "p",
+     "text": "With Alex Katz and Joe Tryon-Shoyinka of the Tampa Bay Buccaneers at the Buccaneers' My Cause My Cleats game at the Atlanta Falcons, December 5, 2021, with cleats designed for Tryon-Shoyinka."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p401-800.webp",
+     "alt": "Ari Solomon and Alex Katz before the Tampa Bay Buccaneers My Cause My Cleats game at the Atlanta Falcons, December 5, 2021",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "A milestone · December 5, 2021"
+    },
+    {
+     "type": "h2",
+     "text": "Our first My Cause My Cleats team"
+    },
+    {
+     "type": "p",
+     "text": "The Tampa Bay Buccaneers were our first My Cause My Cleats team: 65 personalized pairs in 2021. It was also the first NFL order I locked down on my own, and our first trip to see a team we had designed for in person. Here with Alex Katz before the game in Atlanta."
+    },
+    {
+     "type": "p",
+     "text": "See it on my story timeline →"
+    },
+    {
+     "type": "h2",
+     "text": "On the field at Mercedes-Benz Stadium"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/mcmc-sideline/bucs-2022/bucs-2022-04-960.webp",
+     "alt": "Tampa Bay Buccaneers My Cause My Cleats pairs on the sideline",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p125-800.webp",
+     "alt": "Ari Solomon and Alex Katz with Joe Tryon-Shoyinka of the Tampa Bay Buccaneers at the My Cause My Cleats game at the Atlanta Falcons, December 5, 2021",
+     "photo_credit": null
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p401-800.webp",
+     "alt": "Ari Solomon and Alex Katz before the Tampa Bay Buccaneers My Cause My Cleats game at the Atlanta Falcons, December 5, 2021",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+     "text": "The Jewish Link ↗"
+    }
+   ]
+  },
+  {
+   "slug": "carlos-carrasco-cookie-monster-2022",
+   "route": "/work/carlos-carrasco-cookie-monster-2022",
+   "title": "Carlos Carrasco: Cookie Monster cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Carlos Carrasco: Cookie Monster cleats"
+    },
+    {
+     "type": "p",
+     "text": "Cookie Monster-inspired cleats for Carlos Carrasco of the New York Mets."
+    },
+    {
+     "type": "video",
+     "src": null,
+     "sources": [
+      "/videos/archive/carrasco-v074.mp4"
+     ],
+     "poster": "images/images/archive/carrasco-v074-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Opening the box"
+    },
+    {
+     "type": "p",
+     "text": "Carlos Carrasco opening the box with the cleats. The pair also appears on the Newsday print page that featured Edwin Díaz's Wild Card cleats."
+    },
+    {
+     "type": "p",
+     "text": "See the coverage →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to the archive"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "damian-lillard-pdx-2022",
+   "route": "/work/damian-lillard-pdx-2022",
+   "title": "Damian Lillard: 'PDX Carpet' Dame 8",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "NBA · Portland Trail Blazers · 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Damian Lillard: 'PDX Carpet' Dame 8"
+    },
+    {
+     "type": "p",
+     "text": "A custom \"PDX Carpet\" Adidas Dame 8 for Damian Lillard of the Portland Trail Blazers, in the teal, purple and blue pattern of the Portland airport carpet, worn on November 16, 2022 in the win over the San Antonio Spurs, the first game in that season's City Edition uniforms."
+    },
+    {
+     "type": "image",
+     "image": "images/images/archive/lillard-pdx-2022-full.webp",
+     "alt": "Damian Lillard's custom 'PDX Carpet' Adidas Dame 8s in teal, purple and blue on the court",
+     "photo_credit": "Photo: Stadium Custom Kicks."
+    },
+    {
+     "type": "h2",
+     "text": "The pattern of the city"
+    },
+    {
+     "type": "p",
+     "text": "Lillard posted the pair on his own Instagram. He wrote: \"Been doing #PDXCarpet kicks for years, but with our new city uniforms dropping, you know I had to get the pattern on the #Dame8.\" He added that it was \"just a custom PE, so these aren't hitting stores.\""
+    },
+    {
+     "type": "p",
+     "text": "The shoes were covered by Sports Illustrated (November 17, 2022) and KGW (November 16, 2022)."
+    },
+    {
+     "type": "p",
+     "text": "See the coverage →"
+    },
+    {
+     "type": "p",
+     "text": "On Instagram · November 16, 2022"
+    },
+    {
+     "type": "h2",
+     "text": "Posted by Damian Lillard"
+    },
+    {
+     "type": "quote",
+     "text": "View Damian Lillard's post on Instagram"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/archive/lillard-pdx-2022-full.webp",
+     "alt": "Damian Lillard's custom 'PDX Carpet' Adidas Dame 8s in teal, purple and blue on the court",
+     "photo_credit": "Photo: Stadium Custom Kicks."
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "daniel-vogelbach-2023",
+   "route": "/work/daniel-vogelbach-2023",
+   "title": "Daniel Vogelbach: custom cleats designed together",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Daniel Vogelbach: custom cleats designed together"
+    },
+    {
+     "type": "p",
+     "text": "I interviewed Daniel Vogelbach of the Mets and worked with him on designing his custom cleats at Mets spring training in Port St. Lucie, Florida. Later, at Citi Field on April 9, 2023, I delivered the cleats we had designed together."
+    },
+    {
+     "type": "h2",
+     "text": "Talking with Vogelbach"
+    },
+    {
+     "type": "h2",
+     "text": "The design session"
+    },
+    {
+     "type": "h2",
+     "text": "Designing in the Mets dugout"
+    },
+    {
+     "type": "p",
+     "text": "Designing with Daniel Vogelbach in the Mets dugout at Mets spring training, March 2023."
+    },
+    {
+     "type": "h2",
+     "text": "The delivery at Citi Field"
+    },
+    {
+     "type": "h2",
+     "text": "Drew Smith, in a game"
+    },
+    {
+     "type": "p",
+     "text": "Drew Smith of the Mets pitching in a game, wearing cleats I designed for him. May 31, 2023."
+    },
+    {
+     "type": "h2",
+     "text": "Delivering cleats to Drew Smith"
+    },
+    {
+     "type": "p",
+     "text": "Delivering custom cleats to Drew Smith of the Mets."
+    },
+    {
+     "type": "p",
+     "text": "Jazz Chisholm: designed together at spring training, delivered at opening week →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "degrom-seaver-2020",
+   "route": "/work/degrom-seaver-2020",
+   "title": "Jacob deGrom: Tom Seaver tribute cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · 2020"
+    },
+    {
+     "type": "h1",
+     "text": "Jacob deGrom: Tom Seaver tribute cleats"
+    },
+    {
+     "type": "p",
+     "text": "Ari's first SCK assignment; as a lifelong Mets fan he calls it his favorite. Forward calls it his break."
+    },
+    {
+     "type": "label",
+     "text": "Outcome:"
+    },
+    {
+     "type": "value",
+     "text": "Auctioned for charity; sold for $8,010 (Jewish Standard; FOX Sports)"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "New York Mets"
+    },
+    {
+     "type": "label",
+     "text": "Athlete:"
+    },
+    {
+     "type": "value",
+     "text": "Jacob deGrom"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://forward.com/news/sports/521943/ari-solomon-custom-cleats-world-series-jewish-orthodox/",
+     "text": "The Forward ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://jewishstandard.timesofisrael.com/how-much-did-you-say-those-shoes-cost/",
+     "text": "The Jewish Standard (Times of Israel network) ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.foxsports.com/stories/mlb/world-baseball-classic-players-get-artsy-with-custom-cleats",
+     "text": "FOX Sports ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+     "text": "The Jewish Link ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://www.youtube.com/watch?v=JHTcFOUzepM",
+     "text": "Stadium Custom Kicks YouTube ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/players/degrom-1200.webp",
+     "alt": "Jacob deGrom's Tom Seaver tribute custom cleats",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "Watch"
+    },
+    {
+     "type": "video_embed",
+     "embed_url": "https://www.youtube-nocookie.com/embed/JHTcFOUzepM",
+     "caption": "Jacob deGrom Wears Special Cleats To Honor Tom Seaver · Stadium Custom Kicks YouTube · Sep 26, 2020"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/players/degrom-1200.webp",
+     "alt": "Jacob deGrom's Tom Seaver tribute custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://forward.com/news/sports/521943/ari-solomon-custom-cleats-world-series-jewish-orthodox/",
+     "text": "The Forward ↗"
+    },
+    {
+     "url": "https://jewishstandard.timesofisrael.com/how-much-did-you-say-those-shoes-cost/",
+     "text": "The Jewish Standard (Times of Israel network) ↗"
+    },
+    {
+     "url": "https://www.foxsports.com/stories/mlb/world-baseball-classic-players-get-artsy-with-custom-cleats",
+     "text": "FOX Sports ↗"
+    },
+    {
+     "url": "https://jewishlink.news/using-holy-inspiration-to-customize-baseball-cleats-and-gloves/",
+     "text": "The Jewish Link ↗"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=JHTcFOUzepM",
+     "text": "Stadium Custom Kicks YouTube ↗"
+    }
+   ]
+  },
+  {
+   "slug": "edwin-diaz-wild-card-2022",
+   "route": "/work/edwin-diaz-wild-card-2022",
+   "title": "Edwin Díaz: 2022 Wild Card cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Edwin Díaz: 2022 Wild Card cleats"
+    },
+    {
+     "type": "p",
+     "text": "Custom cleats for Edwin Díaz of the New York Mets for the 2022 NL Wild Card Series against the Padres, with a Puerto Rico and trumpet theme."
+    },
+    {
+     "type": "video",
+     "src": null,
+     "sources": [
+      "/videos/archive/diaz-v086.mp4"
+     ],
+     "poster": "images/images/archive/diaz-v086-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "The reveal"
+    },
+    {
+     "type": "p",
+     "text": "The pair was covered by Newsday in print, baseball section, page A31, around October 8, 2022, and by Bleacher Report, CBS Sports, Sporting News, Complex and Darren Rovell."
+    },
+    {
+     "type": "p",
+     "text": "See the coverage →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to the archive"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "elly-de-la-cruz",
+   "route": "/work/elly-de-la-cruz",
+   "title": "Elly De La Cruz: custom cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Cincinnati Reds · 2024"
+    },
+    {
+     "type": "h1",
+     "text": "Elly De La Cruz: custom cleats"
+    },
+    {
+     "type": "p",
+     "text": "In 2024 I designed these four pairs of custom cleats for Elly De La Cruz of the Cincinnati Reds, including his MLB All-Star Game and Players' Weekend cleats."
+    },
+    {
+     "type": "p",
+     "text": "MLB · 2024 All-Star Game · Globe Life Field"
+    },
+    {
+     "type": "h2",
+     "text": "Pink Louis Vuitton Jordan cleats"
+    },
+    {
+     "type": "p",
+     "text": "Pink Louis Vuitton Jordan cleats for Elly De La Cruz's first MLB All-Star Game, at Globe Life Field on July 16, 2024."
+    },
+    {
+     "type": "link",
+     "url": "https://www.gettyimages.com/detail/2161746608",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "type": "p",
+     "text": "Accolades"
+    },
+    {
+     "type": "h3",
+     "text": "Ranked #3 in Sports Illustrated's 10 Best Cleats of the 2024 MLB All-Star Game"
+    },
+    {
+     "type": "link",
+     "url": "https://www.si.com/fannation/sneakers/news/the-10-best-cleats-of-the-2024-mlb-all-star-game",
+     "text": "Ranked #3 in Sports Illustrated's 10 Best Cleats of the 2024 MLB All-Star Game"
+    },
+    {
+     "type": "p",
+     "text": "Featured by ESPN, MLB and the Reds : ESPN · MLB · Reds"
+    },
+    {
+     "type": "quote",
+     "text": "View MLB's post on X"
+    },
+    {
+     "type": "p",
+     "text": "X post: MLB."
+    },
+    {
+     "type": "p",
+     "text": "MLB.com on the pink Louis Vuitton cleats Ari designed for Elly De La Cruz's first All-Star Game. Read the MLB.com story →"
+    },
+    {
+     "type": "p",
+     "text": "Cincinnati Enquirer: Elly De La Cruz's pink Louis Vuitton cleats →"
+    },
+    {
+     "type": "p",
+     "text": "MLB · Players' Weekend · 2024"
+    },
+    {
+     "type": "h2",
+     "text": "Gingy cleats"
+    },
+    {
+     "type": "p",
+     "text": "Custom Gingy cleats, inspired by the gingerbread character from Shrek, for Elly De La Cruz at Players' Weekend 2024."
+    },
+    {
+     "type": "image",
+     "image": "images/images/archive/elly-gingy-2024.webp",
+     "alt": "Elly De La Cruz's Gingy cleat, decorated with gingerbread icing, candy canes and green laces",
+     "photo_credit": "Photo: Cincinnati Reds."
+    },
+    {
+     "type": "video_embed",
+     "embed_url": "https://streamable.com/m/elly-de-la-cruz-s-ginger-bread-cleats"
+    },
+    {
+     "type": "link",
+     "url": "https://www.mlb.com/reds/video/elly-de-la-cruz-s-ginger-bread-cleats",
+     "text": "MLB.com, \"Elly De La Cruz's Gingerbread cleats\""
+    },
+    {
+     "type": "p",
+     "text": "See the Cincinnati Reds' Gingy cleats post on Facebook →"
+    },
+    {
+     "type": "p",
+     "text": "Featured by Talkin' Baseball →"
+    },
+    {
+     "type": "p",
+     "text": "MLB · Cincinnati Reds · August 30, 2024"
+    },
+    {
+     "type": "h2",
+     "text": "Black and red Nike cleats"
+    },
+    {
+     "type": "p",
+     "text": "Elly De La Cruz wore these Nike cleats during game two of a doubleheader against the Milwaukee Brewers at Great American Ball Park in Cincinnati, Ohio, on August 30, 2024."
+    },
+    {
+     "type": "link",
+     "url": "https://www.gettyimages.com/detail/2170211430",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "type": "link",
+     "url": "https://www.gettyimages.com/detail/2170211430",
+     "text": "Getty Images"
+    },
+    {
+     "type": "p",
+     "text": "MLB · Cincinnati Reds · September 25, 2024"
+    },
+    {
+     "type": "h2",
+     "text": "Pink and brown Nike cleats"
+    },
+    {
+     "type": "p",
+     "text": "Elly De La Cruz's Nike cleats before a game against the Cleveland Guardians at Progressive Field in Cleveland, Ohio, on September 25, 2024."
+    },
+    {
+     "type": "link",
+     "url": "https://www.gettyimages.com/detail/2182154476",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/archive/elly-gingy-2024.webp",
+     "alt": "Elly De La Cruz's Gingy cleat, decorated with gingerbread icing, candy canes and green laces",
+     "photo_credit": "Photo: Cincinnati Reds."
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://www.gettyimages.com/detail/2161746608",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "url": "https://www.si.com/fannation/sneakers/news/the-10-best-cleats-of-the-2024-mlb-all-star-game",
+     "text": "Ranked #3 in Sports Illustrated's 10 Best Cleats of the 2024 MLB All-Star Game"
+    },
+    {
+     "url": "https://www.mlb.com/reds/video/elly-de-la-cruz-s-ginger-bread-cleats",
+     "text": "MLB.com, \"Elly De La Cruz's Gingerbread cleats\""
+    },
+    {
+     "url": "https://www.gettyimages.com/detail/2170211430",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "url": "https://www.gettyimages.com/detail/2170211430",
+     "text": "Getty Images"
+    },
+    {
+     "url": "https://www.gettyimages.com/detail/2182154476",
+     "text": "View this photo on Getty Images"
+    }
+   ]
+  },
+  {
+   "slug": "fenway-park-2021",
+   "route": "/work/fenway-park-2021",
+   "title": "Fenway Park: cleats for Luke Voit and Kiké Hernández",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Fenway Park · September 26, 2021"
+    },
+    {
+     "type": "h1",
+     "text": "Fenway Park: cleats for Luke Voit and Kiké Hernández"
+    },
+    {
+     "type": "p",
+     "text": "On Sunday, September 26, 2021, the Yankees played the Red Sox at Fenway Park, a Sunday night game that the Yankees won 6–3. We brought custom cleats for Luke Voit, then with the Yankees, and for Kiké Hernández of the Red Sox."
+    },
+    {
+     "type": "h2",
+     "text": "At Fenway Park"
+    },
+    {
+     "type": "h2",
+     "text": "The cleats"
+    },
+    {
+     "type": "h3",
+     "text": "Luke Voit, New York Yankees"
+    },
+    {
+     "type": "h3",
+     "text": "Kiké Hernández, Boston Red Sox"
+    },
+    {
+     "type": "p",
+     "text": "Box score: Yankees 6, Red Sox 3, September 26, 2021 ↗"
+    },
+    {
+     "type": "p",
+     "text": "More cleats in the portfolio →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "field-of-dreams-2021",
+   "route": "/work/field-of-dreams-2021",
+   "title": "MLB Field of Dreams game: custom cleats, 2021",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Field of Dreams game · August 2021"
+    },
+    {
+     "type": "h1",
+     "text": "MLB Field of Dreams game: custom cleats, 2021"
+    },
+    {
+     "type": "p",
+     "text": "Custom cleats designed for a player to wear in the MLB Field of Dreams game. On August 12, 2021, the New York Yankees and the Chicago White Sox played the first Field of Dreams game in Dyersville, Iowa."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p305-800.webp",
+     "alt": "Ari Solomon holding a Yankees Field of Dreams game cleat, lettered \"They Will Come\", during the delivery to Yankee Stadium, August 2021",
+     "photo_credit": null
+    },
+    {
+     "type": "h2",
+     "text": "Delivered to Yankee Stadium"
+    },
+    {
+     "type": "p",
+     "text": "Cleats for the Yankees' Field of Dreams game, delivered to Yankee Stadium on August 8, 2021, four days before the game. The cleat is lettered \"They Will Come\", from the 1989 film."
+    },
+    {
+     "type": "h2",
+     "text": "The Field of Dreams cleats"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p305-800.webp",
+     "alt": "Ari Solomon holding a Yankees Field of Dreams game cleat, lettered \"They Will Come\", during the delivery to Yankee Stadium, August 2021",
+     "photo_credit": null
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "jackson-olson-savannah-bananas-2024",
+   "route": "/work/jackson-olson-savannah-bananas-2024",
+   "title": "Jackson Olson: the \"Showman/Minion\" cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Savannah Bananas · May 2024"
+    },
+    {
+     "type": "h1",
+     "text": "Jackson Olson: the \"Showman/Minion\" cleats"
+    },
+    {
+     "type": "p",
+     "text": "The \"Showman/Minion\" cleats I designed with and for Jackson Olson of the Savannah Bananas, in May 2024."
+    },
+    {
+     "type": "h2",
+     "text": "The cleats"
+    },
+    {
+     "type": "h2",
+     "text": "On video"
+    },
+    {
+     "type": "li",
+     "text": "Jackson Olson's \"Showman/Minion\" cleats, Savannah Bananas, May 2024. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v147.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v147-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Jackson Olson's \"Showman/Minion\" cleats, Savannah Bananas, May 2024. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v148.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v148-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Jackson Olson's \"Showman/Minion\" cleats, Savannah Bananas, May 2024. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v151.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v151-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Jackson Olson's \"Showman/Minion\" cleats, Savannah Bananas, May 2024. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v156.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v156-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "jazz-chisholm-bahamas-2025",
+   "route": "/work/jazz-chisholm-bahamas-2025",
+   "title": "Jazz Chisholm Jr.: Bahamian Independence Day cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Yankees · 2025"
+    },
+    {
+     "type": "h1",
+     "text": "Jazz Chisholm Jr.: Bahamian Independence Day cleats"
+    },
+    {
+     "type": "p",
+     "text": "Jazz Chisholm Jr.'s 2025 Yankees cleats, a tribute to Bahamian Independence Day, with real sand from the Bahamas."
+    },
+    {
+     "type": "link",
+     "url": "https://www.gettyimages.com/detail/2223867807",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "type": "link",
+     "url": "https://www.gettyimages.com/detail/2223867807",
+     "text": "Getty Images"
+    },
+    {
+     "type": "p",
+     "text": "Accolade"
+    },
+    {
+     "type": "h2",
+     "text": "Featured in MLB's Best Cleats in Baseball 2025"
+    },
+    {
+     "type": "link",
+     "url": "https://www.mlb.com/stories/best-cleats-in-baseball-2025",
+     "text": "Featured in MLB's Best Cleats in Baseball 2025"
+    },
+    {
+     "type": "p",
+     "text": "MLB.com's \"Best cleats in Baseball 2025\" included the pair as \"Jazz Chisholm Jr. Tribute to Bahamian Independence Day (with real sand from the Bahamas!)\"."
+    },
+    {
+     "type": "p",
+     "text": "See the MLB.com story →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": [
+    {
+     "url": "https://www.gettyimages.com/detail/2223867807",
+     "text": "View this photo on Getty Images"
+    },
+    {
+     "url": "https://www.gettyimages.com/detail/2223867807",
+     "text": "Getty Images"
+    },
+    {
+     "url": "https://www.mlb.com/stories/best-cleats-in-baseball-2025",
+     "text": "Featured in MLB's Best Cleats in Baseball 2025"
+    }
+   ]
+  },
+  {
+   "slug": "jazz-chisholm-spring-training-2023",
+   "route": "/work/jazz-chisholm-spring-training-2023",
+   "title": "Jazz Chisholm: designed together at spring training, delivered at opening week",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Miami Marlins · 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Jazz Chisholm: designed together at spring training, delivered at opening week"
+    },
+    {
+     "type": "p",
+     "text": "At Miami Marlins spring training in March 2023, Jazz Chisholm and I designed his custom cleats together, working side by side at a laptop. About a month later, during opening week, the pairs were delivered to him in person at Citi Field, where the Marlins were visiting the Mets. There were two pairs: a red, white and blue pair with crown details, and a teal pair with his number 26."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p002-800.webp",
+     "alt": "Ari Solomon revealing the custom cleats he and Jazz Chisholm designed together, as Jazz reacts, Citi Field, April 2023",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "Opening week · Citi Field · April 2023"
+    },
+    {
+     "type": "h2",
+     "text": "Revealing the cleats we designed together"
+    },
+    {
+     "type": "p",
+     "text": "Revealing to Jazz Chisholm the cleats we designed together at spring training, and how excited he was."
+    },
+    {
+     "type": "h2",
+     "text": "Spring training design sessions"
+    },
+    {
+     "type": "p",
+     "text": "Jazz got excited as the designs came together on the laptop."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p098-800.webp",
+     "alt": "Ari Solomon designing on a laptop with Jazz Chisholm at Miami Marlins spring training, March 2023",
+     "photo_credit": null
+    },
+    {
+     "type": "li",
+     "text": "Design session with Jazz Chisholm under the tent. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v077.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v077-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Design session with Jazz Chisholm, extended. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v078.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v078-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Design session with Jazz Chisholm, paint supplies nearby. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v079.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v079-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Designing and talking with Jazz Chisholm. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v080.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v080-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Design session with Jazz Chisholm, framed behind a shoe box. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v081.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v081-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Design session with Jazz Chisholm; cleats beside the laptop. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v082.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v082-poster.webp"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v113.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v113-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Painted by hand"
+    },
+    {
+     "type": "p",
+     "text": "I designed the cleats with Jazz. The artists at Stadium Custom Kicks painted them by hand."
+    },
+    {
+     "type": "h2",
+     "text": "Opening week at Citi Field"
+    },
+    {
+     "type": "p",
+     "text": "April 9, 2023, the last day of the Mets' opening series against the Marlins. Jazz reacted excitedly to the cleats they had designed together."
+    },
+    {
+     "type": "h3",
+     "text": "The red, white and blue pair"
+    },
+    {
+     "type": "h3",
+     "text": "The teal pair, number 26"
+    },
+    {
+     "type": "h3",
+     "text": "Jazz with his cleats"
+    },
+    {
+     "type": "li",
+     "text": "Teal and red, white and blue custom cleats on a dugout ledge. Video: Alex Katz"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v062.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v062-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Presenting the teal custom cleats in the dugout. Video: Alex Katz"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v063.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v063-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Close-up of the teal cleats. Video: Alex Katz"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v064.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v064-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Carrying the shoe boxes toward Citi Field. Video: Alex Katz"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v061.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v061-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Jazz Chisholm holding his custom cleats in front of the Citi Field scoreboard. Video: Alex Katz"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v072.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v072-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Jazz Chisholm: before-and-after of his custom cleats. Video: Dave Levinger"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v076.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v076-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Jazz Chisholm: \"Bahama Pride\" cleats"
+    },
+    {
+     "type": "p",
+     "text": "Jazz Chisholm's \"Bahama Pride\" cleats. I designed them, and they were painted by Andrew Urrutia."
+    },
+    {
+     "type": "h2",
+     "text": "Around Marlins spring training"
+    },
+    {
+     "type": "li",
+     "text": "Marlins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v051.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v051-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Marlins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v052.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v052-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Marlins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v055.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v055-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "Jazz Chisholm's City Connect cleats →"
+    },
+    {
+     "type": "p",
+     "text": "Willson Contreras: honoring Yadier Molina →"
+    },
+    {
+     "type": "p",
+     "text": "Daniel Vogelbach: designed together at spring training →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p002-800.webp",
+     "alt": "Ari Solomon revealing the custom cleats he and Jazz Chisholm designed together, as Jazz reacts, Citi Field, April 2023",
+     "photo_credit": null
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p098-800.webp",
+     "alt": "Ari Solomon designing on a laptop with Jazz Chisholm at Miami Marlins spring training, March 2023",
+     "photo_credit": null
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "jonathan-india-reds-2023",
+   "route": "/work/jonathan-india-reds-2023",
+   "title": "Jonathan India: Reds City Connect Air Jordan 1 cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Cincinnati Reds · 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Jonathan India: Reds City Connect Air Jordan 1 cleats"
+    },
+    {
+     "type": "p",
+     "text": "Player-exclusive Air Jordan 1 cleats in black and red for Jonathan India of the Cincinnati Reds, matching the Reds' 2023 City Connect uniforms."
+    },
+    {
+     "type": "p",
+     "text": "Sports Illustrated on the Jonathan India cleats Ari designed: \"might have the best cleats in MLB.\" Read the Sports Illustrated story →"
+    },
+    {
+     "type": "quote",
+     "text": "View the Cincinnati Reds' post on X"
+    },
+    {
+     "type": "p",
+     "text": "X post: Cincinnati Reds, June 2, 2023."
+    },
+    {
+     "type": "p",
+     "text": "← Back to the archive"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "kelenic-debut-2021",
+   "route": "/work/kelenic-debut-2021",
+   "title": "Jarred Kelenic: MLB debut cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Seattle Mariners · 2021"
+    },
+    {
+     "type": "h1",
+     "text": "Jarred Kelenic: MLB debut cleats"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Seattle Mariners"
+    },
+    {
+     "type": "label",
+     "text": "Athlete:"
+    },
+    {
+     "type": "value",
+     "text": "Jarred Kelenic"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://www.mlb.com/mariners/news/jarred-kelenic-wears-custom-cleats-for-mlb-debut",
+     "text": "MLB.com ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/players/kelenic-1200.webp",
+     "alt": "Jarred Kelenic's MLB debut custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/players/kelenic-1200.webp",
+     "alt": "Jarred Kelenic's MLB debut custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://www.mlb.com/mariners/news/jarred-kelenic-wears-custom-cleats-for-mlb-debut",
+     "text": "MLB.com ↗"
+    }
+   ]
+  },
+  {
+   "slug": "mets-little-league-classic-2025",
+   "route": "/work/mets-little-league-classic-2025",
+   "title": "Mets × Little League Classic: custom deliveries for Soto, Nimmo and Vientos",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · August 2025"
+    },
+    {
+     "type": "h1",
+     "text": "Mets × Little League Classic: custom deliveries for Soto, Nimmo and Vientos"
+    },
+    {
+     "type": "p",
+     "text": "On August 14, 2025, custom cleats were delivered in person to Juan Soto, Brandon Nimmo and Mark Vientos of the Mets, ahead of the MLB Little League Classic. The Mets hosted the Seattle Mariners in that game on August 17, 2025, at Historic Bowman Field in Williamsport, Pennsylvania."
+    },
+    {
+     "type": "h2",
+     "text": "Juan Soto"
+    },
+    {
+     "type": "p",
+     "text": "Juan Soto received comic-book-themed custom cleats for the Little League Classic."
+    },
+    {
+     "type": "h2",
+     "text": "Brandon Nimmo"
+    },
+    {
+     "type": "p",
+     "text": "Brandon Nimmo received custom cleats and a custom bat. The designs played off his name, with Finding Nemo themes."
+    },
+    {
+     "type": "h2",
+     "text": "Mark Vientos"
+    },
+    {
+     "type": "p",
+     "text": "Mark Vientos received his own pair of Little League Classic cleats."
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "miguel-rojas",
+   "route": "/work/miguel-rojas",
+   "title": "Miguel Rojas: custom cleats for the Marlins",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Miami Marlins"
+    },
+    {
+     "type": "h1",
+     "text": "Miguel Rojas: custom cleats for the Marlins"
+    },
+    {
+     "type": "p",
+     "text": "Custom cleats for Miguel Rojas, then with the Miami Marlins."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p141-800.webp",
+     "alt": "Ari Solomon with the custom cleats for Miguel Rojas of the Miami Marlins, a pink and blue Miami Vice-style fade, on the field at Citi Field, June 2022",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "Citi Field · June 2022"
+    },
+    {
+     "type": "h2",
+     "text": "A Miami Vice-style fade"
+    },
+    {
+     "type": "p",
+     "text": "With the custom cleats for Miguel Rojas, a pink and blue Miami Vice-style fade, on the field at Citi Field in June 2022."
+    },
+    {
+     "type": "h2",
+     "text": "BAPE Miami-themed cleats at spring training"
+    },
+    {
+     "type": "p",
+     "text": "Custom BAPE Miami-themed cleats for Miguel Rojas at Miami Marlins spring training."
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p141-800.webp",
+     "alt": "Ari Solomon with the custom cleats for Miguel Rojas of the Miami Marlins, a pink and blue Miami Vice-style fade, on the field at Citi Field, June 2022",
+     "photo_credit": null
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "muncy-lasorda-2021",
+   "route": "/work/muncy-lasorda-2021",
+   "title": "Max Muncy: Tommy Lasorda tribute cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Los Angeles Dodgers · 2021"
+    },
+    {
+     "type": "h1",
+     "text": "Max Muncy: Tommy Lasorda tribute cleats"
+    },
+    {
+     "type": "p",
+     "text": "For the Dodgers' 2021 home opener, Max Muncy wore custom cleats honoring the late Tommy Lasorda. The design carries Lasorda's quote, \"I bleed Dodger blue,\" a Los Angeles skyline, the number 2, and the years 1927 and 2021. Coverage credited Stadium Custom Kicks; I designed the cleats."
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Los Angeles Dodgers"
+    },
+    {
+     "type": "label",
+     "text": "Athlete:"
+    },
+    {
+     "type": "value",
+     "text": "Max Muncy"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://www.tmz.com/2021/04/09/dodgers-max-muncy-honors-tommy-lasorda/",
+     "text": "TMZ Sports ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://dodgersnation.com/dodgers-max-muncy-to-wear-cleats-honoring-tommy-lasorda-at-home-opener/2021/04/09/",
+     "text": "Dodger Nation ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/projects/muncy.jpg",
+     "alt": "Max Muncy's Tommy Lasorda tribute cleat, Dodger blue with a skyline, the number 2, 1927-2021 and 'I bleed Dodger blue'",
+     "photo_credit": null
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/projects/muncy.jpg",
+     "alt": "Max Muncy's Tommy Lasorda tribute cleat, Dodger blue with a skyline, the number 2, 1927-2021 and 'I bleed Dodger blue'",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://www.tmz.com/2021/04/09/dodgers-max-muncy-honors-tommy-lasorda/",
+     "text": "TMZ Sports ↗"
+    },
+    {
+     "url": "https://dodgersnation.com/dodgers-max-muncy-to-wear-cleats-honoring-tommy-lasorda-at-home-opener/2021/04/09/",
+     "text": "Dodger Nation ↗"
+    }
+   ]
+  },
+  {
+   "slug": "oneil-cruz-el-mono-2022",
+   "route": "/work/oneil-cruz-el-mono-2022",
+   "title": "Oneil Cruz: \"El Mono\" cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Pittsburgh Pirates · 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Oneil Cruz: \"El Mono\" cleats"
+    },
+    {
+     "type": "p",
+     "text": "Custom New Balance FuelCell 4040 v6 mid cleats for Oneil Cruz of the Pittsburgh Pirates in 2022. The Dominican Republic flag honors his home country, and the monkey emoji stands for his nickname, \"El Mono\" (\"The Monkey\")."
+    },
+    {
+     "type": "p",
+     "text": "In the press"
+    },
+    {
+     "type": "h2",
+     "text": "Featured by What Pros Wear"
+    },
+    {
+     "type": "link",
+     "url": "https://www.whatproswear.com/baseball/oneil-cruz/cleats/oneil-cruzs-new-balance-fuelcell-4040-v6-mid-cleats/",
+     "text": "Featured by What Pros Wear"
+    },
+    {
+     "type": "p",
+     "text": "Danny Blugis of What Pros Wear called the pair \"one of the more eye-catching cleats in the league\" on September 20, 2022."
+    },
+    {
+     "type": "p",
+     "text": "See the cleats in the What Pros Wear article →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to the archive"
+    }
+   ],
+   "images": [],
+   "external_links": [
+    {
+     "url": "https://www.whatproswear.com/baseball/oneil-cruz/cleats/oneil-cruzs-new-balance-fuelcell-4040-v6-mid-cleats/",
+     "text": "Featured by What Pros Wear"
+    }
+   ]
+  },
+  {
+   "slug": "pete-alonso-magic-levinger",
+   "route": "/work/pete-alonso-magic-levinger",
+   "title": "Magic with Pete Alonso: a one-of-one cleat, revealed on the field",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · Citi Field · July 30, 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Magic with Pete Alonso: a one-of-one cleat, revealed on the field"
+    },
+    {
+     "type": "video",
+     "src": "/videos/stories/pete-alonso-magic.mp4",
+     "sources": [],
+     "poster": "images/images/stories/pete-alonso-magic-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "A delivery that turned into a magic act"
+    },
+    {
+     "type": "p",
+     "text": "On July 30, 2023, I brought magician Shlomo Levinger to Citi Field for a collaboration with Pete Alonso. Together we did a magic act in which a one-of-one custom cleat was designed in person, through magic, with Pete."
+    },
+    {
+     "type": "p",
+     "text": "The cleats were inspired by the Statue of Liberty. SNY posted the reveal that day, ahead of the Mets' game."
+    },
+    {
+     "type": "label",
+     "text": "With"
+    },
+    {
+     "type": "value",
+     "text": "Pete Alonso and magician Shlomo Levinger"
+    },
+    {
+     "type": "label",
+     "text": "Where"
+    },
+    {
+     "type": "value",
+     "text": "Citi Field, New York"
+    },
+    {
+     "type": "label",
+     "text": "When"
+    },
+    {
+     "type": "value",
+     "text": "July 30, 2023"
+    },
+    {
+     "type": "label",
+     "text": "Photo and video"
+    },
+    {
+     "type": "value",
+     "text": "Dave Levinger"
+    },
+    {
+     "type": "p",
+     "text": "Watch Shlomo Levinger's video on YouTube ↗"
+    },
+    {
+     "type": "p",
+     "text": "Another Pete Alonso pair: his 2021 Paralympics cleats for Citi →"
+    },
+    {
+     "type": "h2",
+     "text": "Photos from the day"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "pete-alonso-paralympics-2021",
+   "route": "/work/pete-alonso-paralympics-2021",
+   "title": "Pete Alonso: Paralympics cleats for Citi",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Mets · Citi · 2021"
+    },
+    {
+     "type": "h1",
+     "text": "Pete Alonso: Paralympics cleats for Citi"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p110-1400.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Pete Alonso's custom cleats, 2021. Photo: KeezCam"
+    },
+    {
+     "type": "h2",
+     "text": "Honoring Paralympic athletes"
+    },
+    {
+     "type": "p",
+     "text": "In August 2021, Stadium Custom Kicks made a pair of custom cleats for Pete Alonso in support of Citi's Paralympics campaign, #StareAtGreatness. The project came through Sport Five, the agency working on the partnership between Citi and the Mets."
+    },
+    {
+     "type": "p",
+     "text": "The design was inspired by Paralympic athletes, including Scout Bassett. The cleats carry the names Brad Snyder, Nicky Nieves, Trevon Jenifer and Scout Bassett. Alonso wore the pair at Citi Field on August 25, 2021, when the Mets played the San Francisco Giants."
+    },
+    {
+     "type": "p",
+     "text": "The campaign artwork was created by artist B.D. White. I adapted his artwork for the cleats, laying it out so it would work as a painted design on the shoe."
+    },
+    {
+     "type": "label",
+     "text": "Partner"
+    },
+    {
+     "type": "value",
+     "text": "Citi"
+    },
+    {
+     "type": "label",
+     "text": "Original artwork"
+    },
+    {
+     "type": "value",
+     "text": "B.D. White"
+    },
+    {
+     "type": "p",
+     "text": "Source: New York Mets Auctions ↗"
+    },
+    {
+     "type": "h2",
+     "text": "More photos"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p123-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of custom cleats worn with blue socks on brown dirt",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p109-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p111-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p112-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p113-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p116-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white and purple custom cleats with blue and orange socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p117-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white and purple custom cleats with blue and orange socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p118-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white and purple custom cleats with blue and orange socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p119-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: mets player wearing a white pinstriped uniform and custom cleats on the field",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "li",
+     "text": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a4-p001-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white cleats with purple, blue and pink artwork and an orange swoosh; blue socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "h2",
+     "text": "Delivering the cleats to Pete Alonso"
+    },
+    {
+     "type": "p",
+     "text": "August 24, 2021: delivering the custom cleats for Citi's Paralympics campaign to Pete Alonso. This was the first time I got a media credential and went on the field to talk with players."
+    },
+    {
+     "type": "h3",
+     "text": "Around the Mets that day"
+    },
+    {
+     "type": "p",
+     "text": "Magic with Pete Alonso and Shlomo Levinger, 2023 →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p110-1400.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Pete Alonso's custom cleats, 2021. Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p123-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of custom cleats worn with blue socks on brown dirt",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p109-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p111-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p112-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p113-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: white and purple custom cleats with pink and blue artwork resting on baseballs in a box",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p116-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white and purple custom cleats with blue and orange socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p117-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white and purple custom cleats with blue and orange socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p118-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white and purple custom cleats with blue and orange socks",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p119-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: mets player wearing a white pinstriped uniform and custom cleats on the field",
+     "photo_credit": "Photo: KeezCam"
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a4-p001-640.webp",
+     "alt": "Pete Alonso's Paralympics cleats for Citi · 2021: close-up of a player wearing white cleats with purple, blue and pink artwork and an orange swoosh; blue socks",
+     "photo_credit": "Photo: KeezCam"
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "robinson-cano-jackie-robinson-day-2022",
+   "route": "/work/robinson-cano-jackie-robinson-day-2022",
+   "title": "Robinson Canó: Jackie Robinson Day cleats with the MLB Players Association",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · MLB Players Association · New York Mets · April 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Robinson Canó: Jackie Robinson Day cleats with the MLB Players Association"
+    },
+    {
+     "type": "p",
+     "text": "In April 2022 I went to Philadelphia as part of a collaboration with the Major League Baseball Players Association and delivered Jackie Robinson-themed cleats to Robinson Canó for Jackie Robinson Day. The photos were taken at Citizens Bank Park on April 11, 2022, four days before Jackie Robinson Day. Canó wore the cleats on April 15, 2022, when he hit his first home run in nearly 20 months."
+    },
+    {
+     "type": "h2",
+     "text": "The delivery in Philadelphia"
+    },
+    {
+     "type": "p",
+     "text": "Source: New York Post, April 15, 2022 ↗"
+    },
+    {
+     "type": "p",
+     "text": "Another MLB Players Association collaboration: Sam Hilliard, Lou Gehrig Day 2022 →"
+    },
+    {
+     "type": "p",
+     "text": "Teams & brands I've partnered with →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "ronald-acuna-jr",
+   "route": "/work/ronald-acuna-jr",
+   "title": "Ronald Acuña Jr.: custom cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Atlanta Braves"
+    },
+    {
+     "type": "h1",
+     "text": "Ronald Acuña Jr.: custom cleats"
+    },
+    {
+     "type": "p",
+     "text": "Three pairs of custom cleats for Ronald Acuña Jr. of the Atlanta Braves."
+    },
+    {
+     "type": "p",
+     "text": "MLB · 2022 Home Run Derby · Dodger Stadium"
+    },
+    {
+     "type": "h2",
+     "text": "2022 Home Run Derby cleats"
+    },
+    {
+     "type": "p",
+     "text": "Custom cleats for Ronald Acuña Jr. for the 2022 Home Run Derby at Dodger Stadium. Stadium Custom Kicks posted the pair as \"Ronald's Got Drip!\" on July 19, 2022."
+    },
+    {
+     "type": "quote",
+     "text": "View Stadium Custom Kicks' \"Ronald's Got Drip!\" post on Instagram"
+    },
+    {
+     "type": "p",
+     "text": "Instagram: Stadium Custom Kicks."
+    },
+    {
+     "type": "p",
+     "text": "Ari's reel from the derby: \"fitting up the boys for the derby,\" with Kyle Schwarber and Ronald Acuña Jr. Watch on Instagram →"
+    },
+    {
+     "type": "p",
+     "text": "MLB · Players' Weekend · 2025"
+    },
+    {
+     "type": "h2",
+     "text": "Players' Weekend 2025 glitter cleats"
+    },
+    {
+     "type": "p",
+     "text": "Glitter cleats for Ronald Acuña Jr. for Players' Weekend 2025, repping the Atlanta Braves Foundation."
+    },
+    {
+     "type": "quote",
+     "text": "View Stadium Custom Kicks' Players' Weekend post on Instagram"
+    },
+    {
+     "type": "p",
+     "text": "Instagram: Stadium Custom Kicks, August 16, 2025."
+    },
+    {
+     "type": "p",
+     "text": "Charity"
+    },
+    {
+     "type": "h2",
+     "text": "Venezuela in our hearts"
+    },
+    {
+     "type": "p",
+     "text": "Custom cleats for Ronald Acuña Jr., created in support of those affected by the earthquake in Venezuela. The cleats were auctioned off."
+    },
+    {
+     "type": "p",
+     "text": "See Stadium Custom Kicks' post on Facebook →"
+    },
+    {
+     "type": "p",
+     "text": "MLB · Atlanta Braves · Players' Weekend"
+    },
+    {
+     "type": "h2",
+     "text": "Braves Players' Weekend"
+    },
+    {
+     "type": "p",
+     "text": "Atlanta Braves Players' Weekend custom cleats (2025, 2026), supporting the players' favorite causes."
+    },
+    {
+     "type": "p",
+     "text": "See the Braves Players' Weekend project →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "sam-hilliard-lou-gehrig-day-2022",
+   "route": "/work/sam-hilliard-lou-gehrig-day-2022",
+   "title": "Sam Hilliard: Lou Gehrig Day cleats with the MLB Players Association",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · MLB Players Association · Colorado Rockies · June 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Sam Hilliard: Lou Gehrig Day cleats with the MLB Players Association"
+    },
+    {
+     "type": "p",
+     "text": "As part of a collaboration with the Major League Baseball Players Association, I flew to Colorado to deliver custom Lou Gehrig Day cleats to Sam Hilliard of the Colorado Rockies. Hilliard's father, Jim, died of ALS in September 2021, and Hilliard started the Team Hilliard Foundation. He wore the cleats on Lou Gehrig Day, June 2, 2022."
+    },
+    {
+     "type": "p",
+     "text": "Stadium Custom Kicks produced and hand-painted the cleats."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p296-800.webp",
+     "alt": "Ari Solomon with Sam Hilliard of the Colorado Rockies and his custom Lou Gehrig Day cleats at Coors Field, June 2022",
+     "photo_credit": null
+    },
+    {
+     "type": "h2",
+     "text": "With Sam Hilliard at Coors Field"
+    },
+    {
+     "type": "p",
+     "text": "With Sam Hilliard and the Lou Gehrig Day cleats at Coors Field."
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p049-800.webp",
+     "alt": "Ari Solomon with Sam Hilliard of the Colorado Rockies, holding his custom Lou Gehrig Day cleats, June 2022",
+     "photo_credit": null
+    },
+    {
+     "type": "h2",
+     "text": "The Lou Gehrig Day cleats"
+    },
+    {
+     "type": "p",
+     "text": "With Sam Hilliard and the custom cleats, June 2022."
+    },
+    {
+     "type": "p",
+     "text": "MLB.com: MLB commemorates Lou Gehrig Day ↗"
+    },
+    {
+     "type": "p",
+     "text": "MLB.com: MLB celebrates 2nd annual Lou Gehrig Day, June 2, 2022 ↗"
+    },
+    {
+     "type": "p",
+     "text": "Another MLB Players Association collaboration: Robinson Canó, Jackie Robinson Day 2022 →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p296-800.webp",
+     "alt": "Ari Solomon with Sam Hilliard of the Colorado Rockies and his custom Lou Gehrig Day cleats at Coors Field, June 2022",
+     "photo_credit": null
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p049-800.webp",
+     "alt": "Ari Solomon with Sam Hilliard of the Colorado Rockies, holding his custom Lou Gehrig Day cleats, June 2022",
+     "photo_credit": null
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "schwarber-nlcs-2022",
+   "route": "/work/schwarber-nlcs-2022",
+   "title": "Kyle Schwarber NLCS cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Philadelphia Phillies · 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Kyle Schwarber NLCS cleats"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Philadelphia Phillies"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://forward.com/news/sports/521943/ari-solomon-custom-cleats-world-series-jewish-orthodox/",
+     "text": "The Forward ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/players/schwarber-1200.webp",
+     "alt": "Kyle Schwarber's NLCS custom cleats",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "See a different pair: Kyle Schwarber's Home Run Derby cleats →"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/players/schwarber-1200.webp",
+     "alt": "Kyle Schwarber's NLCS custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://forward.com/news/sports/521943/ari-solomon-custom-cleats-world-series-jewish-orthodox/",
+     "text": "The Forward ↗"
+    }
+   ]
+  },
+  {
+   "slug": "scott-emerson-911-hall-of-fame",
+   "route": "/work/scott-emerson-911-hall-of-fame",
+   "title": "Scott Emerson's 9/11 memorial shoes: now in the Baseball Hall of Fame",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Oakland Athletics · September 11, 2021 · National Baseball Hall of Fame"
+    },
+    {
+     "type": "h1",
+     "text": "Scott Emerson's 9/11 memorial shoes: now in the Baseball Hall of Fame"
+    },
+    {
+     "type": "p",
+     "text": "On September 11, 2021, Oakland Athletics pitching coach Scott Emerson wore custom Stan Smith shoes honoring 9/11. I designed them. Today they are on display at the National Baseball Hall of Fame in Cooperstown."
+    },
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p007-640.webp",
+     "alt": "Scott Emerson 9/11 memorial Stan Smith shoes, 2021",
+     "photo_credit": "Stadium Custom Kicks"
+    },
+    {
+     "type": "h2",
+     "text": "In the Hall of Fame"
+    },
+    {
+     "type": "p",
+     "text": "The Hall of Fame exhibit label reads: \"Memorial shoes. On September 11, 2021, pitching coach Scott 'Emo' Emerson wore … custom shoes on what would have been the birthday of Christina-Taylor Green, the granddaughter of baseball legend Dallas Green.\" Christina-Taylor Green was born on September 11, 2001, and was killed in Tucson, Arizona, in 2011. One shoe is lettered \"NEVER FORGET\" beside a New York police department shield."
+    },
+    {
+     "type": "p",
+     "text": "The Jewish Link wrote in June 2022 that the shoes \"are in Baseball's Hall of Fame.\""
+    },
+    {
+     "type": "label",
+     "text": "Worn by"
+    },
+    {
+     "type": "value",
+     "text": "Scott Emerson, pitching coach, Oakland Athletics"
+    },
+    {
+     "type": "label",
+     "text": "When"
+    },
+    {
+     "type": "value",
+     "text": "September 11, 2021, against the Texas Rangers"
+    },
+    {
+     "type": "label",
+     "text": "Now"
+    },
+    {
+     "type": "value",
+     "text": "On display at the National Baseball Hall of Fame"
+    },
+    {
+     "type": "h2",
+     "text": "Seeing them in Cooperstown"
+    },
+    {
+     "type": "video",
+     "src": "/videos/stories/hall-of-fame-visit.mp4",
+     "sources": [],
+     "poster": "images/images/stories/hall-of-fame-visit-poster.webp"
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/hall-of-fame-photo-800.webp",
+     "alt": "Ari Solomon at the National Baseball Hall of Fame exhibit case holding the Scott Emerson memorial shoes",
+     "photo_credit": "At the Hall of Fame exhibit"
+    },
+    {
+     "type": "p",
+     "text": "On the broadcast · MLB.com · September 11, 2021"
+    },
+    {
+     "type": "h2",
+     "text": "The TV broadcast on the shoes"
+    },
+    {
+     "type": "p",
+     "text": "MLB.com posted the broadcast segment \"Scott Emerson wears custom shoes to honoring 9/11\" on September 11, 2021."
+    },
+    {
+     "type": "p",
+     "text": "Watch the MLB broadcast clip on MLB.com ↗"
+    },
+    {
+     "type": "h2",
+     "text": "The shoes"
+    },
+    {
+     "type": "p",
+     "text": "More broadcast coverage on Media →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/portfolio/a3-p007-640.webp",
+     "alt": "Scott Emerson 9/11 memorial Stan Smith shoes, 2021",
+     "photo_credit": "Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/hall-of-fame-photo-800.webp",
+     "alt": "Ari Solomon at the National Baseball Hall of Fame exhibit case holding the Scott Emerson memorial shoes",
+     "photo_credit": "At the Hall of Fame exhibit"
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "soto-ny-2024",
+   "route": "/work/soto-ny-2024",
+   "title": "Juan Soto: 'Kings of New York' postseason cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Yankees · 2024"
+    },
+    {
+     "type": "h1",
+     "text": "Juan Soto: 'Kings of New York' postseason cleats"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "New York Yankees"
+    },
+    {
+     "type": "image",
+     "image": "images/images/players/soto-1200.webp",
+     "alt": "Juan Soto's New York-themed custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/players/soto-1200.webp",
+     "alt": "Juan Soto's New York-themed custom cleats",
+     "photo_credit": null
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "tatis-off-white-city-connect",
+   "route": "/work/tatis-off-white-city-connect",
+   "title": "Fernando Tatis Jr.: 'Off-White' Jordan 1 cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · San Diego Padres · 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Fernando Tatis Jr.: 'Off-White' Jordan 1 cleats"
+    },
+    {
+     "type": "p",
+     "text": "Custom \"Off-White\" Jordan 1 cleats for Fernando Tatis Jr. of the San Diego Padres, in the Padres' City Connect colors of pink, mint and yellow."
+    },
+    {
+     "type": "image",
+     "image": "images/images/archive/tatis-offwhite-city-connect.webp",
+     "alt": "Fernando Tatis Jr.'s custom 'Off-White' Jordan 1 cleats in pink, mint and yellow Padres City Connect colors",
+     "photo_credit": "Photo: Stadium Custom Kicks."
+    },
+    {
+     "type": "h2",
+     "text": "Featured by ESPN, Bleacher Report, Nice Kicks and MLB Life"
+    },
+    {
+     "type": "p",
+     "text": "ESPN and MLB Life featured the \"Off-White\" City Connect pair. Bleacher Report's B/R Kicks and Nice Kicks featured the \"Washed Pink\" Mother's Day cleats when Tatis Jr. returned in April 2023."
+    },
+    {
+     "type": "p",
+     "text": "ESPN on Instagram →"
+    },
+    {
+     "type": "p",
+     "text": "MLB Life on Instagram →"
+    },
+    {
+     "type": "p",
+     "text": "Bleacher Report (B/R Kicks) →"
+    },
+    {
+     "type": "p",
+     "text": "Nice Kicks on Instagram →"
+    },
+    {
+     "type": "p",
+     "text": "Tatis Jr.'s 2023 Jordan 1 cleats · Mother's Day"
+    },
+    {
+     "type": "h2",
+     "text": "Air Jordan 1 High \"Washed Pink\" Mother's Day cleats"
+    },
+    {
+     "type": "p",
+     "text": "Ari also designed Tatis Jr.'s Air Jordan 1 High \"Washed Pink\" cleats for Mother's Day 2023."
+    },
+    {
+     "type": "p",
+     "text": "GQ on the pink Jordan cleats Ari designed for Fernando Tatis Jr. GQ opened with his April 20, 2023 return in \"a pair of pink Jordans that announced his presence with stylish authority.\" Read the GQ story →"
+    },
+    {
+     "type": "p",
+     "text": "Sports Illustrated ranked the Tatis Jr. Mother's Day cleats Ari designed #1 of MLB's 5 best Mother's Day cleats (2023). SI called Tatis \"the cleat king of MLB\" and wrote that \"he has worked with a company called Stadium Custom Kicks to cook up several one-of-one cleats.\" Read the Sports Illustrated story →"
+    },
+    {
+     "type": "quote",
+     "text": "View the San Diego Padres' Mother's Day post on Instagram"
+    },
+    {
+     "type": "p",
+     "text": "Instagram: San Diego Padres, May 14, 2023."
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/archive/tatis-offwhite-city-connect.webp",
+     "alt": "Fernando Tatis Jr.'s custom 'Off-White' Jordan 1 cleats in pink, mint and yellow Padres City Connect colors",
+     "photo_credit": "Photo: Stadium Custom Kicks."
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "team-israel-wbc-2023",
+   "route": "/work/team-israel-wbc-2023",
+   "title": "Team Israel World Baseball Classic shoes",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "International · Team Israel · 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Team Israel World Baseball Classic shoes"
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Team Israel"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://www.israelnationalnews.com/news/368456",
+     "text": "Israel National News ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/reel/reel04.webp",
+     "alt": "Team Israel player reviewing custom cleats with Ari Solomon",
+     "photo_credit": null
+    },
+    {
+     "type": "p",
+     "text": "March 2023 · Exhibition vs the Washington Nationals"
+    },
+    {
+     "type": "h2",
+     "text": "In the dugout with Team Israel"
+    },
+    {
+     "type": "p",
+     "text": "At the Team Israel World Baseball Classic exhibition against the Washington Nationals at the Nationals' spring training park in March 2023, I was in the dugout with cleats I designed for players. Here, Danny Valencia of Team Israel unboxes teal cleats with me."
+    },
+    {
+     "type": "li",
+     "text": "Danny Valencia of Team Israel unboxing teal cleats with Ari. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v001.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v001-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Handing a red box to a Team Israel player, who shows blue and white cleats. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v020.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v020-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Showing a laptop mockup to a Nationals player at an outdoor cleat table. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v017.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v017-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Blue and gold cleats worn by a Team Israel player. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v022.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v022-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Team Israel player in the dugout wearing blue cleats. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v032.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v032-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Team Israel lined up on the field. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v004.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v004-poster.webp"
+    },
+    {
+     "type": "h3",
+     "text": "Batting practice before the preliminary game against the Marlins"
+    },
+    {
+     "type": "h3",
+     "text": "Pregame with Jacob Steinmetz"
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p406-800.webp",
+     "alt": "Ari Solomon chatting pregame with Jacob Steinmetz of Team Israel, holding custom cleats, before Team Israel vs the Miami Marlins, March 2023",
+     "photo_credit": "Chatting pregame with Jacob Steinmetz of Team Israel before Team Israel vs the Marlins."
+    },
+    {
+     "type": "h3",
+     "text": "Marlins vs Team Israel, and designing with the Marlins on the WBC pre-tour"
+    },
+    {
+     "type": "li",
+     "text": "Laptop showing a cleat render in the dugout. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v009.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v009-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Ari talking to the camera in the dugout. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v011.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v011-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Players on the dugout steps at night. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v013.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v013-poster.webp"
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/reel/reel04.webp",
+     "alt": "Team Israel player reviewing custom cleats with Ari Solomon",
+     "photo_credit": null
+    },
+    {
+     "type": "image",
+     "image": "images/images/stories/wp-p406-800.webp",
+     "alt": "Ari Solomon chatting pregame with Jacob Steinmetz of Team Israel, holding custom cleats, before Team Israel vs the Miami Marlins, March 2023",
+     "photo_credit": "Chatting pregame with Jacob Steinmetz of Team Israel before Team Israel vs the Marlins."
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://www.israelnationalnews.com/news/368456",
+     "text": "Israel National News ↗"
+    }
+   ]
+  },
+  {
+   "slug": "topps-2026",
+   "route": "/work/topps-2026",
+   "title": "Topps × Stadium Custom Kicks 2026",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Topps × Stadium Custom Kicks · 2026"
+    },
+    {
+     "type": "h1",
+     "text": "Topps × Stadium Custom Kicks 2026"
+    },
+    {
+     "type": "p",
+     "text": "The MLB players whose Topps × Stadium Custom Kicks cleats I designed in 2026."
+    },
+    {
+     "type": "p",
+     "text": "Finished cleats"
+    },
+    {
+     "type": "h2",
+     "text": "Notable players from the Topps 2026 project"
+    },
+    {
+     "type": "p",
+     "text": "Finished pairs I designed for the Topps × Stadium Custom Kicks 2026 project."
+    },
+    {
+     "type": "li",
+     "text": "Fernando Tatis Jr. Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p024-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Ronald Acuña Jr. Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Vladimir Guerrero Jr. Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p036-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Gunnar Henderson Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p031-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Elly De La Cruz Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/elly-de-la-cruz-finished-a3p022-1200.jpg",
+     "alt": "Elly De La Cruz's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Aaron Judge Aaron Judge New York Yankees"
+    },
+    {
+     "type": "li",
+     "text": "Mike Trout Los Angeles Angels"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/mike-trout-1200.jpg",
+     "alt": "Mike Trout's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Bryce Harper Philadelphia Phillies Stadium Custom Kicks More images (2) Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryce-harper-finished-a3p143-1200.jpg",
+     "alt": "Bryce Harper's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryce-harper-finished-a3p144-1200.jpg",
+     "alt": "Bryce Harper's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryce-harper-1200.jpg",
+     "alt": "Bryce Harper's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Juan Soto New York Mets See Juan Soto's 2024 project →"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/juan-soto-640.jpg",
+     "alt": "Juan Soto's Topps custom cleat, silver with blue laces and a Topps card image of Soto",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Ronald Acuña Jr. Atlanta Braves Stadium Custom Kicks More images (4) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p043-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p044-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p045-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Bobby Witt Jr. Kansas City Royals More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-1200.jpg",
+     "alt": "Silver cleats with hand-painted Royals baseball-card artwork, the Royals script and the number 7",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p148-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p149-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p150-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Manny Machado San Diego Padres"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/manny-machado-1200.jpg",
+     "alt": "Manny Machado's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Jose Altuve Houston Astros"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jose-altuve-1200.jpg",
+     "alt": "Jose Altuve's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Yordan Alvarez Houston Astros"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/yordan-alvarez-1200.jpg",
+     "alt": "Yordan Alvarez's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Vladimir Guerrero Jr. Toronto Blue Jays Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p036-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p034-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p035-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Fernando Tatis Jr. San Diego Padres Stadium Custom Kicks More images (8) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p024-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p023-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p040-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p041-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p042-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p052-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p053-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p054-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p055-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Corey Seager Corey Seager Texas Rangers"
+    },
+    {
+     "type": "li",
+     "text": "Gunnar Henderson Baltimore Orioles Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p031-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p029-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p030-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-1200.jpg",
+     "alt": "Gunnar Henderson's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Pete Alonso Baltimore Orioles Pete Alonso's 2021 Paralympics cleats →"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/pete-alonso-1200.jpg",
+     "alt": "Pete Alonso's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Alex Bregman Chicago Cubs Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p039-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p037-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p038-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-1200.jpg",
+     "alt": "Alex Bregman's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Elly De La Cruz Cincinnati Reds Stadium Custom Kicks More images (1) Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/elly-de-la-cruz-finished-a3p022-1200.jpg",
+     "alt": "Elly De La Cruz's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/elly-de-la-cruz-1200.jpg",
+     "alt": "Elly De La Cruz's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Blake Snell Los Angeles Dodgers"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/blake-snell-1200.jpg",
+     "alt": "Blake Snell's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Cody Bellinger New York Yankees"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/cody-bellinger-1200.jpg",
+     "alt": "Cody Bellinger's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Jo Adell Los Angeles Angels and Cleveland Guardians Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-finished-a3p145-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-finished-a3p146-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-finished-a3p147-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-1200.jpg",
+     "alt": "Jo Adell's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Luis Arraez San Francisco Giants and Philadelphia Phillies Stadium Custom Kicks More images (6) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p016-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p015-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p017-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p046-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p047-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p048-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-1200.jpg",
+     "alt": "Luis Arraez's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Dylan Beavers Baltimore Orioles"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dylan-beavers-1200.jpg",
+     "alt": "Dylan Beavers's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Chase Burns Cincinnati Reds"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/chase-burns-1200.jpg",
+     "alt": "Chase Burns's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Michael Busch Chicago Cubs"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/michael-busch-1200.jpg",
+     "alt": "Michael Busch's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Dominic Canzone Seattle Mariners Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p020-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p018-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p019-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-1200.jpg",
+     "alt": "Dominic Canzone's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Bubba Chandler Pittsburgh Pirates Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p051-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p049-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p050-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-1200.jpg",
+     "alt": "Bubba Chandler's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Carlos Cortes Athletics"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/carlos-cortes-1200.jpg",
+     "alt": "Carlos Cortes's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Jeremiah Estrada Jeremiah Estrada San Diego Padres Nike Cortez"
+    },
+    {
+     "type": "li",
+     "text": "Zac Gallen Arizona Diamondbacks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/zac-gallen-1200.jpg",
+     "alt": "Zac Gallen's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Zack Gelof Athletics"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/zack-gelof-1200.jpg",
+     "alt": "Zack Gelof's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Porter Hodge Chicago Cubs"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/porter-hodge-1200.jpg",
+     "alt": "Porter Hodge's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Jackson Holliday Baltimore Orioles"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jackson-holliday-1200.jpg",
+     "alt": "Jackson Holliday's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Grant Holmes Grant Holmes Atlanta Braves"
+    },
+    {
+     "type": "li",
+     "text": "Ryan Jeffers Minnesota Twins"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ryan-jeffers-1200.jpg",
+     "alt": "Ryan Jeffers's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Carter Jensen Kansas City Royals"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/carter-jensen-1200.jpg",
+     "alt": "Carter Jensen's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Josh Jung Texas Rangers"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/josh-jung-1200.jpg",
+     "alt": "Josh Jung's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Shea Langeliers Athletics Stadium Custom Kicks More images (3) Finished cleats · Stadium Custom Kicks Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p028-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p026-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p027-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-1200.jpg",
+     "alt": "Shea Langeliers's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Royce Lewis Minnesota Twins"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/royce-lewis-1200.jpg",
+     "alt": "Royce Lewis's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Kevin McGonigle Kevin McGonigle"
+    },
+    {
+     "type": "li",
+     "text": "Nolan McLean New York Mets"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/nolan-mclean-1200.jpg",
+     "alt": "Nolan McLean's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Colson Montgomery Chicago White Sox"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/colson-montgomery-1200.jpg",
+     "alt": "Colson Montgomery's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Adrian Morejon San Diego Padres"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/adrian-morejon-1200.jpg",
+     "alt": "Adrian Morejon's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Max Muncy Los Angeles Dodgers See Max Muncy's 2021 project →"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/max-muncy-1200.jpg",
+     "alt": "Max Muncy's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Zach Neto Los Angeles Angels"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/zach-neto-1200.jpg",
+     "alt": "Zach Neto's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Andrew Painter Philadelphia Phillies"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/andrew-painter-1200.jpg",
+     "alt": "Andrew Painter's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Jeremy Peña Houston Astros"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jeremy-pena-1200.jpg",
+     "alt": "Jeremy Peña's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Ceddanne Rafaela Boston Red Sox"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ceddanne-rafaela-1200.jpg",
+     "alt": "Ceddanne Rafaela's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Kumar Rocker Texas Rangers"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/kumar-rocker-1200.jpg",
+     "alt": "Kumar Rocker's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Dalton Rushing Dalton Rushing Los Angeles Dodgers"
+    },
+    {
+     "type": "li",
+     "text": "Cam Schlittler New York Yankees"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/cam-schlittler-1200.jpg",
+     "alt": "Cam Schlittler's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Noah Schultz Chicago White Sox"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/noah-schultz-1200.jpg",
+     "alt": "Noah Schultz's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Jorge Soler Los Angeles Angels Stadium Custom Kicks More images (2) Finished cleats · Stadium Custom Kicks Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jorge-soler-finished-a3p033-1200.jpg",
+     "alt": "Jorge Soler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jorge-soler-finished-a3p032-1200.jpg",
+     "alt": "Jorge Soler's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jorge-soler-1200.jpg",
+     "alt": "Jorge Soler's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Sal Stewart Cincinnati Reds Stadium Custom Kicks More images (1) Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/sal-stewart-finished-a3p025-1200.jpg",
+     "alt": "Sal Stewart's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/sal-stewart-1200.jpg",
+     "alt": "Sal Stewart's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Bryson Stott Philadelphia Phillies"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryson-stott-1200.jpg",
+     "alt": "Bryson Stott's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Will Warren New York Yankees"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/will-warren-1200.jpg",
+     "alt": "Will Warren's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "James Wood Washington Nationals"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/james-wood-1200.jpg",
+     "alt": "James Wood's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "li",
+     "text": "Trey Yesavage Toronto Blue Jays"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/trey-yesavage-1200.jpg",
+     "alt": "Trey Yesavage's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    },
+    {
+     "type": "p",
+     "text": "In game · Baltimore Orioles vs Minnesota Twins · August 2026"
+    },
+    {
+     "type": "h2",
+     "text": "Orioles players wearing their Topps cleats in a game"
+    },
+    {
+     "type": "p",
+     "text": "Baltimore Orioles players wearing Topps × Stadium Custom Kicks cleats in a game against the Minnesota Twins: Dylan Beavers, Pete Alonso and Jackson Holliday."
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p024-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p036-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p031-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/elly-de-la-cruz-finished-a3p022-1200.jpg",
+     "alt": "Elly De La Cruz's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/mike-trout-1200.jpg",
+     "alt": "Mike Trout's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryce-harper-finished-a3p143-1200.jpg",
+     "alt": "Bryce Harper's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryce-harper-finished-a3p144-1200.jpg",
+     "alt": "Bryce Harper's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryce-harper-1200.jpg",
+     "alt": "Bryce Harper's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/juan-soto-640.jpg",
+     "alt": "Juan Soto's Topps custom cleat, silver with blue laces and a Topps card image of Soto",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p043-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p044-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p045-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ronald-acuna-jr-1200.jpg",
+     "alt": "Ronald Acuña Jr.'s Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-1200.jpg",
+     "alt": "Silver cleats with hand-painted Royals baseball-card artwork, the Royals script and the number 7",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p148-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p149-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bobby-witt-jr-finished-a3p150-1200.jpg",
+     "alt": "Bobby Witt Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/manny-machado-1200.jpg",
+     "alt": "Manny Machado's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jose-altuve-1200.jpg",
+     "alt": "Jose Altuve's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/yordan-alvarez-1200.jpg",
+     "alt": "Yordan Alvarez's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p036-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p034-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-finished-a3p035-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/vladimir-guerrero-jr-1200.jpg",
+     "alt": "Vladimir Guerrero Jr.'s Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p024-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p023-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p040-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p041-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p042-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p052-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p053-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p054-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/fernando-tatis-jr-finished-a3p055-1200.jpg",
+     "alt": "Fernando Tatis Jr.'s finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p031-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p029-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-finished-a3p030-1200.jpg",
+     "alt": "Gunnar Henderson's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/gunnar-henderson-1200.jpg",
+     "alt": "Gunnar Henderson's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/pete-alonso-1200.jpg",
+     "alt": "Pete Alonso's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p039-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p037-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-finished-a3p038-1200.jpg",
+     "alt": "Alex Bregman's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/alex-bregman-1200.jpg",
+     "alt": "Alex Bregman's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/elly-de-la-cruz-finished-a3p022-1200.jpg",
+     "alt": "Elly De La Cruz's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/elly-de-la-cruz-1200.jpg",
+     "alt": "Elly De La Cruz's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/blake-snell-1200.jpg",
+     "alt": "Blake Snell's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/cody-bellinger-1200.jpg",
+     "alt": "Cody Bellinger's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-finished-a3p145-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-finished-a3p146-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-finished-a3p147-1200.jpg",
+     "alt": "Jo Adell's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jo-adell-1200.jpg",
+     "alt": "Jo Adell's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p016-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p015-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p017-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p046-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p047-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-finished-a3p048-1200.jpg",
+     "alt": "Luis Arraez's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/luis-arraez-1200.jpg",
+     "alt": "Luis Arraez's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dylan-beavers-1200.jpg",
+     "alt": "Dylan Beavers's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/chase-burns-1200.jpg",
+     "alt": "Chase Burns's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/michael-busch-1200.jpg",
+     "alt": "Michael Busch's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p020-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p018-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-finished-a3p019-1200.jpg",
+     "alt": "Dominic Canzone's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/dominic-canzone-1200.jpg",
+     "alt": "Dominic Canzone's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p051-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p049-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-finished-a3p050-1200.jpg",
+     "alt": "Bubba Chandler's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bubba-chandler-1200.jpg",
+     "alt": "Bubba Chandler's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/carlos-cortes-1200.jpg",
+     "alt": "Carlos Cortes's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/zac-gallen-1200.jpg",
+     "alt": "Zac Gallen's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/zack-gelof-1200.jpg",
+     "alt": "Zack Gelof's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/porter-hodge-1200.jpg",
+     "alt": "Porter Hodge's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jackson-holliday-1200.jpg",
+     "alt": "Jackson Holliday's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ryan-jeffers-1200.jpg",
+     "alt": "Ryan Jeffers's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/carter-jensen-1200.jpg",
+     "alt": "Carter Jensen's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/josh-jung-1200.jpg",
+     "alt": "Josh Jung's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p028-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p026-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-finished-a3p027-1200.jpg",
+     "alt": "Shea Langeliers's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/shea-langeliers-1200.jpg",
+     "alt": "Shea Langeliers's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/royce-lewis-1200.jpg",
+     "alt": "Royce Lewis's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/nolan-mclean-1200.jpg",
+     "alt": "Nolan McLean's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/colson-montgomery-1200.jpg",
+     "alt": "Colson Montgomery's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/adrian-morejon-1200.jpg",
+     "alt": "Adrian Morejon's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/max-muncy-1200.jpg",
+     "alt": "Max Muncy's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/zach-neto-1200.jpg",
+     "alt": "Zach Neto's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/andrew-painter-1200.jpg",
+     "alt": "Andrew Painter's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jeremy-pena-1200.jpg",
+     "alt": "Jeremy Peña's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/ceddanne-rafaela-1200.jpg",
+     "alt": "Ceddanne Rafaela's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/kumar-rocker-1200.jpg",
+     "alt": "Kumar Rocker's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/cam-schlittler-1200.jpg",
+     "alt": "Cam Schlittler's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/noah-schultz-1200.jpg",
+     "alt": "Noah Schultz's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jorge-soler-finished-a3p033-1200.jpg",
+     "alt": "Jorge Soler's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jorge-soler-finished-a3p032-1200.jpg",
+     "alt": "Jorge Soler's finished Topps custom cleats",
+     "photo_credit": "Finished cleats · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/jorge-soler-1200.jpg",
+     "alt": "Jorge Soler's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/sal-stewart-finished-a3p025-1200.jpg",
+     "alt": "Sal Stewart's finished Topps custom cleats",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/sal-stewart-1200.jpg",
+     "alt": "Sal Stewart's Topps custom cleats, design mockup",
+     "photo_credit": "Design mockup · Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/bryson-stott-1200.jpg",
+     "alt": "Bryson Stott's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/will-warren-1200.jpg",
+     "alt": "Will Warren's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/james-wood-1200.jpg",
+     "alt": "James Wood's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    },
+    {
+     "type": "image",
+     "image": "images/images/topps-2026/trey-yesavage-1200.jpg",
+     "alt": "Trey Yesavage's Topps custom cleats, design mockup",
+     "photo_credit": "Photo: Stadium Custom Kicks"
+    }
+   ],
+   "external_links": []
+  },
+  {
+   "slug": "vazquez-toy-story-2022",
+   "route": "/work/vazquez-toy-story-2022",
+   "title": "Christian Vázquez: Toy Story Opening Day cleats",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · Boston Red Sox · 2022"
+    },
+    {
+     "type": "h1",
+     "text": "Christian Vázquez: Toy Story Opening Day cleats"
+    },
+    {
+     "type": "p",
+     "text": "For Opening Day 2022, Boston Red Sox catcher Christian Vázquez wore Toy Story cleats: one styled after Woody, with cow print and a sheriff's badge, and one styled after Buzz Lightyear, with Buzz's buttons and a galaxy finish. ComicBook.com reported that the cleats were designed by Stadium Custom Kicks and Ari Solomon, and ESPN's Joon Lee posted that they were designed by @stadiumck and @arisolomondsign."
+    },
+    {
+     "type": "label",
+     "text": "Team:"
+    },
+    {
+     "type": "value",
+     "text": "Boston Red Sox"
+    },
+    {
+     "type": "label",
+     "text": "Athlete:"
+    },
+    {
+     "type": "value",
+     "text": "Christian Vázquez"
+    },
+    {
+     "type": "h2",
+     "text": "Sources"
+    },
+    {
+     "type": "link",
+     "url": "https://comicbook.com/marvel/news/boston-red-sox-players-wear-x-men-toy-story-cleats-opening-day/",
+     "text": "ComicBook.com ↗"
+    },
+    {
+     "type": "link",
+     "url": "https://x.com/joonlee/status/1512465308556173323",
+     "text": "Joon Lee (@joonlee), ESPN ↗"
+    },
+    {
+     "type": "image",
+     "image": "images/images/projects/vazquez.jpg",
+     "alt": "Christian Vázquez's Toy Story cleats: a Woody cow-print cleat and a Buzz Lightyear galaxy cleat",
+     "photo_credit": null
+    }
+   ],
+   "images": [
+    {
+     "type": "image",
+     "image": "images/images/projects/vazquez.jpg",
+     "alt": "Christian Vázquez's Toy Story cleats: a Woody cow-print cleat and a Buzz Lightyear galaxy cleat",
+     "photo_credit": null
+    }
+   ],
+   "external_links": [
+    {
+     "url": "https://comicbook.com/marvel/news/boston-red-sox-players-wear-x-men-toy-story-cleats-opening-day/",
+     "text": "ComicBook.com ↗"
+    },
+    {
+     "url": "https://x.com/joonlee/status/1512465308556173323",
+     "text": "Joon Lee (@joonlee), ESPN ↗"
+    }
+   ]
+  },
+  {
+   "slug": "willson-contreras-yadier-molina-2023",
+   "route": "/work/willson-contreras-yadier-molina-2023",
+   "title": "Willson Contreras: honoring Yadier Molina",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · St. Louis Cardinals · March 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Willson Contreras: honoring Yadier Molina"
+    },
+    {
+     "type": "p",
+     "text": "At Cardinals spring training in March 2023, I designed with Willson Contreras a commemorative pair for Opening Day honoring the retirement of Cardinals catching legend Yadier Molina, whose shoes Contreras was coming to fill."
+    },
+    {
+     "type": "h2",
+     "text": "Designing with Willson Contreras"
+    },
+    {
+     "type": "h2",
+     "text": "On video"
+    },
+    {
+     "type": "li",
+     "text": "Willson Contreras and Ari at Cardinals spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v056.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v056-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Willson Contreras and Ari at Cardinals spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v057.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v057-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Willson Contreras and Ari at Cardinals spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v058.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v058-poster.webp"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v088.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v088-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Players on custom cleats"
+    },
+    {
+     "type": "p",
+     "text": "A compilation of players talking about custom cleats, including Willson Contreras."
+    },
+    {
+     "type": "h2",
+     "text": "Designing with Masyn Winn"
+    },
+    {
+     "type": "p",
+     "text": "The same Cardinals spring training sessions included design work with Masyn Winn."
+    },
+    {
+     "type": "h2",
+     "text": "Masyn Winn on video"
+    },
+    {
+     "type": "li",
+     "text": "Masyn Winn of the Cardinals with custom cleats. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v108.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v108-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Masyn Winn of the Cardinals with custom cleats. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v109.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v109-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Masyn Winn of the Cardinals with custom cleats. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v110.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v110-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Cardinals design session, player TBD"
+    },
+    {
+     "type": "p",
+     "text": "Jazz Chisholm: designed together at spring training, delivered at opening week →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  },
+  {
+   "slug": "yankees-spring-training-2023",
+   "route": "/work/yankees-spring-training-2023",
+   "title": "Yankees at spring training: Anthony Volpe and Rafael Ortega",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "MLB · New York Yankees · Twins spring training · March 13, 2023"
+    },
+    {
+     "type": "h1",
+     "text": "Yankees at spring training: Anthony Volpe and Rafael Ortega"
+    },
+    {
+     "type": "p",
+     "text": "In March 2023, before a Twins vs Yankees spring training game, I worked with Yankees players at the Twins spring training complex."
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v041.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v041-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "Featured moment"
+    },
+    {
+     "type": "h2",
+     "text": "Rafael Ortega: \"Thank you Hashem\""
+    },
+    {
+     "type": "p",
+     "text": "I showed Rafael Ortega of the Yankees a white cleat design with the Venezuelan flag and a \"Thank you Hashem!\" logo."
+    },
+    {
+     "type": "quote",
+     "text": "\"Thank you Hashem, every time, Baruch Hashem.\" Rafael Ortega"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v047.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v047-poster.webp"
+    },
+    {
+     "type": "h2",
+     "text": "Interviewing Anthony Volpe"
+    },
+    {
+     "type": "p",
+     "text": "On camera I introduce the interview: \"here with Anthony Volpe here in the Twins spring training complex, post-game.\""
+    },
+    {
+     "type": "h2",
+     "text": "More from the day"
+    },
+    {
+     "type": "li",
+     "text": "Rafael Ortega of the Yankees with his \"Thank you Hashem\" cleat design, Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v042.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v042-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "Ari at Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v038.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v038-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "At Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v039.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v039-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "At Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v040.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v040-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "At Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v044.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v044-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "At Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v045.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v045-poster.webp"
+    },
+    {
+     "type": "li",
+     "text": "At Twins spring training, March 2023. Stadium Custom Kicks"
+    },
+    {
+     "type": "video",
+     "src": "/videos/portfolio/a1-v046.mp4",
+     "sources": [],
+     "poster": "images/images/portfolio/a1-v046-poster.webp"
+    },
+    {
+     "type": "p",
+     "text": "Team Israel at the World Baseball Classic →"
+    },
+    {
+     "type": "p",
+     "text": "← Back to work"
+    }
+   ],
+   "images": [],
+   "external_links": []
+  }
+ ]
+}

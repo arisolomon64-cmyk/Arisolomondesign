@@ -1,0 +1,143 @@
+{
+ "count": 11,
+ "note": "Team or network videos are embeds only. Exception: the MLB Network Alt-Cast interview is self-hosted (rights settled by Ari). The package includes the 10.6 s quote clip and posters in video/; the full self-hosted segment stays with us.",
+ "videos": [
+  {
+   "id": "VID-MLBN-2022",
+   "title": "MLB Network Alt Cast: Mariners at Angels (MLB YouTube Game of the Week alternate broadcast)",
+   "network": "MLB Network",
+   "date": "2022-08-17",
+   "youtube_id": "cio1zhDHP-E",
+   "watch_url": "https://www.youtube.com/watch?v=cio1zhDHP-E&t=3178s",
+   "self_hosted_src": "/videos/press/ari-solomon-mlb-altcast-2022.mp4",
+   "poster": "images/videos/press/ari-solomon-mlb-altcast-2022-poster.jpg",
+   "photo_credit": "MLB Alt-Cast / MLB",
+   "quote": "This is the face behind the drip.",
+   "quote_attribution": "MLB Alt-Cast, Aug 17, 2022",
+   "ari_segment_clip": "https://www.youtube.com/watch?v=6oyxBuimuBk",
+   "caption": "Live reveal of a custom cleat design",
+   "category": "B",
+   "prominence": 1
+  },
+  {
+   "id": "VID-I24-2021",
+   "title": "i24NEWS Israel Business Weekly feature: Stadium Custom Kicks / Ari Solomon",
+   "network": "i24NEWS",
+   "date": "2021-02-06",
+   "youtube_id": "qUnQRw-haTI",
+   "embed": "https://www.youtube-nocookie.com/embed/qUnQRw-haTI",
+   "watch_url": "https://www.youtube.com/watch?v=qUnQRw-haTI",
+   "ari_segment_clip": null,
+   "category": "A",
+   "prominence": 2
+  },
+  {
+   "id": "VID-SPORTSTALKNY-2022",
+   "title": "Ari Solomon and Alex Katz of Stadium Custom Kicks",
+   "network": "SportsTalkNY",
+   "date": "2022-09-12",
+   "youtube_id": "LVjcXaCQD8Q",
+   "embed": "https://www.youtube-nocookie.com/embed/LVjcXaCQD8Q",
+   "watch_url": "https://www.youtube.com/watch?v=LVjcXaCQD8Q",
+   "ari_segment_clip": null,
+   "category": "B",
+   "prominence": 3
+  },
+  {
+   "id": "VID-MISLAIBELED-2023",
+   "title": "Episode 20 | The Orthodox Kid Who Designs Custom Cleats For the Biggest MLB & NFL Stars | Ari Solomon",
+   "network": "Mislaibeled podcast",
+   "date": "2023-01-24",
+   "youtube_id": "5CC3JT9cF0o",
+   "embed": "https://www.youtube-nocookie.com/embed/5CC3JT9cF0o",
+   "watch_url": "https://www.youtube.com/watch?v=5CC3JT9cF0o",
+   "ari_segment_clip": null,
+   "category": "B",
+   "prominence": 2
+  },
+  {
+   "id": "VID-SHTARK-2025",
+   "title": "BONUS: Stadiums, Spirituality and Sneakers- Ari Solomon's Journey",
+   "network": "Shtark Tank podcast",
+   "date": "2025-02-05",
+   "youtube_id": "df9SwkxqLOc",
+   "embed": "https://www.youtube-nocookie.com/embed/df9SwkxqLOc",
+   "watch_url": "https://www.youtube.com/watch?v=df9SwkxqLOc",
+   "ari_segment_clip": null,
+   "category": "B",
+   "prominence": 3
+  },
+  {
+   "id": "VID-WOLFFDEN-2021",
+   "title": "Episode #104 of The Wolff Den with Ari Solomon",
+   "network": "The Wolff Den - Ticket Time Machine",
+   "date": "2021-07-15",
+   "youtube_id": "J4CGAQERiB4",
+   "embed": "https://www.youtube-nocookie.com/embed/J4CGAQERiB4",
+   "watch_url": "https://www.youtube.com/watch?v=J4CGAQERiB4",
+   "ari_segment_clip": null,
+   "category": "B",
+   "prominence": 5
+  },
+  {
+   "id": "VID-SCK-ABRAMS-2024",
+   "title": "You Won't Believe the Alien Cleats CJ Abrams Designed for the All-Star Game!",
+   "network": "Stadium Custom Kicks YouTube",
+   "date": "2024-09-09",
+   "youtube_id": "vf59oj_IPNQ",
+   "embed": "https://www.youtube-nocookie.com/embed/vf59oj_IPNQ",
+   "watch_url": "https://www.youtube.com/watch?v=vf59oj_IPNQ",
+   "ari_segment_clip": null,
+   "category": "D",
+   "prominence": 2
+  },
+  {
+   "id": "VID-SCK-DEGROM-2020",
+   "title": "Jacob deGrom Wears Special Cleats To Honor Tom Seaver",
+   "network": "Stadium Custom Kicks YouTube",
+   "date": "2020-09-26",
+   "youtube_id": "JHTcFOUzepM",
+   "embed": "https://www.youtube-nocookie.com/embed/JHTcFOUzepM",
+   "watch_url": "https://www.youtube.com/watch?v=JHTcFOUzepM",
+   "ari_segment_clip": null,
+   "category": "D",
+   "prominence": 3
+  },
+  {
+   "id": "VID-MEVASERET-2022",
+   "title": "Mevaseret Chanukah Dvar Torah Ari Solomon 5783",
+   "network": "Yeshivat Mevaseret YouTube",
+   "date": "2022-12-12",
+   "youtube_id": "e4pWV9ft0Ms",
+   "embed": "https://www.youtube-nocookie.com/embed/e4pWV9ft0Ms",
+   "watch_url": "https://www.youtube.com/watch?v=e4pWV9ft0Ms",
+   "ari_segment_clip": null,
+   "category": "B",
+   "prominence": 2
+  },
+  {
+   "id": "VID-OMH-INTRO-2025",
+   "title": "Intro to One Minute Halacha",
+   "network": "Rav Ari Solomon YouTube",
+   "date": "2025-03-05",
+   "youtube_id": "rdy4sYWUMFs",
+   "embed": "https://www.youtube-nocookie.com/embed/rdy4sYWUMFs",
+   "watch_url": "https://www.youtube.com/watch?v=rdy4sYWUMFs",
+   "ari_segment_clip": null,
+   "category": "A",
+   "prominence": 3
+  },
+  {
+   "id": "VID-SPEEDART-2020",
+   "title": "NBAxDisney Design SPEEDART",
+   "network": "Ari Solomon YouTube",
+   "date": "2020-06-24",
+   "youtube_id": "jJLPAUVFQl8",
+   "embed": "https://www.youtube-nocookie.com/embed/jJLPAUVFQl8",
+   "watch_url": "https://www.youtube.com/watch?v=jJLPAUVFQl8",
+   "ari_segment_clip": null,
+   "category": "A",
+   "prominence": 6
+  }
+ ]
+}

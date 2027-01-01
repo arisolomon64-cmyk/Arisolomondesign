@@ -1,0 +1,70 @@
+{
+ "count": 5,
+ "ventures": [
+  {
+   "id": "VEN-SCK",
+   "name": "Stadium Custom Kicks",
+   "role": "Lead Designer & Head of Special Projects",
+   "url": "https://stadiumcustomkicks.com",
+   "summary": "Custom footwear for pro athletes and brands.",
+   "slug": "stadium-custom-kicks",
+   "logo": {
+    "src": "images/images/ventures/stadium-custom-kicks.webp",
+    "width": 490,
+    "height": 300
+   }
+  },
+  {
+   "id": "VEN-BLURRD",
+   "name": "BLURRD",
+   "role": "Co-founder and owner; creative direction and design",
+   "url": "https://blurrd.com",
+   "summary": "Sneaker-inspired golf gloves and accessories.",
+   "slug": "blurrd",
+   "logo": {
+    "src": "images/images/ventures/blurrd.webp",
+    "width": 598,
+    "height": 400
+   }
+  },
+  {
+   "id": "VEN-OMH",
+   "name": "One Minute Halacha",
+   "role": "Founder and teacher",
+   "url": "https://oneminutehalacha.org",
+   "summary": "Free short audio shiurim on practical halacha, with an iOS app.",
+   "slug": "one-minute-halacha",
+   "logo": {
+    "src": "images/images/ventures/one-minute-halacha.webp",
+    "width": 240,
+    "height": 240
+   }
+  },
+  {
+   "id": "VEN-AISH-TAMID",
+   "name": "Aish Tamid Collective",
+   "role": "Co-owner",
+   "url": "https://aishtamidhats.com",
+   "summary": "Jewish hats and practical Judaica.",
+   "slug": "aish-tamid",
+   "logo": {
+    "src": "images/images/ventures/aish-tamid.webp",
+    "width": 640,
+    "height": 218
+   }
+  },
+  {
+   "id": "VEN-LEV-ZAHAV",
+   "name": "Lev Zahav Art",
+   "role": "Runs the brand",
+   "url": "https://levzahavart.com",
+   "summary": "Custom Jewish canvas art.",
+   "slug": "lev-zahav-art",
+   "logo": {
+    "src": "images/images/ventures/lev-zahav-art.webp",
+    "width": 640,
+    "height": 181
+   }
+  }
+ ]
+}

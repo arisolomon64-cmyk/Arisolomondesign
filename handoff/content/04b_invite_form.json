@@ -1,0 +1,121 @@
+{
+ "note": "Invite form fields as in the current build. Production: Netlify Forms. No email address on the page.",
+ "form_name": "booking",
+ "fields": [
+  {
+   "name": "form-name",
+   "type": "hidden"
+  },
+  {
+   "name": "name",
+   "element": "input",
+   "type": "text",
+   "label": "Name *",
+   "required": true,
+   "options": null
+  },
+  {
+   "name": "email",
+   "element": "input",
+   "type": "email",
+   "label": "Email *",
+   "required": true,
+   "options": null
+  },
+  {
+   "name": "organization",
+   "element": "input",
+   "type": "text",
+   "label": "Organization *",
+   "required": true,
+   "options": null
+  },
+  {
+   "name": "event_type",
+   "element": "select",
+   "type": null,
+   "label": "Event type *",
+   "required": true,
+   "options": [
+    "Choose one",
+    "Keynote",
+    "Fireside chat",
+    "Live design session",
+    "Student workshop",
+    "Torah shiur",
+    "Other"
+   ]
+  },
+  {
+   "name": "dates",
+   "element": "input",
+   "type": "text",
+   "label": "Dates (flexible is fine)",
+   "required": false,
+   "options": null
+  },
+  {
+   "name": "location",
+   "element": "input",
+   "type": "text",
+   "label": "Location or virtual",
+   "required": false,
+   "options": null
+  },
+  {
+   "name": "audience_size",
+   "element": "input",
+   "type": "text",
+   "label": "Audience size",
+   "required": false,
+   "options": null
+  },
+  {
+   "name": "audience_type",
+   "element": "input",
+   "type": "text",
+   "label": "Audience type",
+   "required": false,
+   "options": null
+  },
+  {
+   "name": "talk",
+   "element": "select",
+   "type": null,
+   "label": "Talk of interest",
+   "required": false,
+   "options": [
+    "More Than a Pair of Cleats",
+    "Start Over Louder",
+    "Kippah in the Clubhouse",
+    "Designing for the Person Who Wears It",
+    "Cold DMs to the Big Leagues",
+    "Not sure yet"
+   ]
+  },
+  {
+   "name": "budget",
+   "element": "input",
+   "type": "text",
+   "label": "Budget range (optional)",
+   "required": false,
+   "options": null
+  },
+  {
+   "name": "message",
+   "element": "textarea",
+   "type": null,
+   "label": "Message",
+   "required": false,
+   "options": null
+  },
+  {
+   "name": "company_hp",
+   "element": "input",
+   "type": "text",
+   "label": "Company (leave blank)",
+   "required": false,
+   "options": null
+  }
+ ]
+}

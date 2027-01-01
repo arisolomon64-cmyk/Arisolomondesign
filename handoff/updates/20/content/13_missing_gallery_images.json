@@ -1,0 +1,64 @@
+{
+  "note": "Replaces package 19 content/13_missing_gallery_images.json. Apply the replacement entries in content/13_gallery_manifest_changes.json.",
+  "items": [
+    {
+      "order": 8,
+      "title": "Mike Evans gold 2021",
+      "missing_file": "/redesign/cleats/mike-evans-gold-2021.webp",
+      "decision": "stays out",
+      "photo_credit": null,
+      "reason": "No file of the 2021 gold Mike Evans cleat was found. The existing Mike Evans photo shows his 2023 My Cause My Cleats pair."
+    },
+    {
+      "order": 9,
+      "title": "Ronald Acuña Jr. Topps 2026",
+      "missing_file": "/redesign/cleats/ronald-acuna-jr-topps-2026.webp",
+      "decision": "included using existing image",
+      "image": "images/images/topps-2026/ronald-acuna-jr-finished-a3p021-1200.jpg",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "reason": "The original filename does not exist. This favorite now uses the existing finished photo of the same Topps 2026 subject, already supplied in package 19 media."
+    },
+    {
+      "order": 11,
+      "title": "Kyle Schwarber Schwarburger 2024",
+      "missing_file": "/redesign/cleats/kyle-schwarber-schwarburger-2024.webp",
+      "decision": "stays out",
+      "photo_credit": null,
+      "reason": "No file of the Schwarburger 2024 cleats was found. The existing Schwarber photo shows his 2022 NLCS pair."
+    },
+    {
+      "order": 12,
+      "title": "CJ Abrams cherry blossom 2024",
+      "missing_file": "/redesign/cleats/cj-abrams-cherry-blossom-2024.webp",
+      "decision": "stays out",
+      "photo_credit": null,
+      "reason": "No file of the CJ Abrams cherry blossom 2024 cleats was found. The existing Abrams photo shows his 2024 All-Star alien pair."
+    },
+    {
+      "order": 16,
+      "title": "a2-p019",
+      "missing_file": "/images/portfolio/a2-p019-640.webp",
+      "decision": "included using existing identical image",
+      "image": "images/images/portfolio/a2-p018-640.webp",
+      "photo_credit": "Photo: Stadium Custom Kicks",
+      "reason": "a2-p019 is byte-identical to a2-p018, which is already published and was supplied in package 19 media. This favorite now uses that file, with the inaccurate old caption corrected. The same photo also remains in the cleats category."
+    },
+    {
+      "order": 18,
+      "title": "a1-p015",
+      "missing_file": "/images/portfolio/a1-p015-640.webp",
+      "decision": "stays out",
+      "photo_credit": null,
+      "reason": "The photo shows a child and is marked do not publish. Private content, not a photo-credit hold."
+    },
+    {
+      "order": 20,
+      "title": "a2-p030",
+      "missing_file": "/images/portfolio/a2-p030-640.webp",
+      "decision": "included as new image",
+      "image": "images/images/portfolio/a2-p030-640.webp",
+      "photo_credit": null,
+      "reason": "This particular angle shows only a purple cleat with white flowers and a gold sole. No baby photograph is visible in this frame, unlike the other angles of the same pair. The inaccurate old caption is corrected. No photographer is recorded for this photo."
+    }
+  ]
+}

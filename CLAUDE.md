@@ -16,7 +16,9 @@ The original step-2 brief is `handoff/PROMPT_CLAUDE_CODE.md`. If this file and t
 
 Every gallery on the site shows **clean photos only**, with **no words on tiles**: no team/year eyebrow, no player name, no cause, no photo credit, no caption, and no caption gradient over the photo. This includes the Work gallery, MCMC hub and team pages, case-study galleries, Topps 2026, Braves Players' Weekend, About photo grids, and any other photo grid.
 
-Tapping or clicking a photo opens the design's detail view (lightbox) with the details (player, team, year, cause, caption) and the photo credit. Keyboard and screen-reader accessible: focus trap, Escape to close, arrow keys to move, alt text on every image.
+Tapping or clicking a photo opens the design's detail view (lightbox) with the details (player, team, year, cause, caption). Show a photo credit there only when one exists. Keyboard and screen-reader accessible: focus trap, Escape to close, arrow keys to move, alt text on every image.
+
+**Photo credits are optional (Ari, Jan 1 2027).** Show a credit in the detail view only when one exists, and never hide a photo, pair, or project because it has no credit. Do not invent a credit, and do not display "Photo: pending".
 
 Keep the design's scalable patterns for the large collections (filters, progressive loading, team pages).
 
@@ -41,8 +43,8 @@ Keep the design's scalable patterns for the large collections (filters, progress
 ## Images and video
 
 - `handoff/images/` and `handoff/video/` hold web previews and the quote clip. Full-resolution media is in `/media-staging/`. When building, copy or move those files to the matching public paths, replacing the small previews under the same filenames.
-- Seven gallery entries are marked `image_available: false` in `handoff/content/13_gallery_manifest.json`; leave them out rather than showing broken images.
-- MCMC: 23 Colts 2025 records with a pending photo credit are excluded on purpose. Do not add them.
+- Follow the latest `handoff/updates/<n>/CHANGES.md` for gallery images that stay out. Leave out an entry only when its image file is missing or the update says to keep it off the site, not because a photo credit is missing.
+- Package 20 adds the 23 Colts 2025 records that earlier packages held back for a pending photo credit. Include them. A missing credit is not a reason to hide a photo, pair, or project.
 - Do not invent a photo credit. Some case-study images are marked `(photo credit not shown on page)`.
 
 ## Quality
